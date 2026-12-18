@@ -370,6 +370,56 @@
   "label": "Played at Harare Sports Club"
  },
  {
+  "id": "ven:Ekana, Lucknow",
+  "kind": "venue",
+  "label": "Played at Ekana, Lucknow"
+ },
+ {
+  "id": "ven:Uppal, Hyderabad",
+  "kind": "venue",
+  "label": "Played at Uppal, Hyderabad"
+ },
+ {
+  "id": "ven:Sawai Mansingh, Jaipur",
+  "kind": "venue",
+  "label": "Played at Sawai Mansingh, Jaipur"
+ },
+ {
+  "id": "ven:Mohali / Mullanpur",
+  "kind": "venue",
+  "label": "Played at Mohali / Mullanpur"
+ },
+ {
+  "id": "ven:Dharamsala",
+  "kind": "venue",
+  "label": "Played at Dharamsala"
+ },
+ {
+  "id": "ven:Guwahati (Barsapara)",
+  "kind": "venue",
+  "label": "Played at Guwahati (Barsapara)"
+ },
+ {
+  "id": "ven:Visakhapatnam",
+  "kind": "venue",
+  "label": "Played at Visakhapatnam"
+ },
+ {
+  "id": "ven:Brabourne",
+  "kind": "venue",
+  "label": "Played at Brabourne"
+ },
+ {
+  "id": "ven:DY Patil",
+  "kind": "venue",
+  "label": "Played at DY Patil"
+ },
+ {
+  "id": "ven:Pune (MCA)",
+  "kind": "venue",
+  "label": "Played at Pune (MCA)"
+ },
+ {
   "id": "host:India",
   "kind": "host",
   "label": "Played in India (any team)"
@@ -693,6 +743,11 @@
   "id": "ach:st",
   "kind": "ach",
   "label": "Made a stumping (wicketkeeper)"
+ },
+ {
+  "id": "ach:capt:IPL",
+  "kind": "ach",
+  "label": "Captained in the IPL"
  },
  {
   "id": "ach:capt",

@@ -20,6 +20,25 @@ const FR_SHORT = {
   'Gujarat Lions': 'Gujarat Lions', 'Rising Pune Supergiant': 'Rising Pune Supergiant', 'Gujarat Titans': 'GT', 'Lucknow Super Giants': 'LSG',
 };
 
+// IPL captains by season (task L). Captaincy is marked on a captain's first N games that season.
+const nm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+const IPL_CAPT = new Map(); // season|team -> [{name, left}]
+{
+  const { parse } = require('csv-parse/sync');
+  const f = path.join(ROOT, 'data/requested/task_L_ipl_captains.csv');
+  if (fs.existsSync(f)) for (const r of parse(fs.readFileSync(f), { columns: true })) {
+    const team = r.team === 'Pune Warriors India' ? 'Pune Warriors' : r.team;
+    const k = r.season + '|' + team; if (!IPL_CAPT.has(k)) IPL_CAPT.set(k, []);
+    IPL_CAPT.get(k).push({ name: nm(r.captain), left: +r.matches_as_captain || 1 });
+  }
+}
+const sameName = (a, b) => { if (a === b) return true; const x = a.split(' '), y = b.split(' '); return x[x.length - 1] === y[y.length - 1] && x[0][0] === y[0][0]; };
+function iplCapt(m, t, name) {
+  const list = IPL_CAPT.get(m.date.slice(0, 4) + '|' + t); if (!list) return 0;
+  const c = list.find((c) => c.left > 0 && sameName(nm(name), c.name)); if (!c) return 0;
+  c.left--; return 1;
+}
+
 // ---------- appearances ----------
 const pidx = new Map(P.map((p, i) => [p.pid, i]));
 const apps = P.map(() => []);
@@ -50,7 +69,7 @@ for (const m of M) {
         six: inns.reduce((s, b) => s + b[6], 0), six1: inns.reduce((s, b) => Math.max(s, b[6]), 0),
         wk: bw.reduce((s, b) => s + b[3], 0), bestInn: bw.reduce((s, b) => Math.max(s, b[3]), 0),
         st: f.st, ct: f.ct,
-        capt: m.capt && m.capt[t] === pid ? 1 : 0,
+        capt: m.fmt === 'IPL' ? iplCapt(m, t, P[i].name) : m.capt && m.capt[t] === pid ? 1 : 0,
         mom: m.mom.includes(pid) ? 1 : 0,
         won: m.winner === t ? 1 : 0,
         debut: firstInFmt.get(fk) === m.id ? 1 : 0,
@@ -109,6 +128,10 @@ const VENUES = [
   ['Basin Reserve', /basin reserve/i], ['Eden Park', /^eden park/i], ['Hagley Oval', /hagley/i],
   ['Kensington Oval', /kensington oval/i], ['Sabina Park', /sabina park/i], ["Queen's Park Oval", /queen'?s park oval/i],
   ['Mirpur (Sher-e-Bangla)', /shere bangla|sher-e-bangla/i], ['Harare Sports Club', /harare sports club/i],
+  // IPL homes
+  ['Ekana, Lucknow', /ekana/i], ['Uppal, Hyderabad', /rajiv gandhi international stadium/i], ['Sawai Mansingh, Jaipur', /sawai mansingh/i],
+  ['Mohali / Mullanpur', /bindra|punjab cricket association|yadavindra|mullanpur/i], ['Dharamsala', /himachal pradesh cricket association|dharamsala/i],
+  ['Guwahati (Barsapara)', /barsapara/i], ['Visakhapatnam', /visakhapatnam|y\.?s\.? rajasekhara/i], ['Brabourne', /brabourne/i], ['DY Patil', /dy patil|d\.y\. patil/i], ['Pune (MCA)', /maharashtra cricket association/i],
 ];
 for (const [name, re] of VENUES) cat('ven:' + name, 'venue', 'Played at ' + name, { venue: re });
 const HOSTS = ['India', 'Australia', 'England', 'South Africa', 'New Zealand', 'West Indies', 'Pakistan', 'Sri Lanka', 'United Arab Emirates', 'Bangladesh'];
@@ -140,7 +163,8 @@ for (const f of FMTS) cat(`ach:hat:${f}`, 'ach', `Took a ${f} hat-trick`, { fmt:
 cat('ach:hat', 'ach', 'Took a hat-trick (any format)', {}, (as) => any(as, 'hat'));
 cat('ach:10w:Test', 'ach', 'Took 10 wickets in a Test', { fmt: 'Test' }, (as) => as.some((a) => a.wk >= 10));
 cat('ach:st', 'ach', 'Made a stumping (wicketkeeper)', {}, (as) => sum(as, 'st') > 0);
-cat('ach:capt', 'ach', 'Captained in international cricket (Test/ODI, till 2023)', {}, (as) => any(as, 'capt'));
+cat('ach:capt:IPL', 'ach', 'Captained in the IPL', { fmt: 'IPL' }, (as) => any(as, 'capt'));
+cat('ach:capt', 'ach', 'Captained in international cricket (Test/ODI, till 2023)', {}, (as) => as.some((a) => a.capt && a.fmt !== 'IPL'));
 // career milestones (whole career in that format, not limited by the cell context)
 const careerT = [
   ['Test', 'runs', [1000, 5000, 10000]], ['ODI', 'runs', [1000, 5000, 10000]], ['T20I', 'runs', [1000, 2000]], ['IPL', 'runs', [1000, 3000, 5000]],

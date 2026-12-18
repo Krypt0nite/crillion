@@ -55,6 +55,8 @@ addHfPlayers('odi-cricket-dataset-1971-2014/players_info.csv');
 addHfPlayers('t20i-cricket-dataset-2005-2014/players_info.csv');
 
 const WD_NAMES = fs.existsSync(path.join(RAW, 'wikidata', 'cricinfo_names.json')) ? JSON.parse(fs.readFileSync(path.join(RAW, 'wikidata', 'cricinfo_names.json'))) : {};
+// full names Gemini found for players we only had as initials (task J)
+for (const r of csv('../requested/task_J_full_names.csv')) if (r.full_name && r.full_name.trim()) WD_NAMES[r.cricinfo_id] = r.full_name.trim();
 const csToPid = new Map();
 const csName = new Map();
 for (const r of csv('people.csv')) {
