@@ -21,13 +21,13 @@ const store = {
   set: (k, v) => localStorage.setItem('sp:' + k, JSON.stringify(v)),
 };
 
-let PLAYERS = []; let NAMES = []; let PH = []; let PHSUR = []; let TOKENS = []; let FAME = []; let META = null;
+let PLAYERS = []; let NAMES = []; let PH = []; let PHSUR = []; let TOKENS = []; let FAME = []; let NICKS = {}; let META = null;
 const S = { mode: 'daily', no: 0, date: '', balls: [], idx: 0, picks: [] };
 
 // ---------- data ----------
 async function getJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }
 async function boot() {
-  [PLAYERS, META] = await Promise.all([getJSON('data/players.json'), getJSON('data/meta.json')]);
+  [PLAYERS, META, NICKS] = await Promise.all([getJSON('data/players.json'), getJSON('data/meta.json'), getJSON('data/nicknames.json').catch(() => ({}))]);
   NAMES = PLAYERS.map((p) => norm(p[0])); PH = NAMES.map(phon); PHSUR = PH.map((n) => n.split(' ').pop()); TOKENS = NAMES.map((n) => n.split(' ')); FAME = PLAYERS.map((p) => p[4] || 0);
   renderHome();
   const qs = new URLSearchParams(location.search);
@@ -73,6 +73,8 @@ function resolveName(text, ball) {
   const best = (ids) => ids.find(inBall) ?? ids[0];
   const exact = []; NAMES.forEach((n, i) => n === q && exact.push(i));
   if (exact.length) return { i: best(exact), fuzzy: false };
+  // fan nicknames: Mahi, Hitman, ABD, Gabbar, Boss Baby...
+  if (NICKS[q] != null) return { i: NICKS[q], fuzzy: true };
   // the same name without spaces/initial dots, e.g. "ms dhoni" vs "m s dhoni"
   const squash = q.replace(/ /g, '');
   const sq = []; NAMES.forEach((n, i) => n.replace(/ /g, '') === squash && sq.push(i));

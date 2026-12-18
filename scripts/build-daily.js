@@ -38,6 +38,39 @@ const fame = (() => {
     return Math.round(raw * rec);
   });
 })();
+// Gemini's Gen Z familiarity list (task H) and nicknames (task I), matched to our players by name.
+const { parse } = require('csv-parse/sync');
+const nrm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+const phn = (s) => s.replace(/ksh/g, 'x').replace(/ph/g, 'f').replace(/([bcdgjkt])h/g, '$1').replace(/w/g, 'v').replace(/[cq]/g, 'k').replace(/z/g, 's').replace(/y/g, 'i').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/([a-z])\1+/g, '$1');
+const byName = new Map(); players.forEach((p, i) => { const k = nrm(p.name); byName.set(k, [...(byName.get(k) || []), i]); });
+const bestOf = (ids) => ids.reduce((a, b) => (fame[b] > fame[a] ? b : a));
+function findPlayer(name) {
+  const k = nrm(name); if (byName.has(k)) return bestOf(byName.get(k));
+  const t = k.split(' '), last = phn(t[t.length - 1]);
+  // same surname (sound-alike) and same first initial: "Muttiah Muralitharan" -> "Muthiah Muralidaran"
+  let c = players.map((p, i) => i).filter((i) => { const u = nrm(players[i].name).split(' '); return phn(u[u.length - 1]) === last && u[0][0] === t[0][0]; });
+  if (!c.length) c = players.map((p, i) => i).filter((i) => { const u = nrm(players[i].name).split(' '); return u[0][0] === t[0][0] && lev(phn(u[u.length - 1]), last) <= 2 && u[u.length - 1].length > 4; });
+  return c.length ? bestOf(c) : null;
+}
+function lev(a, b) { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
+const REQ = (f) => path.join(ROOT, 'data', 'requested', f);
+const listed = new Set(); const unmatched = [];
+if (fs.existsSync(REQ('task_H_genz_familiarity.csv'))) {
+  const FLOOR = { 3: 400, 2: 120, 1: 50 }; // known-name fame by tier
+  for (const r of parse(fs.readFileSync(REQ('task_H_genz_familiarity.csv')), { columns: true })) {
+    const i = findPlayer(r.name); if (i == null) { unmatched.push(r.name); continue; }
+    fame[i] = Math.max(fame[i], FLOOR[r.tier] || 50); listed.add(i);
+  }
+  // not on the list: still known if they played a lot recently, but pushed down
+  fame.forEach((f, i) => { if (!listed.has(i)) fame[i] = Math.round(f * 0.35); });
+  console.log(`familiarity list: ${listed.size} matched, ${unmatched.length} not in our data: ${unmatched.join(', ')}`);
+}
+const NICK = {};
+if (fs.existsSync(REQ('task_I_nicknames.csv'))) {
+  for (const r of parse(fs.readFileSync(REQ('task_I_nicknames.csv')), { columns: true })) { const i = findPlayer(r.player_name); if (i != null) NICK[nrm(r.nickname)] = i; }
+}
+
 // Runs are ranked among the known names only (fewest matches = most runs). An obscure name that fits is a six.
 const runsFor = (rank, n) => { const q = rank / n; return q < 0.08 ? 6 : q < 0.18 ? 5 : q < 0.32 ? 4 : q < 0.50 ? 3 : q < 0.75 ? 2 : 1; };
 for (const c of cells) {
@@ -130,6 +163,9 @@ const used = new Set(); PLAYABLE.forEach((c) => c.answers.forEach((a) => used.ad
 const keep = [...used].sort((a, b) => a - b);
 const remap = new Map(keep.map((i, k) => [i, k]));
 fs.mkdirSync(path.join(OUT, 'daily'), { recursive: true });
+const nickOut = {}; for (const [n, i] of Object.entries(NICK)) if (remap.has(i)) nickOut[n] = remap.get(i);
+fs.writeFileSync(path.join(OUT, 'nicknames.json'), JSON.stringify(nickOut));
+console.log('nicknames', Object.keys(nickOut).length);
 fs.mkdirSync(path.join(OUT, 'practice'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'players.json'), JSON.stringify(keep.map((i) => [players[i].name, players[i].nation, players[i].from, players[i].to, fame[i]])));
 
