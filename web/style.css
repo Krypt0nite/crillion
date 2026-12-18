@@ -236,3 +236,9 @@ dialog.wide { max-width: 560px; max-height: 88vh; overflow: auto; }
 .vs { display: grid; gap: 6px; }
 .vs li { grid-template-columns: 1fr auto auto; }
 .muted { color: #51636f; font-size: 14px; }
+/* 20-second clock */
+.qhead { display: flex; align-items: center; justify-content: space-between; }
+.timer { font: 700 18px Oswald; color: var(--gold); letter-spacing: .04em; }
+.timer.hurry { color: #ff6b63; animation: pulse 0.5s ease infinite; }
+.tbar { height: 5px; border-radius: 3px; background: #24425a; overflow: hidden; margin: 4px 0 12px; }
+.tbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--red)); transform-origin: left; }

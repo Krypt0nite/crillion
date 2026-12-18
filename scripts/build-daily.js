@@ -21,6 +21,41 @@ let seed = 20261218;
 const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
 const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
+// ---------- fame: how likely a young fan has heard of a player ----------
+// matches played (IPL counts a lot), scaled down for careers that ended long ago; legends keep most of it.
+const FAMOUS = 40;   // fame at or above this = a known name
+const MIN_KNOWN = 5; // every ball needs at least this many known answers
+const fame = (() => {
+  const pv = Object.values(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'processed', 'players.json'))));
+  const cnt = {};
+  for (const g of JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'processed', 'matches.json'))))
+    for (const t of Object.values(g.xi)) for (const id of t) { const c = cnt[id] || (cnt[id] = {}); c[g.fmt] = (c[g.fmt] || 0) + 1; }
+  return players.map((p, i) => {
+    const c = cnt[pv[i].pid] || {};
+    const raw = (c.Test || 0) * 1.3 + (c.ODI || 0) + (c.T20I || 0) * 0.8 + (c.IPL || 0) * 1.1;
+    let rec = p.to >= 2012 ? 1 : p.to >= 2005 ? 0.75 : p.to >= 1990 ? 0.5 : 0.35;
+    if (raw >= 200) rec = Math.max(rec, 0.8); // Kapil, Gavaskar, Lara...
+    return Math.round(raw * rec);
+  });
+})();
+// Runs are ranked among the known names only (fewest matches = most runs). An obscure name that fits is a six.
+const runsFor = (rank, n) => { const q = rank / n; return q < 0.08 ? 6 : q < 0.18 ? 5 : q < 0.32 ? 4 : q < 0.50 ? 3 : q < 0.75 ? 2 : 1; };
+for (const c of cells) {
+  const known = c.answers.filter((a) => fame[a[0]] >= FAMOUS).sort((a, b) => a[2] - b[2]);
+  const runs = new Map(); let rank = 0;
+  known.forEach((a, k) => { if (k > 0 && a[2] !== known[k - 1][2]) rank = k; runs.set(a[0], runsFor(rank, known.length)); });
+  c.answers = c.answers.map(([i, , m]) => [i, runs.get(i) ?? 6, m]);
+  c.known = known.length;
+  c.level = c.known >= 25 ? 'easy' : c.known >= 10 ? 'medium' : 'hard';
+}
+const isModern = (id) => /^(ipl:|fmt:IPL|dec:20[12])/.test(id) || /IPL/.test((cats[id] || {}).label || '');
+const PLAYABLE = [];
+for (const c of cells) {
+  if (c.known < MIN_KNOWN) continue;
+  PLAYABLE.push(c);
+  if (isModern(c.a) || isModern(c.b)) PLAYABLE.push(c); // IPL / modern questions come up twice as often
+}
+
 // ---------- one natural question per ball ----------
 // Subject: "an India player", "a CSK player", "a left-handed batter"; predicates: "has played T20Is", ...
 const STYLE_NOUN = { 'sty:lhb': 'left-handed batter', 'sty:lapace': 'left-arm pace bowler', 'sty:raf': 'right-arm fast bowler',
@@ -91,21 +126,21 @@ function question(cell) {
 }
 
 // remap player index -> compact index of answerable players only
-const used = new Set(); cells.forEach((c) => c.answers.forEach((a) => used.add(a[0])));
+const used = new Set(); PLAYABLE.forEach((c) => c.answers.forEach((a) => used.add(a[0])));
 const keep = [...used].sort((a, b) => a - b);
 const remap = new Map(keep.map((i, k) => [i, k]));
 fs.mkdirSync(path.join(OUT, 'daily'), { recursive: true });
 fs.mkdirSync(path.join(OUT, 'practice'), { recursive: true });
-fs.writeFileSync(path.join(OUT, 'players.json'), JSON.stringify(keep.map((i) => [players[i].name, players[i].nation, players[i].from, players[i].to])));
+fs.writeFileSync(path.join(OUT, 'players.json'), JSON.stringify(keep.map((i) => [players[i].name, players[i].nation, players[i].from, players[i].to, fame[i]])));
 
 const ball = (c) => ({
-  id: c.id, q: question(c), n: c.n, level: c.level,
+  id: c.id, q: question(c), n: c.n, known: c.known, level: c.level,
   answers: c.answers.map(([i, runs, m]) => [remap.get(i), runs, m]),
 });
 
 // pools by level; skip cells that only differ by a near-duplicate pair already in the same over
 const pools = { easy: [], medium: [], hard: [] };
-shuffle([...cells]).filter((c) => { const d = [c.a, c.b].find((x) => /^ach:debut:/.test(x)); if (!d) return true; const o = cats[d === c.a ? c.b : c.a]; return c.rel === 'joint' && ['venue', 'decade', 'host', 'opponent', 'region'].includes(o.kind); }).forEach((c) => pools[c.level].push(c));
+shuffle([...PLAYABLE]).filter((c) => { const d = [c.a, c.b].find((x) => /^ach:debut:/.test(x)); if (!d) return true; const o = cats[d === c.a ? c.b : c.a]; return c.rel === 'joint' && ['venue', 'decade', 'host', 'opponent', 'region'].includes(o.kind); }).forEach((c) => pools[c.level].push(c));
 const lastUsed = new Map();
 const ptr = { easy: 0, medium: 0, hard: 0 };
 function take(level, day, over) {

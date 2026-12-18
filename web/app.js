@@ -21,14 +21,14 @@ const store = {
   set: (k, v) => localStorage.setItem('sp:' + k, JSON.stringify(v)),
 };
 
-let PLAYERS = []; let NAMES = []; let PH = []; let PHSUR = []; let META = null;
+let PLAYERS = []; let NAMES = []; let PH = []; let PHSUR = []; let TOKENS = []; let FAME = []; let META = null;
 const S = { mode: 'daily', no: 0, date: '', balls: [], idx: 0, picks: [] };
 
 // ---------- data ----------
 async function getJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }
 async function boot() {
   [PLAYERS, META] = await Promise.all([getJSON('data/players.json'), getJSON('data/meta.json')]);
-  NAMES = PLAYERS.map((p) => norm(p[0])); PH = NAMES.map(phon); PHSUR = PH.map((n) => n.split(' ').pop());
+  NAMES = PLAYERS.map((p) => norm(p[0])); PH = NAMES.map(phon); PHSUR = PH.map((n) => n.split(' ').pop()); TOKENS = NAMES.map((n) => n.split(' ')); FAME = PLAYERS.map((p) => p[4] || 0);
   renderHome();
   const qs = new URLSearchParams(location.search);
   if (qs.get('ch') || qs.get('join')) history.replaceState(null, '', location.pathname);
@@ -85,6 +85,16 @@ function resolveName(text, ball) {
     if (d < bestD) { bestD = d; cands = [i]; } else if (d === bestD && d <= max) cands.push(i);
   });
   if (cands.length && bestD <= max) return { i: best(cands), fuzzy: true };
+  // one name only ("Sachin", "Dhoni", "Shikhar"): take the famous player if they clearly own that name
+  if (!q.includes(' ')) {
+    const own = []; TOKENS.forEach((ts, i) => { if (ts.includes(q) || ts.some((t) => t.length > 3 && phon(t) === pq)) own.push(i); });
+    if (own.length) {
+      own.sort((a, b) => FAME[b] - FAME[a]);
+      const top = FAME[own[0]], next = own[1] != null ? FAME[own[1]] : 0;
+      if (top >= 40 && top >= next * 4) return { i: own[0], fuzzy: true };
+      if (top >= 40 && next >= 40) return { error: `More than one ${text.trim()}. Type the full name.` };
+    }
+  }
   // surname only: accepted when it points to exactly one player in the database
   if (!q.includes(' ')) {
     const sur = []; NAMES.forEach((n, i) => n.split(' ').pop() === q && sur.push(i));
@@ -160,6 +170,10 @@ const SFX = {
     f.frequency.setValueAtTime(300, t); f.frequency.exponentialRampToValueAtTime(1800, t + dur);
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + dur * .7); g.gain.linearRampToValueAtTime(0, t + dur);
     this.chain(s, f, g, this.master); s.start(t, Math.random()); s.stop(t + dur + .05);
+  },
+  tick() { // the last five seconds
+    if (!this.ctx) return; const t = this.ctx.currentTime; const o = this.ctx.createOscillator(); o.frequency.value = 1300; const g = this.gain(0);
+    g.gain.setValueAtTime(.12, t); g.gain.exponentialRampToValueAtTime(.001, t + .06); this.chain(o, g, this.master); o.start(t); o.stop(t + .07);
   },
   thud() { // ball into the advertising board / keeper's gloves
     if (!this.ctx) return; const c = this.ctx, t = c.currentTime; const o = c.createOscillator(); o.frequency.setValueAtTime(160, t); o.frequency.exponentialRampToValueAtTime(60, t + .12);
@@ -436,16 +450,39 @@ function renderBall() {
   $('answer').value = '';
   show('ballScreen');
   setTimeout(() => $('answer').focus(), 60);
+  startTimer();
 }
-async function play(text) {
+// 20 seconds a ball. The clock starts when the ball appears (after NEXT BALL) and stops when you play.
+const BALL_TIME = 20;
+let timerEnd = 0, timerRaf = 0, lastTick = 0;
+function startTimer() {
+  stopTimer(); timerEnd = performance.now() + BALL_TIME * 1000; lastTick = BALL_TIME + 1;
+  const bar = $('timerBar'), num = $('timerNum'), box = $('timer');
+  const step = (now) => {
+    const left = Math.max(0, (timerEnd - now) / 1000);
+    bar.style.transform = `scaleX(${left / BALL_TIME})`; const s = Math.ceil(left); num.textContent = s;
+    box.classList.toggle('hurry', left <= 5);
+    if (s !== lastTick) { lastTick = s; if (s <= 5 && s > 0) SFX.tick(); }
+    if (left <= 0) { timerRaf = 0; return play($('answer').value.trim() ? $('answer').value : null, true); }
+    timerRaf = requestAnimationFrame(step);
+  };
+  timerRaf = requestAnimationFrame(step);
+}
+function stopTimer() { if (timerRaf) cancelAnimationFrame(timerRaf); timerRaf = 0; }
+
+async function play(text, timeUp = false) {
   const b = S.balls[S.idx];
+  if (!b || $('ballScreen').hidden) return;
   let p = null, fuzzy = false;
   if (text != null) {
     const r = resolveName(text, b);
-    if (r && r.error) return toast(r.error);
+    if (r && r.error && !timeUp) return toast(r.error);
+    if (r && r.error) text = null;
     if (r) { p = r.i; fuzzy = r.fuzzy; }
   }
   const hit = p == null ? null : b.answers.find((a) => a[0] === p);
+  stopTimer();
+  if (timeUp) toast(p == null ? "Time's up! Dot ball." : "Time's up! We played your shot.");
   const res = { p, runs: hit ? hit[1] : 0, m: hit ? hit[2] : null, fuzzy, typed: text };
   S.picks.push(res);
   if (S.mode === 'daily') store.set('daily:' + S.date, S.picks.map(({ p, runs, m }) => ({ p, runs, m })));
@@ -471,10 +508,11 @@ function renderResult(b, res) {
   $('resName').textContent = p ? p[0] : 'Left alone';
   let fact = res.runs ? `${res.m} ${res.m === 1 ? 'match' : 'matches'} that fit this question · career ${p[2]}–${p[3]}`
     : p ? `${p[0]} doesn't fit this question.` : 'No shot offered.';
+  if (res.runs && p && FAME[res.p] < 40) fact = `A name very few fans know: straight six! ${res.m} ${res.m === 1 ? 'match' : 'matches'} that fit · career ${p[2]}–${p[3]}`;
   if (res.fuzzy && p) fact += ` (we read "${res.typed.trim()}" as ${p[0]})`;
   $('resFact').textContent = fact;
   $('resComm').textContent = pick(COMM[res.runs]);
-  const rare = b.answers.filter((a) => a[0] !== res.p).slice(0, 3);
+  const rare = b.answers.filter((a) => a[0] !== res.p && FAME[a[0]] >= 40).sort((x, y) => y[1] - x[1] || x[2] - y[2]).slice(0, 3);
   $('rareList').innerHTML = rare.map((a) => `<li><i class="r${a[1]}">${a[1]}</i>${PLAYERS[a[0]][0]}<small>${a[2]} ${a[2] === 1 ? 'match' : 'matches'}</small></li>`).join('');
   $('resPool').textContent = `${b.n} correct answers in all.`;
   $('nextBtn').textContent = S.idx >= 6 ? 'SEE SCORECARD' : 'NEXT BALL';
@@ -663,7 +701,7 @@ async function showVersus(r) {
 $('playDaily').onclick = () => startDaily().catch((e) => toast("Could not load today's over: " + e.message));
 $('playPractice').onclick = () => startPractice().catch((e) => toast('Could not load practice: ' + e.message));
 $('againBtn').onclick = () => startPractice();
-$('homeBtn').onclick = () => { resetGround(); renderHome(); };
+$('homeBtn').onclick = () => { stopTimer(); resetGround(); renderHome(); };
 $('nextBtn').onclick = () => (S.idx >= 6 ? renderEnd() : renderBall());
 $('leaveBtn').onclick = () => play(null);
 $('shareBtn').onclick = share;
