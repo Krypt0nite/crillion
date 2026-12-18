@@ -1,0 +1,967 @@
+[
+ {
+  "id": "team:India",
+  "kind": "country",
+  "label": "India"
+ },
+ {
+  "id": "team:Australia",
+  "kind": "country",
+  "label": "Australia"
+ },
+ {
+  "id": "team:England",
+  "kind": "country",
+  "label": "England"
+ },
+ {
+  "id": "team:Pakistan",
+  "kind": "country",
+  "label": "Pakistan"
+ },
+ {
+  "id": "team:South Africa",
+  "kind": "country",
+  "label": "South Africa"
+ },
+ {
+  "id": "team:New Zealand",
+  "kind": "country",
+  "label": "New Zealand"
+ },
+ {
+  "id": "team:Sri Lanka",
+  "kind": "country",
+  "label": "Sri Lanka"
+ },
+ {
+  "id": "team:West Indies",
+  "kind": "country",
+  "label": "West Indies"
+ },
+ {
+  "id": "team:Bangladesh",
+  "kind": "country",
+  "label": "Bangladesh"
+ },
+ {
+  "id": "team:Zimbabwe",
+  "kind": "country",
+  "label": "Zimbabwe"
+ },
+ {
+  "id": "team:Afghanistan",
+  "kind": "country",
+  "label": "Afghanistan"
+ },
+ {
+  "id": "team:Ireland",
+  "kind": "country",
+  "label": "Ireland"
+ },
+ {
+  "id": "ipl:CSK",
+  "kind": "franchise",
+  "label": "CSK (IPL)"
+ },
+ {
+  "id": "ipl:MI",
+  "kind": "franchise",
+  "label": "MI (IPL)"
+ },
+ {
+  "id": "ipl:RCB",
+  "kind": "franchise",
+  "label": "RCB (IPL)"
+ },
+ {
+  "id": "ipl:KKR",
+  "kind": "franchise",
+  "label": "KKR (IPL)"
+ },
+ {
+  "id": "ipl:DC (Daredevils)",
+  "kind": "franchise",
+  "label": "DC (Daredevils) (IPL)"
+ },
+ {
+  "id": "ipl:PBKS (Kings XI)",
+  "kind": "franchise",
+  "label": "PBKS (Kings XI) (IPL)"
+ },
+ {
+  "id": "ipl:RR",
+  "kind": "franchise",
+  "label": "RR (IPL)"
+ },
+ {
+  "id": "ipl:SRH",
+  "kind": "franchise",
+  "label": "SRH (IPL)"
+ },
+ {
+  "id": "ipl:Deccan Chargers",
+  "kind": "franchise",
+  "label": "Deccan Chargers (IPL)"
+ },
+ {
+  "id": "ipl:Kochi Tuskers",
+  "kind": "franchise",
+  "label": "Kochi Tuskers (IPL)"
+ },
+ {
+  "id": "ipl:Pune Warriors",
+  "kind": "franchise",
+  "label": "Pune Warriors (IPL)"
+ },
+ {
+  "id": "ipl:Gujarat Lions",
+  "kind": "franchise",
+  "label": "Gujarat Lions (IPL)"
+ },
+ {
+  "id": "ipl:Rising Pune Supergiant",
+  "kind": "franchise",
+  "label": "Rising Pune Supergiant (IPL)"
+ },
+ {
+  "id": "ipl:GT",
+  "kind": "franchise",
+  "label": "GT (IPL)"
+ },
+ {
+  "id": "ipl:LSG",
+  "kind": "franchise",
+  "label": "LSG (IPL)"
+ },
+ {
+  "id": "fmt:Test",
+  "kind": "format",
+  "label": "Played Tests"
+ },
+ {
+  "id": "fmt:ODI",
+  "kind": "format",
+  "label": "Played ODIs"
+ },
+ {
+  "id": "fmt:T20I",
+  "kind": "format",
+  "label": "Played T20Is"
+ },
+ {
+  "id": "fmt:IPL",
+  "kind": "format",
+  "label": "Played in IPL"
+ },
+ {
+  "id": "dec:1960",
+  "kind": "decade",
+  "label": "Played in the 1960s"
+ },
+ {
+  "id": "dec:1970",
+  "kind": "decade",
+  "label": "Played in the 1970s"
+ },
+ {
+  "id": "dec:1980",
+  "kind": "decade",
+  "label": "Played in the 1980s"
+ },
+ {
+  "id": "dec:1990",
+  "kind": "decade",
+  "label": "Played in the 1990s"
+ },
+ {
+  "id": "dec:2000",
+  "kind": "decade",
+  "label": "Played in the 2000s"
+ },
+ {
+  "id": "dec:2010",
+  "kind": "decade",
+  "label": "Played in the 2010s"
+ },
+ {
+  "id": "dec:2020",
+  "kind": "decade",
+  "label": "Played in the 2020s"
+ },
+ {
+  "id": "ven:Lord's",
+  "kind": "venue",
+  "label": "Played at Lord's"
+ },
+ {
+  "id": "ven:The Oval",
+  "kind": "venue",
+  "label": "Played at The Oval"
+ },
+ {
+  "id": "ven:Old Trafford",
+  "kind": "venue",
+  "label": "Played at Old Trafford"
+ },
+ {
+  "id": "ven:Headingley",
+  "kind": "venue",
+  "label": "Played at Headingley"
+ },
+ {
+  "id": "ven:Edgbaston",
+  "kind": "venue",
+  "label": "Played at Edgbaston"
+ },
+ {
+  "id": "ven:Trent Bridge",
+  "kind": "venue",
+  "label": "Played at Trent Bridge"
+ },
+ {
+  "id": "ven:MCG",
+  "kind": "venue",
+  "label": "Played at MCG"
+ },
+ {
+  "id": "ven:SCG",
+  "kind": "venue",
+  "label": "Played at SCG"
+ },
+ {
+  "id": "ven:Adelaide Oval",
+  "kind": "venue",
+  "label": "Played at Adelaide Oval"
+ },
+ {
+  "id": "ven:The Gabba",
+  "kind": "venue",
+  "label": "Played at The Gabba"
+ },
+ {
+  "id": "ven:Perth (WACA / Optus)",
+  "kind": "venue",
+  "label": "Played at Perth (WACA / Optus)"
+ },
+ {
+  "id": "ven:Eden Gardens",
+  "kind": "venue",
+  "label": "Played at Eden Gardens"
+ },
+ {
+  "id": "ven:Wankhede",
+  "kind": "venue",
+  "label": "Played at Wankhede"
+ },
+ {
+  "id": "ven:Chepauk",
+  "kind": "venue",
+  "label": "Played at Chepauk"
+ },
+ {
+  "id": "ven:Kotla / Arun Jaitley",
+  "kind": "venue",
+  "label": "Played at Kotla / Arun Jaitley"
+ },
+ {
+  "id": "ven:Chinnaswamy",
+  "kind": "venue",
+  "label": "Played at Chinnaswamy"
+ },
+ {
+  "id": "ven:Motera / Narendra Modi",
+  "kind": "venue",
+  "label": "Played at Motera / Narendra Modi"
+ },
+ {
+  "id": "ven:Newlands",
+  "kind": "venue",
+  "label": "Played at Newlands"
+ },
+ {
+  "id": "ven:Wanderers",
+  "kind": "venue",
+  "label": "Played at Wanderers"
+ },
+ {
+  "id": "ven:Kingsmead",
+  "kind": "venue",
+  "label": "Played at Kingsmead"
+ },
+ {
+  "id": "ven:Centurion",
+  "kind": "venue",
+  "label": "Played at Centurion"
+ },
+ {
+  "id": "ven:Galle",
+  "kind": "venue",
+  "label": "Played at Galle"
+ },
+ {
+  "id": "ven:SSC Colombo",
+  "kind": "venue",
+  "label": "Played at SSC Colombo"
+ },
+ {
+  "id": "ven:R Premadasa",
+  "kind": "venue",
+  "label": "Played at R Premadasa"
+ },
+ {
+  "id": "ven:Gaddafi Stadium",
+  "kind": "venue",
+  "label": "Played at Gaddafi Stadium"
+ },
+ {
+  "id": "ven:National Stadium Karachi",
+  "kind": "venue",
+  "label": "Played at National Stadium Karachi"
+ },
+ {
+  "id": "ven:Sharjah",
+  "kind": "venue",
+  "label": "Played at Sharjah"
+ },
+ {
+  "id": "ven:Dubai",
+  "kind": "venue",
+  "label": "Played at Dubai"
+ },
+ {
+  "id": "ven:Basin Reserve",
+  "kind": "venue",
+  "label": "Played at Basin Reserve"
+ },
+ {
+  "id": "ven:Eden Park",
+  "kind": "venue",
+  "label": "Played at Eden Park"
+ },
+ {
+  "id": "ven:Hagley Oval",
+  "kind": "venue",
+  "label": "Played at Hagley Oval"
+ },
+ {
+  "id": "ven:Kensington Oval",
+  "kind": "venue",
+  "label": "Played at Kensington Oval"
+ },
+ {
+  "id": "ven:Sabina Park",
+  "kind": "venue",
+  "label": "Played at Sabina Park"
+ },
+ {
+  "id": "ven:Queen's Park Oval",
+  "kind": "venue",
+  "label": "Played at Queen's Park Oval"
+ },
+ {
+  "id": "ven:Mirpur (Sher-e-Bangla)",
+  "kind": "venue",
+  "label": "Played at Mirpur (Sher-e-Bangla)"
+ },
+ {
+  "id": "ven:Harare Sports Club",
+  "kind": "venue",
+  "label": "Played at Harare Sports Club"
+ },
+ {
+  "id": "host:India",
+  "kind": "host",
+  "label": "Played in India (any team)"
+ },
+ {
+  "id": "host:Australia",
+  "kind": "host",
+  "label": "Played in Australia (any team)"
+ },
+ {
+  "id": "host:England",
+  "kind": "host",
+  "label": "Played in England (any team)"
+ },
+ {
+  "id": "host:South Africa",
+  "kind": "host",
+  "label": "Played in South Africa (any team)"
+ },
+ {
+  "id": "host:New Zealand",
+  "kind": "host",
+  "label": "Played in New Zealand (any team)"
+ },
+ {
+  "id": "host:West Indies",
+  "kind": "host",
+  "label": "Played in West Indies (any team)"
+ },
+ {
+  "id": "host:Pakistan",
+  "kind": "host",
+  "label": "Played in Pakistan (any team)"
+ },
+ {
+  "id": "host:Sri Lanka",
+  "kind": "host",
+  "label": "Played in Sri Lanka (any team)"
+ },
+ {
+  "id": "host:United Arab Emirates",
+  "kind": "host",
+  "label": "Played in UAE (any team)"
+ },
+ {
+  "id": "host:Bangladesh",
+  "kind": "host",
+  "label": "Played in Bangladesh (any team)"
+ },
+ {
+  "id": "reg:SENA",
+  "kind": "region",
+  "label": "Played an away match in SENA"
+ },
+ {
+  "id": "reg:ASIA",
+  "kind": "region",
+  "label": "Played an away match in Asia"
+ },
+ {
+  "id": "opp:India",
+  "kind": "opponent",
+  "label": "Played against India"
+ },
+ {
+  "id": "opp:Australia",
+  "kind": "opponent",
+  "label": "Played against Australia"
+ },
+ {
+  "id": "opp:England",
+  "kind": "opponent",
+  "label": "Played against England"
+ },
+ {
+  "id": "opp:Pakistan",
+  "kind": "opponent",
+  "label": "Played against Pakistan"
+ },
+ {
+  "id": "opp:South Africa",
+  "kind": "opponent",
+  "label": "Played against South Africa"
+ },
+ {
+  "id": "opp:New Zealand",
+  "kind": "opponent",
+  "label": "Played against New Zealand"
+ },
+ {
+  "id": "opp:Sri Lanka",
+  "kind": "opponent",
+  "label": "Played against Sri Lanka"
+ },
+ {
+  "id": "opp:West Indies",
+  "kind": "opponent",
+  "label": "Played against West Indies"
+ },
+ {
+  "id": "opp:Bangladesh",
+  "kind": "opponent",
+  "label": "Played against Bangladesh"
+ },
+ {
+  "id": "opp:Zimbabwe",
+  "kind": "opponent",
+  "label": "Played against Zimbabwe"
+ },
+ {
+  "id": "opp:Afghanistan",
+  "kind": "opponent",
+  "label": "Played against Afghanistan"
+ },
+ {
+  "id": "opp:Ireland",
+  "kind": "opponent",
+  "label": "Played against Ireland"
+ },
+ {
+  "id": "ach:100:Test",
+  "kind": "ach",
+  "label": "Scored a Test hundred"
+ },
+ {
+  "id": "ach:50:Test",
+  "kind": "ach",
+  "label": "Scored a Test fifty"
+ },
+ {
+  "id": "ach:duck:Test",
+  "kind": "ach",
+  "label": "Out for a duck in a Test"
+ },
+ {
+  "id": "ach:mom:Test",
+  "kind": "ach",
+  "label": "Player of the Match in a Test"
+ },
+ {
+  "id": "ach:debut:Test",
+  "kind": "ach",
+  "label": "Made Test debut"
+ },
+ {
+  "id": "ach:5w:Test",
+  "kind": "ach",
+  "label": "Took a Test five-wicket haul"
+ },
+ {
+  "id": "ach:capt:Test",
+  "kind": "ach",
+  "label": "Captained in a Test (till 2023)"
+ },
+ {
+  "id": "ach:200:Test",
+  "kind": "ach",
+  "label": "Scored a Test double hundred"
+ },
+ {
+  "id": "ach:debut100:Test",
+  "kind": "ach",
+  "label": "Hundred on Test debut"
+ },
+ {
+  "id": "ach:100:ODI",
+  "kind": "ach",
+  "label": "Scored an ODI hundred"
+ },
+ {
+  "id": "ach:50:ODI",
+  "kind": "ach",
+  "label": "Scored an ODI fifty"
+ },
+ {
+  "id": "ach:duck:ODI",
+  "kind": "ach",
+  "label": "Out for a duck in an ODI"
+ },
+ {
+  "id": "ach:mom:ODI",
+  "kind": "ach",
+  "label": "Player of the Match in an ODI"
+ },
+ {
+  "id": "ach:debut:ODI",
+  "kind": "ach",
+  "label": "Made ODI debut"
+ },
+ {
+  "id": "ach:5w:ODI",
+  "kind": "ach",
+  "label": "Took an ODI five-wicket haul"
+ },
+ {
+  "id": "ach:capt:ODI",
+  "kind": "ach",
+  "label": "Captained in an ODI (till 2023)"
+ },
+ {
+  "id": "ach:200:ODI",
+  "kind": "ach",
+  "label": "Scored an ODI double hundred"
+ },
+ {
+  "id": "ach:debut100:ODI",
+  "kind": "ach",
+  "label": "Hundred on ODI debut"
+ },
+ {
+  "id": "ach:100:T20I",
+  "kind": "ach",
+  "label": "Scored a T20I hundred"
+ },
+ {
+  "id": "ach:50:T20I",
+  "kind": "ach",
+  "label": "Scored a T20I fifty"
+ },
+ {
+  "id": "ach:duck:T20I",
+  "kind": "ach",
+  "label": "Out for a duck in a T20I"
+ },
+ {
+  "id": "ach:mom:T20I",
+  "kind": "ach",
+  "label": "Player of the Match in a T20I"
+ },
+ {
+  "id": "ach:debut:T20I",
+  "kind": "ach",
+  "label": "Made T20I debut"
+ },
+ {
+  "id": "ach:4w:T20I",
+  "kind": "ach",
+  "label": "Took 4+ wickets in a T20I innings"
+ },
+ {
+  "id": "ach:6s:T20I",
+  "kind": "ach",
+  "label": "Hit 7+ sixes in a T20I innings"
+ },
+ {
+  "id": "ach:debut100:T20I",
+  "kind": "ach",
+  "label": "Hundred on T20I debut"
+ },
+ {
+  "id": "ach:100:IPL",
+  "kind": "ach",
+  "label": "Scored an IPL hundred"
+ },
+ {
+  "id": "ach:50:IPL",
+  "kind": "ach",
+  "label": "Scored an IPL fifty"
+ },
+ {
+  "id": "ach:duck:IPL",
+  "kind": "ach",
+  "label": "Out for a duck in an IPL"
+ },
+ {
+  "id": "ach:mom:IPL",
+  "kind": "ach",
+  "label": "Player of the Match in an IPL"
+ },
+ {
+  "id": "ach:debut:IPL",
+  "kind": "ach",
+  "label": "Made IPL debut"
+ },
+ {
+  "id": "ach:4w:IPL",
+  "kind": "ach",
+  "label": "Took 4+ wickets in an IPL innings"
+ },
+ {
+  "id": "ach:6s:IPL",
+  "kind": "ach",
+  "label": "Hit 7+ sixes in an IPL innings"
+ },
+ {
+  "id": "ach:debut100:IPL",
+  "kind": "ach",
+  "label": "Hundred on IPL debut"
+ },
+ {
+  "id": "ach:hat:Test",
+  "kind": "ach",
+  "label": "Took a Test hat-trick"
+ },
+ {
+  "id": "ach:hat:ODI",
+  "kind": "ach",
+  "label": "Took an ODI hat-trick"
+ },
+ {
+  "id": "ach:hat:T20I",
+  "kind": "ach",
+  "label": "Took a T20I hat-trick"
+ },
+ {
+  "id": "ach:hat:IPL",
+  "kind": "ach",
+  "label": "Took an IPL hat-trick"
+ },
+ {
+  "id": "ach:hat",
+  "kind": "ach",
+  "label": "Took a hat-trick (any format)"
+ },
+ {
+  "id": "ach:10w:Test",
+  "kind": "ach",
+  "label": "Took 10 wickets in a Test"
+ },
+ {
+  "id": "ach:st",
+  "kind": "ach",
+  "label": "Made a stumping (wicketkeeper)"
+ },
+ {
+  "id": "ach:capt",
+  "kind": "ach",
+  "label": "Captained in international cricket (Test/ODI, till 2023)"
+ },
+ {
+  "id": "car:runs1000:Test",
+  "kind": "career",
+  "label": "1,000+ career Test runs"
+ },
+ {
+  "id": "car:runs5000:Test",
+  "kind": "career",
+  "label": "5,000+ career Test runs"
+ },
+ {
+  "id": "car:runs10000:Test",
+  "kind": "career",
+  "label": "10,000+ career Test runs"
+ },
+ {
+  "id": "car:runs1000:ODI",
+  "kind": "career",
+  "label": "1,000+ career ODI runs"
+ },
+ {
+  "id": "car:runs5000:ODI",
+  "kind": "career",
+  "label": "5,000+ career ODI runs"
+ },
+ {
+  "id": "car:runs10000:ODI",
+  "kind": "career",
+  "label": "10,000+ career ODI runs"
+ },
+ {
+  "id": "car:runs1000:T20I",
+  "kind": "career",
+  "label": "1,000+ career T20I runs"
+ },
+ {
+  "id": "car:runs2000:T20I",
+  "kind": "career",
+  "label": "2,000+ career T20I runs"
+ },
+ {
+  "id": "car:runs1000:IPL",
+  "kind": "career",
+  "label": "1,000+ career IPL runs"
+ },
+ {
+  "id": "car:runs3000:IPL",
+  "kind": "career",
+  "label": "3,000+ career IPL runs"
+ },
+ {
+  "id": "car:runs5000:IPL",
+  "kind": "career",
+  "label": "5,000+ career IPL runs"
+ },
+ {
+  "id": "car:wk100:Test",
+  "kind": "career",
+  "label": "100+ career Test wickets"
+ },
+ {
+  "id": "car:wk300:Test",
+  "kind": "career",
+  "label": "300+ career Test wickets"
+ },
+ {
+  "id": "car:wk100:ODI",
+  "kind": "career",
+  "label": "100+ career ODI wickets"
+ },
+ {
+  "id": "car:wk250:ODI",
+  "kind": "career",
+  "label": "250+ career ODI wickets"
+ },
+ {
+  "id": "car:wk50:T20I",
+  "kind": "career",
+  "label": "50+ career T20I wickets"
+ },
+ {
+  "id": "car:wk100:T20I",
+  "kind": "career",
+  "label": "100+ career T20I wickets"
+ },
+ {
+  "id": "car:wk50:IPL",
+  "kind": "career",
+  "label": "50+ career IPL wickets"
+ },
+ {
+  "id": "car:wk100:IPL",
+  "kind": "career",
+  "label": "100+ career IPL wickets"
+ },
+ {
+  "id": "car:wk150:IPL",
+  "kind": "career",
+  "label": "150+ career IPL wickets"
+ },
+ {
+  "id": "car:m100:Test",
+  "kind": "career",
+  "label": "Played 100+ Test matches"
+ },
+ {
+  "id": "car:one:Test",
+  "kind": "career",
+  "label": "Played exactly 1 Test match"
+ },
+ {
+  "id": "car:u10:Test",
+  "kind": "career",
+  "label": "Played fewer than 10 Test matches"
+ },
+ {
+  "id": "car:m100:ODI",
+  "kind": "career",
+  "label": "Played 100+ ODI matches"
+ },
+ {
+  "id": "car:one:ODI",
+  "kind": "career",
+  "label": "Played exactly 1 ODI match"
+ },
+ {
+  "id": "car:u10:ODI",
+  "kind": "career",
+  "label": "Played fewer than 10 ODI matches"
+ },
+ {
+  "id": "car:m100:T20I",
+  "kind": "career",
+  "label": "Played 100+ T20I matches"
+ },
+ {
+  "id": "car:one:T20I",
+  "kind": "career",
+  "label": "Played exactly 1 T20I match"
+ },
+ {
+  "id": "car:u10:T20I",
+  "kind": "career",
+  "label": "Played fewer than 10 T20I matches"
+ },
+ {
+  "id": "car:m100:IPL",
+  "kind": "career",
+  "label": "Played 100+ IPL matches"
+ },
+ {
+  "id": "car:one:IPL",
+  "kind": "career",
+  "label": "Played exactly 1 IPL match"
+ },
+ {
+  "id": "car:u10:IPL",
+  "kind": "career",
+  "label": "Played fewer than 10 IPL matches"
+ },
+ {
+  "id": "car:allfmt",
+  "kind": "career",
+  "label": "Played all three formats (Test, ODI, T20I)"
+ },
+ {
+  "id": "tour:odiwc",
+  "kind": "tour",
+  "label": "Won the ODI World Cup"
+ },
+ {
+  "id": "tour:t20wc",
+  "kind": "tour",
+  "label": "Won the T20 World Cup"
+ },
+ {
+  "id": "tour:ct",
+  "kind": "tour",
+  "label": "Won the Champions Trophy"
+ },
+ {
+  "id": "tour:asia",
+  "kind": "tour",
+  "label": "Won the Asia Cup"
+ },
+ {
+  "id": "tour:ipl",
+  "kind": "tour",
+  "label": "Won the IPL"
+ },
+ {
+  "id": "tour:wcfinal",
+  "kind": "tour",
+  "label": "Played in a World Cup final (ODI or T20)"
+ },
+ {
+  "id": "tour:wtc",
+  "kind": "tour",
+  "label": "Played in a WTC final"
+ },
+ {
+  "id": "tour:oc",
+  "kind": "tour",
+  "label": "Won the IPL Orange Cap"
+ },
+ {
+  "id": "tour:pc",
+  "kind": "tour",
+  "label": "Won the IPL Purple Cap"
+ },
+ {
+  "id": "awd:pot:icc",
+  "kind": "award",
+  "label": "Player of the Tournament at an ICC event (WC / T20 WC / CT)"
+ },
+ {
+  "id": "awd:pot:ipl",
+  "kind": "award",
+  "label": "IPL Man of the Tournament / MVP"
+ },
+ {
+  "id": "awd:icc",
+  "kind": "award",
+  "label": "Won an ICC individual award (yearly or decade)"
+ },
+ {
+  "id": "awd:sobers",
+  "kind": "award",
+  "label": "ICC Cricketer of the Year (Sobers Trophy)"
+ },
+ {
+  "id": "car:2countries",
+  "kind": "career",
+  "label": "Played international cricket for two countries"
+ },
+ {
+  "id": "sty:lhb",
+  "kind": "style",
+  "label": "Left-handed batter"
+ },
+ {
+  "id": "sty:lapace",
+  "kind": "style",
+  "label": "Left-arm pace bowler"
+ },
+ {
+  "id": "sty:raf",
+  "kind": "style",
+  "label": "Right-arm fast bowler"
+ },
+ {
+  "id": "sty:off",
+  "kind": "style",
+  "label": "Off-spinner"
+ },
+ {
+  "id": "sty:leg",
+  "kind": "style",
+  "label": "Leg-spinner"
+ },
+ {
+  "id": "sty:lspin",
+  "kind": "style",
+  "label": "Left-arm spinner"
+ }
+]

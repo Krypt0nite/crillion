@@ -1,0 +1,105 @@
+format,date,match_id,team,opponent,venue,player_name,player_id,runs,balls,sixes,out,wickets,runs_conceded,catches,stumpings,captain,player_of_match,note
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Rahmanullah Gurbaz,,,,,,,,2,0,no,no,WK; batting figures not verified in retrieved snippet
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Ibrahim Zadran,,,,,,,,,,no,no,In XI; batting figures not verified in snippet
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Gulbadin Naib,,,,,,,,,,no,no,In XI; figures not verified in snippet
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Azmatullah Omarzai,,,,,,,,,,no,no,In XI; figures not verified in snippet
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Mohammad Nabi,,,,,,,,,,no,no,In XI; figures not verified in snippet
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Najibullah Zadran,,,,,,,,,,no,no,In XI; figures not verified in snippet
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Karim Janat,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Rashid Khan,793463,,,,,2,,,,yes,no,Did not bat; 2 wickets confirmed
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Mujeeb Ur Rahman,,,,,,1,,,,no,no,Did not bat
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Naveen-ul-Haq,,,,,,1,,,,no,no,Did not bat
+T20I,2024-06-03,,Afghanistan,Uganda,"Providence Stadium, Georgetown",Fazalhaq Farooqi,,,,,,5,,1,,no,yes,Did not bat; 5-wicket haul
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Rahmanullah Gurbaz,,80,56,5,yes,0,,1,0,no,yes,WK; caught Daryl Mitchell
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Ibrahim Zadran,,44,41,2,yes,0,,1,0,no,no,Caught Devon Conway
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Azmatullah Omarzai,,22,13,2,yes,0,,0,0,no,no,
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Mohammad Nabi,,0,1,0,yes,2,16,0,0,no,no,4.0 overs
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Rashid Khan,793463,6,5,0,yes,4,17,2,0,yes,no,4.0 overs; caught Phillips & Ferguson (c&b)
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Karim Janat,,1,1,0,no,0,,1,0,no,no,Caught Matt Henry
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Gulbadin Naib,,0,2,0,yes,0,,1,0,no,no,Caught Kane Williamson
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Najibullah Zadran,,1,1,0,no,0,,0,0,no,no,
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Naveen-ul-Haq,,,,,,0,10,0,0,no,no,Did not bat; 3.0 overs
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Fazalhaq Farooqi,,,,,,4,17,0,0,no,no,Did not bat; 3.2 overs
+T20I,2024-06-07,,Afghanistan,New Zealand,"Providence Stadium, Georgetown",Noor Ahmad,,,,,,0,10,0,0,no,no,Did not bat; 1.0 overs
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Finn Allen,,0,1,0,yes,0,,0,0,no,no,
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Devon Conway,,8,10,0,yes,0,,,,no,no,WK; ran out Rashid Khan
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Kane Williamson,277906,9,13,0,yes,0,,1,0,yes,no,Caught Mohammad Nabi
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Daryl Mitchell,,5,5,0,yes,0,,0,0,no,no,
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Glenn Phillips,,18,18,0,yes,0,,1,0,no,no,Caught Gulbadin Naib
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Mark Chapman,,4,7,0,yes,0,,0,0,no,no,
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Michael Bracewell,,0,1,0,yes,0,,0,0,no,no,
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Mitchell Santner,,4,8,0,yes,0,,0,0,no,no,
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Matt Henry,,12,17,1,yes,2,,0,0,no,no,Took Ibrahim & Omarzai; runs_conceded not in snippet
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Lockie Ferguson,,2,5,0,yes,1,,1,0,no,no,"Took Nabi, caught Omarzai; runs_conceded not in snippet"
+T20I,2024-06-07,,New Zealand,Afghanistan,"Providence Stadium, Georgetown",Trent Boult,277912,3,7,0,no,2,,0,0,no,no,Took Gurbaz & Gulbadin; runs_conceded not in snippet
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Rahmanullah Gurbaz,,11,7,1,yes,,,,,no,no,WK
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Ibrahim Zadran,,0,7,0,yes,,,,,no,no,
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Gulbadin Naib,,49,36,2,no,,,,,no,no,
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Azmatullah Omarzai,,13,18,0,yes,,,,,no,no,
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Mohammad Nabi,,16,23,0,no,,,,,no,no,
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Najibullah Zadran,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Karim Janat,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Rashid Khan,793463,,,,,,,,,yes,no,Did not bat
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Noor Ahmad,,,,,,1,14,,,no,no,Did not bat
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Naveen-ul-Haq,,,,,,2,4,,,no,no,Did not bat
+T20I,2024-06-13,,Afghanistan,Papua New Guinea,"Brian Lara Cricket Academy, Tarouba",Fazalhaq Farooqi,,,,,,3,26,,,no,no,Did not bat
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Rohit Sharma,,8,13,0,yes,0,,2,0,yes,no,
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Virat Kohli,,24,24,1,yes,0,,0,0,no,no,
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Rishabh Pant,,20,11,0,yes,0,,3,0,no,no,WK
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Suryakumar Yadav,,53,28,3,yes,0,,0,0,no,yes,
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Shivam Dube,,10,7,1,yes,0,,0,0,no,no,
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Hardik Pandya,,32,24,2,yes,0,,0,0,no,no,
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Ravindra Jadeja,,7,5,0,yes,1,,3,0,no,no,runs_conceded unverified
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Axar Patel,,12,6,0,yes,1,,1,0,no,no,runs_conceded unverified
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Arshdeep Singh,,2,2,0,no,3,,1,0,no,no,runs_conceded unverified
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Kuldeep Yadav,,,,,,2,,0,0,no,no,Did not bat; runs_conceded unverified
+T20I,2024-06-20,1415743,India,Afghanistan,"Kensington Oval, Bridgetown",Jasprit Bumrah,625383,,,,,3,,0,0,no,no,Did not bat; runs_conceded unverified
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Rahmanullah Gurbaz,,11,8,1,yes,0,,0,0,no,no,WK
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Hazratullah Zazai,,2,4,0,yes,0,,0,0,no,no,
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Ibrahim Zadran,,8,11,0,yes,0,,0,0,no,no,
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Gulbadin Naib,,17,21,1,yes,0,,1,0,no,no,
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Azmatullah Omarzai,,26,20,1,yes,0,,1,0,no,no,
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Najibullah Zadran,,19,17,2,yes,0,,0,0,no,no,
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Mohammad Nabi,,14,14,1,yes,0,,2,0,no,no,
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Rashid Khan,793463,2,6,0,yes,3,,1,0,yes,no,runs_conceded unverified
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Noor Ahmad,,12,18,1,yes,0,,0,0,no,no,
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Naveen-ul-Haq,,0,1,0,yes,1,,0,0,no,no,runs_conceded unverified
+T20I,2024-06-20,1415743,Afghanistan,India,"Kensington Oval, Bridgetown",Fazalhaq Farooqi,,4,1,0,no,3,,0,0,no,no,runs_conceded unverified
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Rahmanullah Gurbaz,,60,49,4,yes,0,,1,0,no,no,WK
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Ibrahim Zadran,,51,48,0,yes,0,,0,0,no,no,
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Azmatullah Omarzai,,2,,0,yes,1,10,0,0,no,no,1.2 overs; balls unverified
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Karim Janat,,13,9,1,yes,0,,1,0,no,no,
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Rashid Khan,793463,2,5,0,yes,1,23,0,0,yes,no,4.0 overs
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Mohammad Nabi,,,,,no,1,1,2,0,no,no,1.0 overs; batting unverified
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Gulbadin Naib,,0,1,0,yes,4,20,1,0,no,yes,4.0 overs; POTM confirmed via ICC highlights
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Nangeyalia Kharote,,,,,no,0,13,0,0,no,no,1.0 overs; batting unverified
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Noor Ahmad,,,,,,0,11,2,0,no,no,Did not bat; 1.0 overs
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Naveen-ul-Haq,,,,,,3,20,0,0,no,no,Did not bat; 4.0 overs
+T20I,2024-06-22,1415748,Afghanistan,Australia,"Arnos Vale Stadium, Kingstown",Fazalhaq Farooqi,,,,,,0,21,0,0,no,no,Did not bat; 3.0 overs
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Travis Head,,0,3,0,yes,0,,0,0,no,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",David Warner,,3,8,0,yes,0,,1,0,no,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Mitchell Marsh,,12,9,0,yes,0,,1,0,yes,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Glenn Maxwell,,59,41,3,yes,0,,1,0,no,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Marcus Stoinis,,11,17,0,yes,1,,0,0,no,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Tim David,,2,4,0,yes,0,,2,0,no,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Matthew Wade,,5,7,0,yes,0,,0,0,no,no,WK
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Pat Cummins,,3,9,0,yes,3,28,0,0,no,no,Hat-trick
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Ashton Agar,,2,5,0,yes,0,,0,0,no,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Adam Zampa,,9,7,0,yes,2,28,0,0,no,no,
+T20I,2024-06-22,1415748,Australia,Afghanistan,"Arnos Vale Stadium, Kingstown",Josh Hazlewood,,,,,no,0,,0,0,no,no,Batting unverified
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Quinton de Kock,,5,8,0,yes,,,,,no,no,WK
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Reeza Hendricks,,29,25,1,no,,,,,no,no,
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Aiden Markram,,23,21,0,no,,,,,yes,no,
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Tristan Stubbs,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Heinrich Klaasen,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",David Miller,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Marco Jansen,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Keshav Maharaj,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Kagiso Rabada,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Anrich Nortje,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,South Africa,Afghanistan,"Brian Lara Cricket Academy, Tarouba",Tabraiz Shamsi,,,,,,,,,,no,no,Did not bat
+T20I,2024-06-26,1415753,Afghanistan,South Africa,"Brian Lara Cricket Academy, Tarouba",Naveen-ul-Haq,,,,,,0,15,,,no,no,AFG batting not verified in snippet
+T20I,2024-06-26,1415753,Afghanistan,South Africa,"Brian Lara Cricket Academy, Tarouba",Fazalhaq Farooqi,,,,,,1,11,,,no,no,AFG batting not verified in snippet
+T20I,2024-06-26,1415753,Afghanistan,South Africa,"Brian Lara Cricket Academy, Tarouba",Rashid Khan,793463,,,,,0,8,,,yes,no,AFG batting not verified in snippet
+T20I,2024-06-26,1415753,Afghanistan,South Africa,"Brian Lara Cricket Academy, Tarouba",Azmatullah Omarzai,,,,,,0,18,,,no,no,AFG batting not verified in snippet
+T20I,2024-06-26,1415753,Afghanistan,South Africa,"Brian Lara Cricket Academy, Tarouba",Gulbadin Naib,,,,,,0,8,,,no,no,AFG batting not verified in snippet

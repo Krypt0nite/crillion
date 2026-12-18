@@ -1,0 +1,72 @@
+tournament,year,winner,runner_up,final_date,source
+ODI World Cup,1975,West Indies,Australia,1975-06-21,gemini
+ODI World Cup,1979,West Indies,England,1979-06-23,gemini
+ODI World Cup,1983,India,West Indies,1983-06-25,gemini
+ODI World Cup,1987,Australia,England,1987-11-08,gemini
+ODI World Cup,1992,Pakistan,England,1992-03-25,gemini
+ODI World Cup,1996,Sri Lanka,Australia,1996-03-17,gemini
+ODI World Cup,1999,Australia,Pakistan,1999-06-20,gemini
+ODI World Cup,2003,Australia,India,2003-03-23,gemini
+ODI World Cup,2007,Australia,Sri Lanka,2007-04-28,gemini
+ODI World Cup,2011,India,Sri Lanka,2011-04-02,gemini
+ODI World Cup,2015,Australia,New Zealand,2015-03-29,gemini
+ODI World Cup,2019,England,New Zealand,2019-07-14,gemini
+ODI World Cup,2023,Australia,India,2023-11-19,gemini
+T20 World Cup,2007,India,Pakistan,2007-09-24,gemini
+T20 World Cup,2009,Pakistan,Sri Lanka,2009-06-21,gemini
+T20 World Cup,2010,England,Australia,2010-05-16,gemini
+T20 World Cup,2012,West Indies,Sri Lanka,2012-10-07,gemini
+T20 World Cup,2014,Sri Lanka,India,2014-04-06,gemini
+T20 World Cup,2016,West Indies,England,2016-04-03,gemini
+T20 World Cup,2021,Australia,New Zealand,2021-11-14,gemini
+T20 World Cup,2022,England,Pakistan,2022-11-13,gemini
+T20 World Cup,2024,India,South Africa,2024-06-29,gemini
+T20 World Cup,2026,India,New Zealand,2026-03-08,gemini
+Champions Trophy,1998,South Africa,West Indies,1998-11-01,gemini
+Champions Trophy,2000,New Zealand,India,2000-10-15,gemini
+Champions Trophy,2002,India|Sri Lanka,,2002-09-30,gemini
+Champions Trophy,2004,West Indies,England,2004-09-25,gemini
+Champions Trophy,2006,Australia,West Indies,2006-11-05,gemini
+Champions Trophy,2009,Australia,New Zealand,2009-10-05,gemini
+Champions Trophy,2013,India,England,2013-06-23,gemini
+Champions Trophy,2017,Pakistan,India,2017-06-18,gemini
+Champions Trophy,2025,India,New Zealand,2025-03-09,gemini
+WTC Final,2021,New Zealand,India,2021-06-18,gemini
+WTC Final,2023,Australia,India,2023-06-07,gemini
+WTC Final,2025,South Africa,Australia,2025-06-11,gemini
+Asia Cup,2016,India,Bangladesh,2016-03-06,gemini
+Asia Cup,2018,India,Bangladesh,2018-09-28,gemini
+Asia Cup,2022,Sri Lanka,Pakistan,2022-09-11,gemini
+Asia Cup,2023,India,Sri Lanka,2023-09-17,gemini
+Asia Cup,2025,India,Pakistan,2025-09-28,gemini
+IPL,2008,Rajasthan Royals,Chennai Super Kings,2008-06-01,gemini
+IPL,2009,Deccan Chargers,Royal Challengers Bengaluru,2009-05-24,gemini
+IPL,2010,Chennai Super Kings,Mumbai Indians,2010-04-25,gemini
+IPL,2011,Chennai Super Kings,Royal Challengers Bengaluru,2011-05-28,gemini
+IPL,2012,Kolkata Knight Riders,Chennai Super Kings,2012-05-27,gemini
+IPL,2013,Mumbai Indians,Chennai Super Kings,2013-05-26,gemini
+IPL,2014,Kolkata Knight Riders,Punjab Kings,2014-06-01,gemini
+IPL,2015,Mumbai Indians,Chennai Super Kings,2015-05-24,gemini
+IPL,2016,Sunrisers Hyderabad,Royal Challengers Bengaluru,2016-05-29,gemini
+IPL,2017,Mumbai Indians,Rising Pune Supergiant,2017-05-21,gemini
+IPL,2018,Chennai Super Kings,Sunrisers Hyderabad,2018-05-27,gemini
+IPL,2019,Mumbai Indians,Chennai Super Kings,2019-05-12,gemini
+IPL,2020,Mumbai Indians,Delhi Capitals,2020-11-10,gemini
+IPL,2021,Chennai Super Kings,Kolkata Knight Riders,2021-10-15,gemini
+IPL,2022,Gujarat Titans,Rajasthan Royals,2022-05-29,gemini
+IPL,2023,Chennai Super Kings,Gujarat Titans,2023-05-29,gemini
+IPL,2024,Kolkata Knight Riders,Sunrisers Hyderabad,2024-05-26,gemini
+IPL,2025,Royal Challengers Bengaluru,Punjab Kings,2025-06-03,gemini
+IPL,2026,Royal Challengers Bengaluru,Gujarat Titans,2026-05-31,gemini
+Asia Cup,1984,India,Pakistan,1984-04-13,claude (known results)
+Asia Cup,1986,Sri Lanka,Pakistan,1986-04-06,claude (known results)
+Asia Cup,1988,India,Sri Lanka,1988-11-04,claude (known results)
+Asia Cup,1991,India,Sri Lanka,1991-01-04,claude (known results)
+Asia Cup,1995,India,Sri Lanka,1995-04-14,claude (known results)
+Asia Cup,1997,Sri Lanka,India,1997-07-26,claude (known results)
+Asia Cup,2000,Pakistan,Sri Lanka,2000-06-07,claude (known results)
+Asia Cup,2004,Sri Lanka,India,2004-08-01,claude (known results)
+Asia Cup,2008,Sri Lanka,India,2008-07-06,claude (known results)
+Asia Cup,2010,India,Sri Lanka,2010-06-24,claude (known results)
+Asia Cup,2012,Pakistan,Bangladesh,2012-03-22,claude (known results)
+Asia Cup,2014,Sri Lanka,Pakistan,2014-03-08,claude (known results)

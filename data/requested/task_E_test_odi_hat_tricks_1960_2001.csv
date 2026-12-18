@@ -1,0 +1,30 @@
+format,date,bowler_name,bowler_id,team,opponent,venue,note
+Test,1960-06-24,Geoff Griffin,,South Africa,England,"Lord's, London",
+Test,1961-01-30,Lance Gibbs,,West Indies,Australia,"Adelaide Oval, Adelaide",
+Test,1976-10-09,Peter Petherick,,New Zealand,Pakistan,"Gaddafi Stadium, Lahore",On Test debut
+Test,1988-11-20,Courtney Walsh,,West Indies,Australia,"The Gabba, Brisbane",Spread across 1st and 2nd innings (18-20 Nov 1988)
+Test,1988-12-04,Merv Hughes,,Australia,West Indies,"WACA Ground, Perth",Spread across 3 overs and 2 innings (3-4 Dec 1988)
+Test,1994-10-09,Damien Fleming,,Australia,Pakistan,"Rawalpindi Cricket Stadium, Rawalpindi",On Test debut
+Test,1994-12-29,Shane Warne,,Australia,England,"Melbourne Cricket Ground, Melbourne",
+Test,1995-07-30,Dominic Cork,,England,West Indies,"Old Trafford, Manchester",
+Test,1999-01-02,Darren Gough,,England,Australia,"Sydney Cricket Ground, Sydney",
+Test,1999-03-06,Wasim Akram,,Pakistan,Sri Lanka,"Gaddafi Stadium, Lahore",1st of 2 Test hat-tricks
+Test,1999-03-14,Wasim Akram,,Pakistan,Sri Lanka,"Bangabandhu National Stadium, Dhaka",2nd of 2 Test hat-tricks (Asian Test Championship Final)
+Test,1999-11-26,Nuwan Zoysa,,Sri Lanka,Zimbabwe,"Harare Sports Club, Harare",First 3 balls of the match
+Test,2000-06-21,Abdul Razzaq,,Pakistan,Sri Lanka,"Galle International Stadium, Galle",
+Test,2000-12-01,Glenn McGrath,,Australia,West Indies,"WACA Ground, Perth",
+Test,2001-03-11,Harbhajan Singh,,India,Australia,"Eden Gardens, Kolkata",First Test hat-trick by an Indian
+ODI,1982-09-20,Jalal-ud-Din,,Pakistan,Australia,"Niaz Stadium, Hyderabad",First ever ODI hat-trick
+ODI,1986-01-29,Bruce Reid,,Australia,New Zealand,"Sydney Cricket Ground, Sydney",
+ODI,1987-10-31,Chetan Sharma,,India,New Zealand,"Vidarbha Cricket Association Ground, Nagpur",First Cricket World Cup hat-trick
+ODI,1989-10-14,Wasim Akram,,Pakistan,West Indies,"Sharjah Cricket Stadium, Sharjah",1st of 2 ODI hat-tricks
+ODI,1990-05-04,Wasim Akram,,Pakistan,Australia,"Sharjah Cricket Stadium, Sharjah",2nd of 2 ODI hat-tricks
+ODI,1991-01-04,Kapil Dev,,India,Sri Lanka,"Eden Gardens, Kolkata",
+ODI,1991-10-25,Aaqib Javed,,Pakistan,India,"Sharjah Cricket Stadium, Sharjah",
+ODI,1994-03-25,Danny Morrison,,New Zealand,India,"McLean Park, Napier",
+ODI,1994-12-19,Waqar Younis,,Pakistan,New Zealand,"Buffalo Park, East London",
+ODI,1996-11-03,Saqlain Mushtaq,,Pakistan,Zimbabwe,"Arbab Niaz Stadium, Peshawar",1st of 2 ODI hat-tricks
+ODI,1997-01-03,Eddo Brandes,,Zimbabwe,England,"Harare Sports Club, Harare",
+ODI,1997-01-16,Anthony Stuart,,Australia,Pakistan,"Melbourne Cricket Ground, Melbourne",
+ODI,1999-06-11,Saqlain Mushtaq,,Pakistan,Zimbabwe,"The Oval, London",2nd of 2 ODI hat-tricks (1999 World Cup)
+ODI,2001-12-08,Chaminda Vaas,,Sri Lanka,Zimbabwe,"Sinhalese Sports Club Ground, Colombo",1st of 2 ODI hat-tricks; finished with 8/19

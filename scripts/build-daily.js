@@ -1,0 +1,143 @@
+// Turns the question bank into small files the browser can load:
+//   web/data/players.json          -> [name, nation, fromYear, toYear] for every answerable player
+//   web/data/daily/YYYY-MM-DD.json -> the Daily Over: 6 balls (2 easy, 2 medium, 2 hard)
+//   web/data/practice/N.json       -> packs of 20 extra overs for Practice mode
+const fs = require('fs');
+const path = require('path');
+const ROOT = path.join(__dirname, '..');
+const Q = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'questions', f)));
+const cells = Q('cells.json');
+const cats = Object.fromEntries(Q('categories.json').map((c) => [c.id, c]));
+const players = Q('players.json');
+const OUT = path.join(ROOT, 'web', 'data');
+
+const START = process.argv[2] || '2026-12-18';
+const DAYS = +(process.argv[3] || 365);
+const NO_REPEAT_DAYS = 60;
+const PRACTICE_PACKS = 25; // x 20 overs
+
+// deterministic RNG so a rebuild gives the same overs
+let seed = 20261218;
+const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// ---------- one natural question per ball ----------
+// Subject: "an India player", "a CSK player", "a left-handed batter"; predicates: "has played T20Is", ...
+const STYLE_NOUN = { 'sty:lhb': 'left-handed batter', 'sty:lapace': 'left-arm pace bowler', 'sty:raf': 'right-arm fast bowler',
+  'sty:off': 'off-spinner', 'sty:leg': 'leg-spinner', 'sty:lspin': 'left-arm spinner' };
+const article = (w) => (/^[aeiou]/i.test(w) || /^(IPL|ODI|MI|RR|SRH|LSG|RCB)\b/.test(w) ? 'an ' : 'a ');
+function predicate(c) {
+  const L = c.label;
+  if (c.kind === 'country') return 'has played for ' + L;
+  if (c.kind === 'franchise') return 'has played for ' + L.replace(' (IPL)', '') + ' in the IPL';
+  if (c.kind === 'format') return c.id === 'fmt:IPL' ? 'has played in the IPL' : 'has played ' + L.replace('Played ', '');
+  if (c.kind === 'decade') return 'played ' + L.replace('Played ', '');
+  if (c.kind === 'host') return 'has played a match in ' + L.replace('Played in ', '').replace(' (any team)', '');
+  if (c.kind === 'region') return 'has played ' + L.replace('Played ', '').replace('in SENA', 'in SENA (South Africa, England, NZ, Australia)');
+  const rules = [[/^Played (exactly|fewer|100)/, 'has played $1'], [/^Played in a /, 'has played in a '], [/^Played (all|international)/, 'has played $1'],
+    [/^Played /, 'has played '], [/^Scored /, 'has scored '], [/^Took /, 'has taken '], [/^Made (\w+) debut/, 'has made their $1 debut'], [/^Made /, 'has made '],
+    [/^Out for /, 'has been out for '], [/^Hit /, 'has hit '], [/^Player of the Match/, 'has been Player of the Match'], [/^Captained /, 'has captained '],
+    [/^Hundred on /, 'has scored a hundred on '], [/^Won /, 'has won '], [/^Player of the Tournament/, 'has been Player of the Tournament'],
+    [/^IPL Man of the Tournament \/ MVP/, 'has been IPL Man of the Tournament (MVP)'], [/^ICC Cricketer of the Year \(Sobers Trophy\)/, 'has won the ICC Cricketer of the Year award (Sobers Trophy)'],
+    [/^([\d,]+\+ career)/, 'has $1']];
+  for (const [re, to] of rules) if (re.test(L)) return L.replace(re, to).replace(/ \(till 2023\)/, ' (up to 2023)');
+  return 'is ' + L.toLowerCase();
+}
+const CTX = new Set(['country', 'franchise', 'format', 'decade', 'venue', 'host', 'region', 'opponent']);
+const FMT_OBJ = { 'fmt:Test': 'Tests', 'fmt:ODI': 'ODIs', 'fmt:T20I': 'T20Is', 'fmt:IPL': 'in the IPL' };
+// modifier for a context category: "at Lord's", "against England", "in the 1980s", ...
+function modifier(c) {
+  const L = c.label;
+  switch (c.kind) {
+    case 'country': return 'for ' + L;
+    case 'franchise': return 'for ' + L.replace(' (IPL)', '') + (/IPL/.test(L) ? '' : '');
+    case 'format': return { 'fmt:Test': 'in a Test', 'fmt:ODI': 'in an ODI', 'fmt:T20I': 'in a T20I', 'fmt:IPL': 'in the IPL' }[c.id];
+    case 'decade': return 'in the ' + L.replace('Played in the ', '');
+    case 'venue': return 'at ' + L.replace('Played at ', '');
+    case 'host': return 'in ' + L.replace('Played in ', '').replace(' (any team)', '');
+    case 'region': return c.id === 'reg:SENA' ? 'away in SENA (South Africa, England, NZ, Australia)' : 'away in Asia';
+    case 'opponent': return L.replace('Played ', '');
+  }
+}
+function question(cell) {
+  const A = cats[cell.a], B = cats[cell.b];
+  const ctx = [A, B].filter((c) => CTX.has(c.kind));
+  const other = [A, B].find((c) => !CTX.has(c.kind));
+  const style = [A, B].find((c) => c.kind === 'style');
+  let subject = style ? STYLE_NOUN[style.id] : 'player';
+  let body;
+  if (cell.rel === 'joint' && ctx.length) {
+    // a country becomes the subject ("an India player") unless a style already is
+    const country = ctx.find((c) => c.kind === 'country');
+    if (country && !style) subject = country.label + ' player';
+    const mods = ctx.filter((c) => c !== country || style).map(modifier);
+    if (other && (other.kind === 'ach' || other.kind === 'tour')) {
+      body = predicate(other) + (mods.length ? ' ' + mods.join(' ') : '');           // the feat happened in that context
+    } else {
+      const fmt = ctx.find((c) => c.kind === 'format');
+      const rest = mods.filter((m, i) => ctx.filter((c) => c !== country || style)[i] !== fmt);
+      const played = fmt ? 'has played ' + FMT_OBJ[fmt.id] : 'has played';
+      const playedPart = (fmt || rest.length) ? (played + (rest.length ? ' ' + rest.join(' ') : '')) : '';
+      if (other && other.kind !== 'style') body = predicate(other) + (playedPart ? ' and ' + playedPart : '');
+      else body = playedPart || 'has played international cricket';
+    }
+  } else {
+    // independent clues: both must hold, not necessarily together
+    const preds = [A, B].filter((c) => c !== style).map(predicate);
+    if (!preds.length) preds.push('has played international cricket');
+    body = preds[0] + (preds[1] ? ' and ' + (preds[0].startsWith('has played ') && preds[1].startsWith('has played ') && A.kind === B.kind ? preds[1].slice(11) : preds[1]) : '');
+  }
+  return `Name ${article(subject)}${subject} who ${body.replace(/ \(wicketkeeper\)/, ' as wicketkeeper')}.`;
+}
+
+// remap player index -> compact index of answerable players only
+const used = new Set(); cells.forEach((c) => c.answers.forEach((a) => used.add(a[0])));
+const keep = [...used].sort((a, b) => a - b);
+const remap = new Map(keep.map((i, k) => [i, k]));
+fs.mkdirSync(path.join(OUT, 'daily'), { recursive: true });
+fs.mkdirSync(path.join(OUT, 'practice'), { recursive: true });
+fs.writeFileSync(path.join(OUT, 'players.json'), JSON.stringify(keep.map((i) => [players[i].name, players[i].nation, players[i].from, players[i].to])));
+
+const ball = (c) => ({
+  id: c.id, q: question(c), n: c.n, level: c.level,
+  answers: c.answers.map(([i, runs, m]) => [remap.get(i), runs, m]),
+});
+
+// pools by level; skip cells that only differ by a near-duplicate pair already in the same over
+const pools = { easy: [], medium: [], hard: [] };
+shuffle([...cells]).filter((c) => { const d = [c.a, c.b].find((x) => /^ach:debut:/.test(x)); if (!d) return true; const o = cats[d === c.a ? c.b : c.a]; return c.rel === 'joint' && ['venue', 'decade', 'host', 'opponent', 'region'].includes(o.kind); }).forEach((c) => pools[c.level].push(c));
+const lastUsed = new Map();
+const ptr = { easy: 0, medium: 0, hard: 0 };
+function take(level, day, over) {
+  const pool = pools[level];
+  for (let tries = 0; tries < pool.length; tries++) {
+    const c = pool[ptr[level]++ % pool.length];
+    if (lastUsed.has(c.id) && day - lastUsed.get(c.id) < NO_REPEAT_DAYS) continue;
+    // one over should not reuse a category
+    if (over.some((o) => o.a === c.a || o.b === c.b || o.a === c.b || o.b === c.a)) continue;
+    lastUsed.set(c.id, day);
+    return c;
+  }
+  throw new Error('pool exhausted: ' + level);
+}
+function makeOver(day) {
+  const over = [];
+  for (const lv of ['easy', 'medium', 'medium', 'hard', 'easy', 'hard']) over.push(take(lv, day, over));
+  return over;
+}
+
+const d0 = new Date(START + 'T00:00:00Z');
+const index = [];
+for (let k = 0; k < DAYS; k++) {
+  const date = new Date(d0.getTime() + k * 864e5).toISOString().slice(0, 10);
+  fs.writeFileSync(path.join(OUT, 'daily', date + '.json'), JSON.stringify({ no: k + 1, date, balls: makeOver(k).map(ball) }));
+  index.push(date);
+}
+for (let p = 0; p < PRACTICE_PACKS; p++) {
+  const overs = [];
+  for (let o = 0; o < 20; o++) overs.push(makeOver(DAYS + p * 20 + o).map(ball));
+  fs.writeFileSync(path.join(OUT, 'practice', p + '.json'), JSON.stringify(overs));
+}
+fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify({ start: START, days: DAYS, practicePacks: PRACTICE_PACKS, built: new Date().toISOString() }));
+const size = (d) => fs.readdirSync(d).reduce((s, f) => s + fs.statSync(path.join(d, f)).size, 0);
+console.log(`players ${keep.length}, daily ${DAYS} (${(size(path.join(OUT, 'daily')) / DAYS / 1024).toFixed(0)} KB avg), practice ${PRACTICE_PACKS} packs (${(size(path.join(OUT, 'practice')) / PRACTICE_PACKS / 1024).toFixed(0)} KB avg)`);

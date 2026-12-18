@@ -1,0 +1,28 @@
+{
+  "name": "silly-point",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "build:data": "node scripts/build-data.js",
+    "build:questions": "node scripts/build-questions.js",
+    "build:daily": "node scripts/build-daily.js",
+    "serve": "node scripts/serve.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parse": "^7.0.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  },
+  "allowScripts": {
+    "workerd@1.20261216.1": true,
+    "esbuild@0.28.2": true
+  },
+  "private": true
+}

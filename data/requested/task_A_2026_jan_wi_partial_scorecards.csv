@@ -1,0 +1,30 @@
+format,date,match_id,team,opponent,venue,player_name,player_id,runs,balls,sixes,out,wickets,runs_conceded,catches,stumpings,captain,player_of_match,note
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Brandon King,,4,4,0,yes,,,,,yes,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Evin Lewis,,4,11,0,yes,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Johnson Charles,,27,16,2,yes,,,,,no,no,WK
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Amir Jangoo,,3,9,0,yes,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Shimron Hetmyer,,3,7,0,yes,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Quentin Sampson,,30,24,2,yes,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Matthew Forde,,25,21,1,yes,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Gudakesh Motie,,28,15,2,yes,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Khary Pierre,,3,6,0,yes,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Shamar Joseph,,4,5,0,no,,,,,no,no,
+T20I,2026-01-19,,West Indies,Afghanistan,Dubai International Cricket Stadium,Jayden Seales,,3,2,0,no,,,,,no,no,
+T20I,2026-01-19,,Afghanistan,West Indies,Dubai International Cricket Stadium,Mujeeb Ur Rahman,,,,,,2,29,,,no,no,4.0 overs; batting unverified
+T20I,2026-01-19,,Afghanistan,West Indies,Dubai International Cricket Stadium,Azmatullah Omarzai,,,,,,0,12,,,no,no,3.0 overs; batting unverified
+T20I,2026-01-19,,Afghanistan,West Indies,Dubai International Cricket Stadium,Ziaur Rahman,,,,,,3,36,,,no,no,4.0 overs; batting unverified
+T20I,2026-01-19,,Afghanistan,West Indies,Dubai International Cricket Stadium,Rashid Khan,793463,,,,,2,19,,,yes,no,"4.0 overs, ER 4.75 -> 19 runs; batting unverified"
+T20I,2026-01-19,,Afghanistan,West Indies,Dubai International Cricket Stadium,Mohammad Nabi,,,,,,0,2,,,no,no,1.0 overs; batting unverified
+T20I,2026-01-19,,Afghanistan,West Indies,Dubai International Cricket Stadium,Noor Ahmad,,,,,,2,34,,,no,no,3.0 overs; batting unverified
+T20I,2026-01-19,,Afghanistan,West Indies,Dubai International Cricket Stadium,Gulbadin Naib,,,,,,0,9,,,no,no,1.0 overs; batting unverified
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Rahmanullah Gurbaz,,73,58,1,yes,,,,,no,no,WK
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Ibrahim Zadran,,28,27,0,yes,,,,,no,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Sediqullah Atal,,7,11,0,yes,,,,,no,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Darwish Rasooli,,4,6,0,yes,,,,,no,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Mohammad Nabi,,6,4,1,yes,,,,,no,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Gulbadin Naib,,7,9,0,no,,,,,no,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Rashid Khan,793463,0,1,0,yes,,,,,yes,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Shahidullah Kamal,,0,1,0,yes,,,,,no,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Mujeeb Ur Rahman,,4,3,0,yes,,,,,no,no,Run out
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Abdullah Ahmadzai,,0,0,0,no,,,,,no,no,
+T20I,2026-01-22,,Afghanistan,West Indies,Dubai International Cricket Stadium,Ziaur Rahman,,,,,,,,,,no,no,Did not bat
