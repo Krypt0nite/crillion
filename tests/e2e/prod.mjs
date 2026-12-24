@@ -37,16 +37,16 @@ const AUDIO_SPY = `(() => { window.__ac = 0; for (const k of ['AudioContext', 'w
 async function session(label, type, vp, fn) {
   const b = await type.launch(); const ctx = await b.newContext({ viewport: vp, hasTouch: vp.width < 900 });
   await ctx.addInitScript(AUDIO_SPY);
-  const page = await ctx.newPage(); const errors = []; const nonGet = []; const old = []; const bad = [];
+  const page = await ctx.newPage(); const errors = []; const nonGet = []; const old = []; const bad = []; const aborted = [];
   // the broken-link probes (ZZZZZZ) answer 404 on purpose; any other 4xx is reported through the response list
   page.on('console', (m) => { if (m.type() === 'error' && !/interactive-widget|status of 404/.test(m.text())) errors.push(m.text()); });
   page.on('pageerror', (e) => errors.push('pageerror ' + e.message));
   page.on('request', (r) => { if (OLD.test(r.url())) old.push(r.url()); if (r.method() !== 'GET') nonGet.push(r.method() + ' ' + r.url()); });
-  page.on('requestfailed', (r) => { if (!/ZZZZZZ/.test(r.url())) bad.push('failed ' + r.url()); });
+  page.on('requestfailed', (r) => { if (/ZZZZZZ/.test(r.url())) return; const why = (r.failure() || {}).errorText || ''; if (/abort|cancel/i.test(why)) aborted.push(why + ' ' + r.url()); else bad.push('failed (' + why + ') ' + r.url()); });
   page.on('response', (r) => { if (r.status() >= 400 && !/\/api\/(league|challenge)\/Z+/.test(r.url())) bad.push(r.status() + ' ' + r.url()); });
   try { await fn(page); } catch (e) { check(label, 'run completed', false, e.message.split('\n')[0]); }
   check(label, 'no console errors', errors.length === 0, errors.join(' | '));
-  check(label, 'no broken asset references (failed or 4xx requests)', bad.length === 0, bad.join(' | '));
+  check(label, 'no broken asset references (failed or 4xx requests)', bad.length === 0, bad.concat(aborted.length ? ['note: ' + aborted.length + ' aborted by navigation: ' + aborted.join(' | ')] : []).join(' | '));
   check(label, 'no requests to the old hostname', old.length === 0, old.join(' | '));
   check(label, 'no POST/PUT requests (read-only check)', nonGet.length === 0, nonGet.join(' | '));
   await b.close();

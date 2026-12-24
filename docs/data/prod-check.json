@@ -1,0 +1,399 @@
+{
+ "when": "2026-12-24T21:28:36.769Z",
+ "base": "https://silly-point.nocosal.workers.dev",
+ "note": "Read-only. Playwright emulation, not real devices.",
+ "total": 65,
+ "failed": 0,
+ "results": [
+  {
+   "where": "http",
+   "name": "homepage 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "where": "http",
+   "name": "page has no old hostname",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "http",
+   "name": "meta.json loads, no sound recordings configured (speaker hidden)",
+   "ok": true,
+   "detail": "{\"v2\":{\"firstDate\":\"2026-12-26\",\"practicePacks\":25,\"practiceDir\":\"practice2\"}}"
+  },
+  {
+   "where": "http",
+   "name": "yesterday's daily file served",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "where": "http",
+   "name": "a daily file 3 days ahead is NOT served (future guard)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "where": "http",
+   "name": "the last daily file of the year is NOT served",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "where": "http",
+   "name": "encoded future path is NOT served",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "where": "http",
+   "name": "practice pack served",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "where": "http",
+   "name": "leaderboard API answers (read)",
+   "ok": true,
+   "detail": "200 {\"day\":\"2026-12-24\",\"played\":0,\"avg\":null,\"top\":[],\"hist\":[0,0,0,0,0,0,0,0,0,0,0"
+  },
+  {
+   "where": "http",
+   "name": "league API answers a missing code cleanly",
+   "ok": true,
+   "detail": "404 {\"error\":\"no such league\"}"
+  },
+  {
+   "where": "http",
+   "name": "challenge API answers a missing id cleanly",
+   "ok": true,
+   "detail": "404 {\"error\":\"no such challenge\"}"
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "homepage: PLAY and Practice buttons visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "default muted: speaker hidden, no audio context",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "keyboard open (390x400): question, answer, PLAY SHOT, Leave it in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "nickname ABD is matched to a player",
+   "ok": true,
+   "detail": "{\"p\":293,\"runs\":2,\"m\":256,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "score-only feedback (no answer names shown before the scorecard)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "complete scorecard: 6 balls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "no audio after a whole over",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "Daily Over loads ball 1 (not answered, nothing posted)",
+   "ok": true,
+   "detail": "{\"no\":8,\"v\":1}"
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "a broken challenge link shows a clear message",
+   "ok": true,
+   "detail": "That challenge link is broken."
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "a broken league link does not break the page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "no broken asset references (failed or 4xx requests)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "no requests to the old hostname",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 390x844",
+   "name": "no POST/PUT requests (read-only check)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "homepage: PLAY and Practice buttons visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "default muted: speaker hidden, no audio context",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "keyboard open (390x400): question, answer, PLAY SHOT, Leave it in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "nickname ABD is matched to a player",
+   "ok": true,
+   "detail": "{\"p\":293,\"runs\":2,\"m\":7,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "score-only feedback (no answer names shown before the scorecard)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "complete scorecard: 6 balls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "no audio after a whole over",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "Daily Over loads ball 1 (not answered, nothing posted)",
+   "ok": true,
+   "detail": "{\"no\":8,\"v\":1}"
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "a broken challenge link shows a clear message",
+   "ok": true,
+   "detail": "That challenge link is broken."
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "a broken league link does not break the page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "no broken asset references (failed or 4xx requests)",
+   "ok": true,
+   "detail": "note: 1 aborted by navigation: Load request cancelled https://silly-point.nocosal.workers.dev/fonts/jetbrains-mono-latin-var.woff2"
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "no requests to the old hostname",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "webkit 390x844",
+   "name": "no POST/PUT requests (read-only check)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "homepage: PLAY and Practice buttons visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "default muted: speaker hidden, no audio context",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "nickname ABD is matched to a player",
+   "ok": true,
+   "detail": "{\"p\":293,\"runs\":0,\"m\":null,\"typed\":\"ABD\",\"kind\":\"wrong\",\"fuzzy\":true}"
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "score-only feedback (no answer names shown before the scorecard)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "complete scorecard: 6 balls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "no audio after a whole over",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "Daily Over loads ball 1 (not answered, nothing posted)",
+   "ok": true,
+   "detail": "{\"no\":8,\"v\":1}"
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "a broken challenge link shows a clear message",
+   "ok": true,
+   "detail": "That challenge link is broken."
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "a broken league link does not break the page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "no broken asset references (failed or 4xx requests)",
+   "ok": true,
+   "detail": "note: 1 aborted by navigation: NS_BINDING_ABORTED https://silly-point.nocosal.workers.dev/data/why.json"
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "no requests to the old hostname",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "firefox 1366x768",
+   "name": "no POST/PUT requests (read-only check)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "homepage: PLAY and Practice buttons visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "default muted: speaker hidden, no audio context",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "nickname ABD is matched to a player",
+   "ok": true,
+   "detail": "{\"p\":293,\"runs\":0,\"m\":null,\"typed\":\"ABD\",\"kind\":\"wrong\",\"fuzzy\":true}"
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "score-only feedback (no answer names shown before the scorecard)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "complete scorecard: 6 balls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "no audio after a whole over",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "Daily Over loads ball 1 (not answered, nothing posted)",
+   "ok": true,
+   "detail": "{\"no\":8,\"v\":1}"
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "a broken challenge link shows a clear message",
+   "ok": true,
+   "detail": "That challenge link is broken."
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "a broken league link does not break the page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "no broken asset references (failed or 4xx requests)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "no requests to the old hostname",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "where": "chromium 1366x768",
+   "name": "no POST/PUT requests (read-only check)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

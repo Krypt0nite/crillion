@@ -24,8 +24,9 @@ is kept in the repo.
 |---|---|---|---|---|
 | `run.mjs`: full practice + Daily #9 overs, edge cases, 13 sizes on Chromium / 7 on the others | 325/325 | 221/221 | 221/221 | **767/767** |
 | `robust.mjs`: rules by version, chips, failures, phone flow, 4 desktop sizes, 200% zoom, 9 sizes | 177/177 | 167/167 | 177/177 | **521/521** |
-| `sound.mjs`: real output via an analyser, source lifecycle, 60 s idle (Chromium) | 26/26 | 24/24 | 8/8 (no Web Audio: falls back to muted; output checks SKIPPED) | **58/58** |
-| `npm test` (data, rules v2, candidate selector) | | | | **36/36** |
+| `sound.mjs`: speaker hidden with no recordings, no audio context; with test cues: real output via an analyser, source lifecycle, 60 s idle (Chromium) | 30/30 | 28/28 | 12/12 (no Web Audio: falls back to muted; output checks SKIPPED) | **70/70** |
+| `npm test` (data, rules v2, daily guard, candidate selector) | | | | **37/37** |
+| `prod.mjs` against https://silly-point.nocosal.workers.dev after deploying `8d8d9541` (read-only: HTTP probes, then Chromium 390 and 1366, WebKit 390, Firefox 1366) | | | | **65/65** |
 
 ## Device rows
 
