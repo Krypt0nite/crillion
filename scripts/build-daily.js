@@ -9,7 +9,7 @@ const Q = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'questions', f)));
 const cells = Q('cells.json');
 const cats = Object.fromEntries(Q('categories.json').map((c) => [c.id, c]));
 const players = Q('players.json');
-const OUT = path.join(ROOT, 'web', 'data');
+const OUT = process.env.SP_OUT || path.join(ROOT, 'web', 'data'); // SP_OUT: rebuild the v1 schedule somewhere else (balance report)
 
 const START = process.argv[2] || '2026-12-18';
 const DAYS = +(process.argv[3] || 365);
@@ -25,6 +25,7 @@ const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math
 // matches played (IPL counts a lot), scaled down for careers that ended long ago; legends keep most of it.
 const FAMOUS = 40;   // fame at or above this = a known name
 const MIN_KNOWN = 5; // every ball needs at least this many known answers
+const EXPOSURE = []; // v2 reads this: weighted matches before any familiarity adjustment
 const fame = (() => {
   const pv = Object.values(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'processed', 'players.json'))));
   const cnt = {};
@@ -35,6 +36,7 @@ const fame = (() => {
     const raw = (c.Test || 0) * 1.3 + (c.ODI || 0) + (c.T20I || 0) * 0.8 + (c.IPL || 0) * 1.1;
     let rec = p.to >= 2012 ? 1 : p.to >= 2005 ? 0.75 : p.to >= 1990 ? 0.5 : 0.35;
     if (raw >= 200) rec = Math.max(rec, 0.8); // Kapil, Gavaskar, Lara...
+    EXPOSURE[i] = { raw, rec, matches: (c.Test || 0) + (c.ODI || 0) + (c.T20I || 0) + (c.IPL || 0) };
     return Math.round(raw * rec);
   });
 })();
@@ -55,12 +57,13 @@ function findPlayer(name) {
 function lev(a, b) { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
 const REQ = (f) => path.join(ROOT, 'data', 'requested', f);
-const listed = new Set(); const unmatched = [];
+const listed = new Set(); const unmatched = []; const TIER = new Map(); // player -> {tier, why}
 if (fs.existsSync(REQ('task_H_genz_familiarity.csv'))) {
   const FLOOR = { 3: 400, 2: 120, 1: 50 }; // known-name fame by tier
   for (const r of parse(fs.readFileSync(REQ('task_H_genz_familiarity.csv')), { columns: true })) {
     const i = findPlayer(r.name); if (i == null) { unmatched.push(r.name); continue; }
     fame[i] = Math.max(fame[i], FLOOR[r.tier] || 50); listed.add(i);
+    if (!TIER.has(i) || TIER.get(i).tier < +r.tier) TIER.set(i, { tier: +r.tier, why: (r.why_known || '').trim() });
   }
   // not on the list: still known if they played a lot recently, but pushed down
   fame.forEach((f, i) => { if (!listed.has(i)) fame[i] = Math.round(f * 0.35); });
@@ -108,7 +111,7 @@ function predicate(c) {
     [/^Hundred on /, 'has scored a hundred on '], [/^Won /, 'has won '], [/^Player of the Tournament/, 'has been Player of the Tournament'],
     [/^IPL Man of the Tournament \/ MVP/, 'has been IPL Man of the Tournament (MVP)'], [/^ICC Cricketer of the Year \(Sobers Trophy\)/, 'has won the ICC Cricketer of the Year award (Sobers Trophy)'],
     [/^([\d,]+\+ career)/, 'has $1']];
-  for (const [re, to] of rules) if (re.test(L)) return L.replace(re, to).replace(/ \(till 2023\)/, ' (up to 2023)');
+  for (const [re, to] of rules) if (re.test(L)) return L.replace(re, to).replace(/ \(till 2023\)/, ' (up to 2023)').replace(/ in an IPL$/, ' in an IPL match');
   return 'is ' + L.toLowerCase();
 }
 const CTX = new Set(['country', 'franchise', 'format', 'decade', 'venue', 'host', 'region', 'opponent']);
@@ -157,6 +160,9 @@ function question(cell) {
   }
   return `Name ${article(subject)}${subject} who ${body.replace(/ \(wicketkeeper\)/, ' as wicketkeeper')}.`;
 }
+
+module.exports = { cells, cats, players, fame, EXPOSURE, TIER, NICK, question, FAMOUS };
+if (require.main !== module) return;
 
 // remap player index -> compact index of answerable players only
 const used = new Set(); PLAYABLE.forEach((c) => c.answers.forEach((a) => used.add(a[0])));

@@ -1,0 +1,299 @@
+{
+  "version": 2,
+  "firstDate": "2026-12-26",
+  "notes": "Silly Point rules v2. Every number the v2 builder and the balance report use lives here. See docs/RULES_V2.md.",
+  "familiar": {
+    "threshold": 40,
+    "tierFloor": {
+      "1": 50,
+      "2": 120,
+      "3": 400
+    },
+    "unlistedFactor": 0.6,
+    "unlistedFactorNote": "v1 multiplied the exposure of everyone missing from the Gen Z list by 0.35. v2 uses 0.6: long recent careers stay familiar, and long-ago careers fade through the recency factor"
+  },
+  "difficulty": {
+    "weights": {
+      "scarcity": 0.35,
+      "complexity": 0.3,
+      "starScarcity": 0.25,
+      "era": 0.1
+    },
+    "knownBins": [
+      [
+        50,
+        5
+      ],
+      [
+        35,
+        15
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        15,
+        40
+      ],
+      [
+        10,
+        55
+      ],
+      [
+        8,
+        70
+      ],
+      [
+        5,
+        85
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "tier3Bins": [
+      [
+        8,
+        0
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        3,
+        30
+      ],
+      [
+        2,
+        50
+      ],
+      [
+        1,
+        75
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "eraCost": {
+      "1960": 90,
+      "1970": 80,
+      "1980": 65,
+      "1990": 45,
+      "2000": 25,
+      "2010": 10,
+      "2020": 5
+    },
+    "clueCost": {
+      "country": 5,
+      "franchise": 10,
+      "format": 10,
+      "style": 10,
+      "tour": 15,
+      "ach:century": 20,
+      "ach:captain": 20,
+      "award": 25,
+      "ach:double": 30,
+      "ach:hattrick": 35,
+      "career:milestone": 40,
+      "decade": 40,
+      "opponent": 45,
+      "host": 45,
+      "region": 45,
+      "venue": 60,
+      "career:exact": 95,
+      "ach:fifty": 20,
+      "ach:mom": 20,
+      "ach:debut": 25,
+      "ach:duck": 35,
+      "ach:fivefor": 30,
+      "ach:fourfor": 30,
+      "ach:sixes": 35,
+      "ach:debut100": 45,
+      "ach:tenwkts": 40,
+      "ach:stumping": 35,
+      "career:fewer": 60,
+      "career:100matches": 30,
+      "career:allformats": 25,
+      "career:twocountries": 40
+    },
+    "interaction": {
+      "styleMilestone": 10,
+      "twoCareerThresholds": 15,
+      "groundFeat": 25
+    },
+    "bands": [
+      [
+        12,
+        "very easy"
+      ],
+      [
+        20,
+        "easy"
+      ],
+      [
+        30,
+        "medium"
+      ],
+      [
+        45,
+        "hard"
+      ],
+      [
+        101,
+        "specialist"
+      ]
+    ],
+    "bandsNote": "Tuned on the real distribution of the 7,088 eligible questions (median D 17, p90 32). The prompt starting cutoffs (20/35/55/70) put 99.8% of questions in very easy or easy."
+  },
+  "over": {
+    "slots": [
+      {
+        "band": "very easy",
+        "seconds": 25,
+        "minTier3": 4,
+        "note": "familiar team/country opener"
+      },
+      {
+        "band": "easy",
+        "seconds": 25,
+        "minTier3": 2,
+        "note": "widely remembered achievement or franchise"
+      },
+      {
+        "band": "medium",
+        "seconds": 30,
+        "minTier3": 1,
+        "note": "recognizable two-clue question"
+      },
+      {
+        "band": "easy",
+        "seconds": 25,
+        "minTier3": 2,
+        "note": "recovery ball"
+      },
+      {
+        "band": "medium",
+        "seconds": 30,
+        "minTier3": 1,
+        "note": "a different theme"
+      },
+      {
+        "band": "hard",
+        "seconds": 40,
+        "minTier3": 1,
+        "note": "memorable challenge, still solvable"
+      }
+    ],
+    "minFamiliar": 8,
+    "maxVenueClues": 1,
+    "maxIpl": 3,
+    "maxPre2000": 1,
+    "maxJaccard": 0.65,
+    "cooldownDays": 120,
+    "fallbackCooldownDays": 60
+  },
+  "scoring": {
+    "floor": {
+      "very easy": 2,
+      "easy": 2,
+      "medium": 3,
+      "hard": 3,
+      "specialist": 3
+    },
+    "weights": {
+      "unfamiliarity": 0.55,
+      "contextual": 0.35,
+      "career": 0.1
+    },
+    "cutoffs": [
+      [
+        0.92,
+        6
+      ],
+      [
+        0.75,
+        5
+      ],
+      [
+        0.5,
+        4
+      ],
+      [
+        0.25,
+        3
+      ]
+    ],
+    "sixTopShareOfAll": 0.15,
+    "maxOnePayoutShare": 0.7,
+    "cutoffsNote": "Started at 0.95/0.85/0.65/0.35 (regular fan median 13, 69% in 12-20). Lowered once to 0.92/0.75/0.50/0.25 so more mid-familiar names earn 3-5. Fans unchanged."
+  },
+  "excludeFromStandard": {
+    "categoryPatterns": [
+      "^car:one:",
+      "^car:u10:"
+    ],
+    "pairRules": [
+      "duck x venue",
+      "venue x venue",
+      "venue x (career|decade|style|award|tour|host|region|opponent)",
+      "debut x (venue|decade|host|opponent|region)"
+    ],
+    "quarantinePatterns": [
+      "Afghanistan",
+      "^ach:capt:(Test|ODI)$",
+      "^ach:capt$"
+    ],
+    "quarantineNote": "Afghanistan has no matches from 2024 in the data. International captaincy stops at 2023. These questions are kept out of every v2 mode.",
+    "iconicVenues": [
+      "ven:Lord's",
+      "ven:The Oval",
+      "ven:MCG",
+      "ven:SCG",
+      "ven:Adelaide Oval",
+      "ven:The Gabba",
+      "ven:Eden Gardens",
+      "ven:Wankhede",
+      "ven:Chepauk",
+      "ven:Kotla / Arun Jaitley",
+      "ven:Chinnaswamy",
+      "ven:Motera / Narendra Modi",
+      "ven:Wanderers",
+      "ven:Newlands",
+      "ven:Sharjah",
+      "ven:Dubai",
+      "ven:Old Trafford",
+      "ven:Galle",
+      "ven:Uppal, Hyderabad",
+      "ven:Mohali / Mullanpur",
+      "ven:Sawai Mansingh, Jaipur"
+    ],
+    "iconicVenuesNote": "Any other ground counts as obscure venue trivia and stays out of standard play.",
+    "defunctFranchises": [
+      "ipl:Deccan Chargers",
+      "ipl:Kochi Tuskers",
+      "ipl:Pune Warriors",
+      "ipl:Gujarat Lions",
+      "ipl:Rising Pune Supergiant"
+    ],
+    "indianVenues": [
+      "ven:Eden Gardens",
+      "ven:Wankhede",
+      "ven:Chepauk",
+      "ven:Kotla / Arun Jaitley",
+      "ven:Chinnaswamy",
+      "ven:Motera / Narendra Modi",
+      "ven:Uppal, Hyderabad",
+      "ven:Mohali / Mullanpur",
+      "ven:Sawai Mansingh, Jaipur"
+    ],
+    "minorTeamsNoVenue": [
+      "team:Ireland",
+      "team:Zimbabwe"
+    ]
+  }
+}

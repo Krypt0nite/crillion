@@ -4,10 +4,12 @@
 //   GET  /api/board?date=&uid=                                      today's global board
 //   POST /api/league         {name, uid}                           create a friends league → {code}
 //   GET  /api/league/CODE?date=&uid=                               league: today + all-time table
-//   POST /api/challenge      {pack, over, uid, name, picks[6]}      start a head-to-head on a practice over → {id}
+//   POST /api/challenge      {pack, over, pv?, uid, name, picks[6]} start a head-to-head on a practice over → {id}  (pv 2 = rules v2 packs, pv 3 = newer selector packs)
 //   GET  /api/challenge/ID                                         challenge: the over + everyone's scores
 //   POST /api/challenge/ID   {uid, name, picks[6]}                 answer a challenge
 import { DurableObject } from 'cloudflare:workers';
+import { score } from './score.js';
+import { dailyAllowed } from './dates.js';
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 const bad = (msg, status = 400) => json({ error: msg }, status);
@@ -16,21 +18,21 @@ const okUid = (u) => typeof u === 'string' && /^[a-z0-9]{8,32}$/i.test(u);
 const okPicks = (p) => Array.isArray(p) && p.length === 6 && p.every((x) => x === null || (Number.isInteger(x) && x >= 0 && x < 100000));
 const code = (n) => { const a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let s = ''; for (const b of crypto.getRandomValues(new Uint8Array(n))) s += a[b % a.length]; return s; };
 
-// runs for each pick, checked against the over's own answer lists
-function score(balls, picks) {
-  const runs = balls.map((b, i) => { const hit = picks[i] == null ? null : b.answers.find((a) => a[0] === picks[i]); return hit ? hit[1] : 0; });
-  return { runs, total: runs.reduce((s, r) => s + r, 0) };
-}
 async function asset(env, req, path) {
   const r = await env.ASSETS.fetch(new Request(new URL(path, req.url)));
   return r.ok ? r.json() : null;
 }
+// challenges made before rules v2 have no pv and keep scoring against the original packs
+// pv 3 = rules v2 packs from the newer question selector (data/practice3, served once released)
+const practicePath = (pv, pack) => (pv === 3 ? `/data/practice3/${pack}.json` : pv === 2 ? `/data/practice2/${pack}.json` : `/data/practice/${pack}.json`);
 const stub = (env, name) => env.BOARD.get(env.BOARD.idFromName(name));
 const dayOk = (d) => { if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return false; const t = Date.parse(d + 'T00:00:00Z'); return Math.abs(t - Date.now()) < 40 * 3600e3; };
 
 export default {
   async fetch(req, env) {
     const url = new URL(req.url); const p = url.pathname;
+    // future Daily Overs stay private until their date has started somewhere (local wrangler dev is exempt for tests)
+    if (!/^(127\.0\.0\.1|localhost)$/.test(url.hostname) && !dailyAllowed(p)) return new Response('Not found', { status: 404, headers: { 'cache-control': 'no-store' } });
     if (!p.startsWith('/api/')) return env.ASSETS.fetch(req);
     try {
       if (p === '/api/score' && req.method === 'POST') {
@@ -38,6 +40,8 @@ export default {
         if (!dayOk(b.date) || !okUid(b.uid) || !name || !okPicks(b.picks)) return bad('bad score');
         const over = await asset(env, req, `/data/daily/${b.date}.json`);
         if (!over) return bad('no over for that day', 404);
+        // the over file carries its rules version; a client on another version is told, never silently rescored
+        if (b.v != null && b.v !== (over.v || 1)) return bad('schedule version mismatch', 409);
         const s = score(over.balls, b.picks);
         const row = { day: b.date, uid: b.uid, name, total: s.total, runs: s.runs };
         const g = await stub(env, 'global').add(row);
@@ -62,10 +66,11 @@ export default {
       }
       if (p === '/api/challenge' && req.method === 'POST') {
         const b = await req.json(); const name = clean(b.name);
+        const pv = b.pv === 2 || b.pv === 3 ? b.pv : 1;
         if (!okUid(b.uid) || !name || !okPicks(b.picks) || !Number.isInteger(b.pack) || !Number.isInteger(b.over)) return bad('bad challenge');
-        const pack = await asset(env, req, `/data/practice/${b.pack}.json`); const balls = pack && pack[b.over]; if (!balls) return bad('no such over', 404);
+        const pack = await asset(env, req, practicePath(pv, b.pack)); const balls = pack && pack[b.over]; if (!balls) return bad('no such over', 404);
         const id = code(8); const s = stub(env, 'ch:' + id);
-        await s.init({ kind: 'challenge', pack: b.pack, over: b.over, owner: name, created: Date.now() });
+        await s.init({ kind: 'challenge', pack: b.pack, over: b.over, pv, owner: name, created: Date.now() });
         const sc = score(balls, b.picks); await s.add({ day: 'c', uid: b.uid, name, total: sc.total, runs: sc.runs, picks: b.picks });
         return json({ id, ...sc });
       }
@@ -73,7 +78,7 @@ export default {
         const s = stub(env, 'ch:' + m[1]); const meta = await s.meta(); if (!meta) return bad('no such challenge', 404);
         if (req.method === 'POST') {
           const b = await req.json(); const name = clean(b.name); if (!okUid(b.uid) || !name || !okPicks(b.picks)) return bad('bad answer');
-          const pack = await asset(env, req, `/data/practice/${meta.pack}.json`); const sc = score(pack[meta.over], b.picks);
+          const pack = await asset(env, req, practicePath(meta.pv, meta.pack)); const sc = score(pack[meta.over], b.picks);
           await s.add({ day: 'c', uid: b.uid, name, total: sc.total, runs: sc.runs, picks: b.picks });
         }
         return json({ id: m[1], ...meta, players: await s.entries('c') });

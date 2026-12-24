@@ -2,3 +2,15 @@ node_modules/
 .wrangler/
 .dev.vars
 data/raw/
+candidate/
+docs/screenshots/local/
+
+# Daily Overs hold future answers: kept on disk for deploys (wrangler uploads web/ from disk), never in Git.
+# Rebuild with: node scripts/build-daily.js && node scripts/build-v2.js (deterministic), and keep a private backup.
+web/data/daily/
+# local reports that quote future Daily Overs (spoilers): regenerate with npm run balance / npm run build:v2 -- --dry
+docs/BALANCE.md
+docs/data/balance.json
+docs/data/v2-build-report.json
+preview/
+docs/data/candidate-summary.json

@@ -1,7 +1,8 @@
 // Tiny static server for local testing: node scripts/serve.js  ->  http://localhost:5173
+// SP_ROOT=preview node scripts/serve.js serves another folder (e.g. the candidate preview); APIs are not available here.
 const http = require('http'); const fs = require('fs'); const path = require('path');
-const ROOT = path.join(__dirname, '..', 'web'); const PORT = +process.env.PORT || 5173;
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
+const ROOT = path.resolve(path.join(__dirname, '..'), process.env.SP_ROOT || 'web'); const PORT = +process.env.PORT || 5173;
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg' };
 http.createServer((req, res) => {
   const p = path.normalize(decodeURIComponent(req.url.split('?')[0])).replace(/^([/\\])+/, '');
   const f = path.join(ROOT, p || 'index.html');

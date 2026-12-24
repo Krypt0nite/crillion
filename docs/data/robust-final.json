@@ -1,0 +1,3655 @@
+{
+ "when": "2026-12-24T21:21:43.514Z",
+ "note": "Playwright emulation on Windows. Not real iPhone/Android hardware.",
+ "total": 521,
+ "failed": 0,
+ "results": [
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "home on 25 Dec (daily v1, practice v2): both rule sets shown separately",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "Daily #8 (v1) in play: classic rules, a single is possible",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi. Rarer correct names score more, up to a"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "home on 26 Dec (both v2): one rule set",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "Daily #9 (v2) in play: current rules with the 2/3 floors",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi. Rarer correct names score more, up to a"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "practice in play: current rules",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames a"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "help is short: 4 essentials, details collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "legacy v1 challenge link on a first visit: classic rules",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "score screen: the just-played chip is the only highlighted chip",
+   "ok": true,
+   "detail": "{\"now\":0,\"just\":1}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "next ball: only the current chip is highlighted",
+   "ok": true,
+   "detail": "{\"now\":1,\"just\":0}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "players.json fails: retry message and button shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "retry loads the game",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "practice pack fails: toast tells the player to tap again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "second tap starts practice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "storage throws, no canvas, no fonts, no nicknames: a ball still scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no page errors with optional parts missing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "localStorage blocked entirely: practice still starts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no page errors with storage blocked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no showModal: How to Play opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no showModal: How to Play closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no page errors without dialog support",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "cold load and cached reload both reach the home screen",
+   "ok": true,
+   "detail": "cold 234 ms, reload 117 ms (local server)"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: sound toggle reachable, >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":4,\"bottom\":48,\"right\":259,\"H\":300,\"W\":320}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: #answer reachable",
+   "ok": true,
+   "detail": "28,154 148x48 in 320x300"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: #answerForm button[type=submit] reachable",
+   "ok": true,
+   "detail": "184,154 108x48 in 320x300"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "nickname ABD resolves to a player",
+   "ok": true,
+   "detail": "{\"p\":293,\"runs\":0,\"m\":null,\"typed\":\"ABD\",\"kind\":\"wrong\",\"fuzzy\":true}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "Go/Enter pressed twice: one pick, still on that ball",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "tab switch mid-ball: same ball still open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #question in view",
+   "ok": true,
+   "detail": "42,126 760x49 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #answer in view",
+   "ok": true,
+   "detail": "42,183 607x54 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "659,183 143x54 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #leaveBtn in view",
+   "ok": true,
+   "detail": "344,249 157x44 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "rotate back: answer box in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "search in all answers finds the player",
+   "ok": true,
+   "detail": "1 rows"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "phone flow: no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "1366x768",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "606,621 102x127 in 1366x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1366x768",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "691,631 72x120 in 1366x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1366x768",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1366x768",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1366x768",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "503,257 360x141 in 1366x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1366x768",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "503,414 360x51 in 1366x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x720",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "567,582 95x119 in 1280x720"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x720",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "648,592 68x113 in 1280x720"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x720",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x720",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x720",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "460,237 360x141 in 1280x720"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x720",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "460,394 360x51 in 1280x720"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1440x700",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "649,566 93x116 in 1440x700"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1440x700",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "727,576 66x109 in 1440x700"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1440x700",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1440x700",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1440x700",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "540,228 360x141 in 1440x700"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1440x700",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "540,385 360x51 in 1440x700"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x600",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "580,485 79x99 in 1280x600"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x600",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "646,493 56x94 in 1280x600"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x600",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x600",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x600",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "460,185 360x141 in 1280x600"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1280x600",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "460,342 360x51 in 1280x600"
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: #playDaily reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: #playPractice reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "30,126 623x25 in 683x384"
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "30,159 470x54 in 683x384"
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "510,159 143x54 in 683x384"
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "263,225 157x44 in 683x384"
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "score screen: NEXT BALL reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "no horizontal overflow in play",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "home: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "home: #playDaily reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "home: #playPractice reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "30,126 580x25 in 640x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "30,159 427x54 in 640x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "467,159 143x54 in 640x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "242,225 157x44 in 640x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "score screen: NEXT BALL reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "no horizontal overflow in play",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":198,\"H\":568,\"W\":320}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":257,\"H\":568,\"W\":320}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "28,148 264x49 in 320x568"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "28,211 264x54 in 320x568"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "28,298 264x54 in 320x568"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "82,364 157x44 in 320x568"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "8,8 44x44 in 320x568"
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "320x568",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":238,\"H\":640,\"W\":360}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":297,\"H\":640,\"W\":360}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "28,148 304x74 in 360x640"
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "28,236 304x54 in 360x640"
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "28,323 304x54 in 360x640"
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "102,389 157x44 in 360x640"
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "8,8 44x44 in 360x640"
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "360x640",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":253,\"H\":667,\"W\":375}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":295,\"H\":667,\"W\":375}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 311x74 in 375x667"
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,238 311x54 in 375x667"
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,325 311x54 in 375x667"
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "109,391 157x44 in 375x667"
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 375x667"
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "375x667",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":268,\"H\":844,\"W\":390}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":310,\"H\":844,\"W\":390}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 326x51 in 390x844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,215 326x54 in 390x844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,302 326x54 in 390x844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "117,368 157x44 in 390x844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 390x844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":308,\"H\":932,\"W\":430}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":350,\"H\":932,\"W\":430}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 366x84 in 430x932"
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,248 366x54 in 430x932"
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,335 366x54 in 430x932"
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "137,401 157x44 in 430x932"
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 430x932"
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "430x932",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":710,\"H\":390,\"W\":844}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":734,\"H\":390,\"W\":844}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "42,126 760x25 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "42,159 607x54 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "659,159 143x54 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "344,225 157x44 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "26,8 44x44 in 844x390"
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "844x390",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":618,\"H\":360,\"W\":740}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":642,\"H\":360,\"W\":740}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "30,126 680x49 in 740x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "30,183 527x54 in 740x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "567,183 143x54 in 740x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "292,249 157x44 in 740x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "14,8 44x44 in 740x360"
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "740x360",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":582,\"H\":1024,\"W\":768}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":606,\"H\":1024,\"W\":768}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "96,150 576x65 in 768x1024"
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "96,229 423x54 in 768x1024"
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "529,229 143x54 in 768x1024"
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "306,295 157x44 in 768x1024"
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "78,8 44x44 in 768x1024"
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "768x1024",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":710,\"H\":768,\"W\":1024}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":734,\"H\":768,\"W\":1024}"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "224,150 576x65 in 1024x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "224,229 423x54 in 1024x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "657,229 143x54 in 1024x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "434,295 157x44 in 1024x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "206,8 44x44 in 1024x768"
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "1024x768",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "home on 25 Dec (daily v1, practice v2): both rule sets shown separately",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "Daily #8 (v1) in play: classic rules, a single is possible",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi. Rarer correct names score more, up to a"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "home on 26 Dec (both v2): one rule set",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "Daily #9 (v2) in play: current rules with the 2/3 floors",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi. Rarer correct names score more, up to a"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "practice in play: current rules",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames a"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "help is short: 4 essentials, details collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "legacy v1 challenge link on a first visit: classic rules",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "score screen: the just-played chip is the only highlighted chip",
+   "ok": true,
+   "detail": "{\"now\":0,\"just\":1}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "next ball: only the current chip is highlighted",
+   "ok": true,
+   "detail": "{\"now\":1,\"just\":0}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "players.json fails: retry message and button shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "retry loads the game",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "practice pack fails: toast tells the player to tap again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "second tap starts practice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "storage throws, no canvas, no fonts, no nicknames: a ball still scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no page errors with optional parts missing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "localStorage blocked entirely: practice still starts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no page errors with storage blocked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no showModal: How to Play opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no showModal: How to Play closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no page errors without dialog support",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "cold load and cached reload both reach the home screen",
+   "ok": true,
+   "detail": "cold 248 ms, reload 139 ms (local server)"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: sound toggle reachable, >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":257,\"H\":300,\"W\":320}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: #answer reachable",
+   "ok": true,
+   "detail": "30,206 125x54 in 320x300"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: #answerForm button[type=submit] reachable",
+   "ok": true,
+   "detail": "165,206 125x54 in 320x300"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "nickname ABD resolves to a player",
+   "ok": true,
+   "detail": "{\"p\":293,\"runs\":0,\"m\":null,\"typed\":\"ABD\",\"kind\":\"wrong\",\"fuzzy\":true}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "Go/Enter pressed twice: one pick, still on that ball",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "tab switch mid-ball: same ball still open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #question in view",
+   "ok": true,
+   "detail": "42,126 760x24 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #answer in view",
+   "ok": true,
+   "detail": "42,158 607x54 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "659,158 143x54 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #leaveBtn in view",
+   "ok": true,
+   "detail": "344,224 157x44 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "rotate back: answer box in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "search in all answers finds the player",
+   "ok": true,
+   "detail": "5 rows"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "phone flow: no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "1366x768",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "605,621 102x127 in 1366x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1366x768",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "691,632 72x120 in 1366x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1366x768",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1366x768",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1366x768",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "503,257 360x141 in 1366x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1366x768",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "503,414 360x51 in 1366x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x720",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "568,583 95x119 in 1280x720"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x720",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "647,592 68x113 in 1280x720"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x720",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x720",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x720",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "460,237 360x141 in 1280x720"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x720",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "460,394 360x51 in 1280x720"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1440x700",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "649,566 93x116 in 1440x700"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1440x700",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "727,576 66x109 in 1440x700"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1440x700",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1440x700",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1440x700",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "540,228 360x141 in 1440x700"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1440x700",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "540,385 360x51 in 1440x700"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x600",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "580,486 79x99 in 1280x600"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x600",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "647,493 56x94 in 1280x600"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x600",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x600",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x600",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "460,185 360x141 in 1280x600"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1280x600",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "460,342 360x51 in 1280x600"
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: #playDaily reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: #playPractice reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "31,127 622x48 in 683x384"
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "31,183 468x54 in 683x384"
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "509,183 144x54 in 683x384"
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "263,249 157x44 in 683x384"
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "score screen: NEXT BALL reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "no horizontal overflow in play",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "home: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "home: #playDaily reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "home: #playPractice reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "31,127 579x48 in 640x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "31,183 425x54 in 640x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "466,183 144x54 in 640x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "242,249 157x44 in 640x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "score screen: NEXT BALL reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "no horizontal overflow in play",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "640x360@2x (1280x720 at 200%)",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":198,\"H\":568,\"W\":320}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":257,\"H\":568,\"W\":320}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "28,148 264x72 in 320x568"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "28,234 264x54 in 320x568"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "28,320 264x54 in 320x568"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "82,386 157x44 in 320x568"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "8,8 44x44 in 320x568"
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "320x568",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":238,\"H\":640,\"W\":360}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":297,\"H\":640,\"W\":360}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "28,148 304x72 in 360x640"
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "28,234 304x54 in 360x640"
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "28,320 304x54 in 360x640"
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "102,386 157x44 in 360x640"
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "8,8 44x44 in 360x640"
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "360x640",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":253,\"H\":667,\"W\":375}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":295,\"H\":667,\"W\":375}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 311x48 in 375x667"
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,212 311x54 in 375x667"
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,298 311x54 in 375x667"
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "109,364 157x44 in 375x667"
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 375x667"
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "375x667",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":268,\"H\":844,\"W\":390}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":310,\"H\":844,\"W\":390}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 326x75 in 390x844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,239 326x54 in 390x844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,325 326x54 in 390x844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "117,391 157x44 in 390x844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 390x844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":308,\"H\":932,\"W\":430}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":350,\"H\":932,\"W\":430}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 366x54 in 430x932"
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,218 366x54 in 430x932"
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,304 366x54 in 430x932"
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "137,370 157x44 in 430x932"
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 430x932"
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "430x932",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":710,\"H\":390,\"W\":844}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":734,\"H\":390,\"W\":844}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "42,126 760x24 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "42,158 607x54 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "659,158 143x54 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "344,224 157x44 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "26,8 44x44 in 844x390"
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "844x390",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":618,\"H\":360,\"W\":740}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":642,\"H\":360,\"W\":740}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "30,126 680x48 in 740x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "30,182 527x54 in 740x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "567,182 143x54 in 740x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "292,248 157x44 in 740x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "14,8 44x44 in 740x360"
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "740x360",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":582,\"H\":1024,\"W\":768}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":606,\"H\":1024,\"W\":768}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "96,150 576x64 in 768x1024"
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "96,228 423x54 in 768x1024"
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "529,228 143x54 in 768x1024"
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "306,294 157x44 in 768x1024"
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "78,8 44x44 in 768x1024"
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "768x1024",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":710,\"H\":768,\"W\":1024}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":734,\"H\":768,\"W\":1024}"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "224,150 576x64 in 1024x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "224,228 423x54 in 1024x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "657,228 143x54 in 1024x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "434,294 157x44 in 1024x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "206,8 44x44 in 1024x768"
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "1024x768",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "home on 25 Dec (daily v1, practice v2): both rule sets shown separately",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "Daily #8 (v1) in play: classic rules, a single is possible",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi. Rarer correct names score more, up to a"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "home on 26 Dec (both v2): one rule set",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "Daily #9 (v2) in play: current rules with the 2/3 floors",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi. Rarer correct names score more, up to a"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "practice in play: current rules",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames a"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "help is short: 4 essentials, details collapsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "legacy v1 challenge link on a first visit: classic rules",
+   "ok": true,
+   "detail": "Six balls, one question each, like \"Name an Indian player who has played for CSK.\" Type any player who fits. Nicknames and small typos are fine: SKY, ABD, Mahi."
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "score screen: the just-played chip is the only highlighted chip",
+   "ok": true,
+   "detail": "{\"now\":0,\"just\":1}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "next ball: only the current chip is highlighted",
+   "ok": true,
+   "detail": "{\"now\":1,\"just\":0}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "players.json fails: retry message and button shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "retry loads the game",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "practice pack fails: toast tells the player to tap again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "second tap starts practice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "storage throws, no canvas, no fonts, no nicknames: a ball still scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no page errors with optional parts missing",
+   "ok": true,
+   "detail": "[JavaScript Error: \"downloadable font: download failed (font-family: \"Inter\" style:normal weight:100..900 stretch:100 src index:0): status=2147500037 source: http://127.0.0.1:8794/fonts/inter-latin-var.woff2\"] | [JavaScript Error: \"downloadable font: download failed (font-family: \"Barlow Condensed\" style:normal weight:800 stretch:100 src index:0): status=2147500037 source: http://127.0.0.1:8794/fonts/barlow-condensed-800.woff2\"] | [JavaScript Error: \"downloadable font: download failed (font-family: \"JetBrains Mono\" style:normal weight:100..800 stretch:100 src index:0): status=2147500037 source: http://127.0.0.1:8794/fonts/jetbrains-mono-latin-var.woff2\"]"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "localStorage blocked entirely: practice still starts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no page errors with storage blocked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no showModal: How to Play opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no showModal: How to Play closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no page errors without dialog support",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "cold load and cached reload both reach the home screen",
+   "ok": true,
+   "detail": "cold 403 ms, reload 391 ms (local server)"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: sound toggle reachable, >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":4,\"bottom\":48,\"right\":259,\"H\":300,\"W\":320}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: #answer reachable",
+   "ok": true,
+   "detail": "28,154 148x48 in 320x300"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x300 kb",
+   "name": "keyboard open at 320px: #answerForm button[type=submit] reachable",
+   "ok": true,
+   "detail": "184,154 108x48 in 320x300"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "nickname ABD resolves to a player",
+   "ok": true,
+   "detail": "{\"p\":293,\"runs\":2,\"m\":168,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "Go/Enter pressed twice: one pick, still on that ball",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "tab switch mid-ball: same ball still open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #question in view",
+   "ok": true,
+   "detail": "42,126 760x25 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #answer in view",
+   "ok": true,
+   "detail": "42,159 607x54 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "659,159 143x54 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390 rotated",
+   "name": "rotate to landscape: #leaveBtn in view",
+   "ok": true,
+   "detail": "344,225 157x44 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "rotate back: answer box in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "search in all answers finds the player",
+   "ok": true,
+   "detail": "1 rows"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "phone flow: no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "1366x768",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "606,621 102x127 in 1366x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1366x768",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "691,631 72x120 in 1366x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1366x768",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1366x768",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1366x768",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "503,257 360x141 in 1366x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1366x768",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "503,414 360x51 in 1366x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x720",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "567,582 95x119 in 1280x720"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x720",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "648,592 68x113 in 1280x720"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x720",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x720",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x720",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "460,237 360x141 in 1280x720"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x720",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "460,394 360x51 in 1280x720"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1440x700",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "649,566 93x116 in 1440x700"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1440x700",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "727,576 66x109 in 1440x700"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1440x700",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1440x700",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1440x700",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "540,228 360x141 in 1440x700"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1440x700",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "540,385 360x51 in 1440x700"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x600",
+   "name": "question: #bowler not clipped",
+   "ok": true,
+   "detail": "580,485 80x99 in 1280x600"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x600",
+   "name": "question: .umpire not clipped",
+   "ok": true,
+   "detail": "646,493 56x94 in 1280x600"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x600",
+   "name": "score screen: result slip and NEXT BALL share a centre line and width",
+   "ok": true,
+   "detail": "{\"dx\":0,\"dw\":0,\"slipH\":141}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x600",
+   "name": "score screen: compact slip (<= 150px tall)",
+   "ok": true,
+   "detail": "141"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x600",
+   "name": "score screen: #slip in view",
+   "ok": true,
+   "detail": "460,185 360x141 in 1280x600"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1280x600",
+   "name": "score screen: #nextBtn in view",
+   "ok": true,
+   "detail": "460,342 360x51 in 1280x600"
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: #playDaily reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "home: #playPractice reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "30,126 623x49 in 683x384"
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "30,183 470x54 in 683x384"
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "510,183 143x54 in 683x384"
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "263,249 157x44 in 683x384"
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "score screen: NEXT BALL reachable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "no horizontal overflow in play",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "683x384@2x (1366x768 at 200%)",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":198,\"H\":568,\"W\":320}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":257,\"H\":568,\"W\":320}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "28,148 264x74 in 320x568"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "28,236 264x54 in 320x568"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "28,323 264x54 in 320x568"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "82,389 157x44 in 320x568"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "8,8 44x44 in 320x568"
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "320x568",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":238,\"H\":640,\"W\":360}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":297,\"H\":640,\"W\":360}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "28,148 304x74 in 360x640"
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "28,236 304x54 in 360x640"
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "28,323 304x54 in 360x640"
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "102,389 157x44 in 360x640"
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "8,8 44x44 in 360x640"
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "360x640",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":253,\"H\":667,\"W\":375}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":295,\"H\":667,\"W\":375}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 311x74 in 375x667"
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,238 311x54 in 375x667"
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,325 311x54 in 375x667"
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "109,391 157x44 in 375x667"
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 375x667"
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "375x667",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":268,\"H\":844,\"W\":390}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":310,\"H\":844,\"W\":390}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 326x76 in 390x844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,240 326x54 in 390x844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,327 326x54 in 390x844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "117,393 157x44 in 390x844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 390x844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":308,\"H\":932,\"W\":430}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":350,\"H\":932,\"W\":430}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "32,150 366x56 in 430x932"
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "32,220 366x54 in 430x932"
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "32,307 366x54 in 430x932"
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "137,373 157x44 in 430x932"
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "12,8 44x44 in 430x932"
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "430x932",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":710,\"H\":390,\"W\":844}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":734,\"H\":390,\"W\":844}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "42,126 760x25 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "42,159 607x54 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "659,159 143x54 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "344,225 157x44 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "26,8 44x44 in 844x390"
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "844x390",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":618,\"H\":360,\"W\":740}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":642,\"H\":360,\"W\":740}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "30,126 680x25 in 740x360"
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "30,159 527x54 in 740x360"
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "567,159 143x54 in 740x360"
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "292,225 157x44 in 740x360"
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "14,8 44x44 in 740x360"
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "740x360",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":582,\"H\":1024,\"W\":768}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":606,\"H\":1024,\"W\":768}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "96,150 576x65 in 768x1024"
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "96,229 423x54 in 768x1024"
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "529,229 143x54 in 768x1024"
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "306,295 157x44 in 768x1024"
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "78,8 44x44 in 768x1024"
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "768x1024",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "home: buttons in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "home: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":14,\"bottom\":58,\"right\":710,\"H\":768,\"W\":1024}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "in play: sound toggle (when configured) visible and >= 44px",
+   "ok": true,
+   "detail": "{\"w\":44,\"h\":44,\"top\":8,\"bottom\":52,\"right\":734,\"H\":768,\"W\":1024}"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "question: #question in view",
+   "ok": true,
+   "detail": "224,150 576x65 in 1024x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "question: #answer in view",
+   "ok": true,
+   "detail": "224,229 423x54 in 1024x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "question: #answerForm button[type=submit] in view",
+   "ok": true,
+   "detail": "657,229 143x54 in 1024x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "question: #leaveBtn in view",
+   "ok": true,
+   "detail": "434,295 157x44 in 1024x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "question: #homeBtn in view",
+   "ok": true,
+   "detail": "206,8 44x44 in 1024x768"
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "score screen: slip and button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "1024x768",
+   "name": "no console errors",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

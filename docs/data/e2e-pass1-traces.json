@@ -1,0 +1,2610 @@
+{
+ "when": "2026-12-24T18:30:04.702Z",
+ "total": 345,
+ "failed": 0,
+ "results": [
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #question visible",
+   "ok": true,
+   "detail": "172-277 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #answer visible",
+   "ok": true,
+   "detail": "291-347 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "357-419 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #leaveBtn visible",
+   "ok": true,
+   "detail": "429-458 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #question visible",
+   "ok": true,
+   "detail": "172-224 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #answer visible",
+   "ok": true,
+   "detail": "238-294 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "304-366 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #leaveBtn visible",
+   "ok": true,
+   "detail": "376-405 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "refresh after ball 3 restores the score screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #question visible",
+   "ok": true,
+   "detail": "172-277 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #answer visible",
+   "ok": true,
+   "detail": "291-347 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "357-419 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #leaveBtn visible",
+   "ok": true,
+   "detail": "429-458 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "scorecard lists all six balls",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "two misses are dots",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "review explains the misses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "view all lists every valid answer",
+   "ok": true,
+   "detail": "59/59"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "refresh after ball 6 restores the scorecard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "share text has no answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 1 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 2 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 3 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "refresh after ball 3 restores the score screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 4 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 5 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #question visible",
+   "ok": true,
+   "detail": "172-225 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #answer visible",
+   "ok": true,
+   "detail": "239-295 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "305-367 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #leaveBtn visible",
+   "ok": true,
+   "detail": "377-406 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "ball 6 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "daily score accepted by the local server",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "scorecard lists all six balls",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "two misses are dots",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "review explains the misses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "view all lists every valid answer",
+   "ok": true,
+   "detail": "82/82"
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "refresh after ball 6 restores the scorecard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "share text has no answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "chromium",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #question visible",
+   "ok": true,
+   "detail": "172-277 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #answer visible",
+   "ok": true,
+   "detail": "291-347 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "357-419 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #leaveBtn visible",
+   "ok": true,
+   "detail": "429-458 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #question visible",
+   "ok": true,
+   "detail": "172-224 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #answer visible",
+   "ok": true,
+   "detail": "238-294 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "304-366 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #leaveBtn visible",
+   "ok": true,
+   "detail": "376-405 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "refresh after ball 3 restores the score screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #question visible",
+   "ok": true,
+   "detail": "172-277 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #answer visible",
+   "ok": true,
+   "detail": "291-347 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "357-419 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #leaveBtn visible",
+   "ok": true,
+   "detail": "429-458 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "scorecard lists all six balls",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "two misses are dots",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "review explains the misses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "view all lists every valid answer",
+   "ok": true,
+   "detail": "59/59"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "refresh after ball 6 restores the scorecard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "share text has no answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 1 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 2 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 3 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "refresh after ball 3 restores the score screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 4 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #question visible",
+   "ok": true,
+   "detail": "172-251 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #answer visible",
+   "ok": true,
+   "detail": "265-321 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "331-393 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #leaveBtn visible",
+   "ok": true,
+   "detail": "403-432 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 5 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #question visible",
+   "ok": true,
+   "detail": "172-225 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #answer visible",
+   "ok": true,
+   "detail": "239-295 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "305-367 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #leaveBtn visible",
+   "ok": true,
+   "detail": "377-406 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "ball 6 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "daily score accepted by the local server",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "scorecard lists all six balls",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "two misses are dots",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "review explains the misses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "view all lists every valid answer",
+   "ok": true,
+   "detail": "82/82"
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "refresh after ball 6 restores the scorecard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "share text has no answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "firefox",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #question visible",
+   "ok": true,
+   "detail": "172-276 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #answer visible",
+   "ok": true,
+   "detail": "290-346 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "356-418 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #leaveBtn visible",
+   "ok": true,
+   "detail": "428-457 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #question visible",
+   "ok": true,
+   "detail": "171-223 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #answer visible",
+   "ok": true,
+   "detail": "237-293 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "303-365 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #leaveBtn visible",
+   "ok": true,
+   "detail": "375-404 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #timer visible",
+   "ok": true,
+   "detail": "124-150 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "refresh after ball 3 restores the score screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #question visible",
+   "ok": true,
+   "detail": "172-276 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #answer visible",
+   "ok": true,
+   "detail": "290-346 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "356-418 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #leaveBtn visible",
+   "ok": true,
+   "detail": "428-457 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "scorecard lists all six balls",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "two misses are dots",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "review explains the misses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "view all lists every valid answer",
+   "ok": true,
+   "detail": "59/59"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "refresh after ball 6 restores the scorecard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "share text has no answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 1 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 2 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 3 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "refresh after ball 3 restores the score screen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 4 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #question visible",
+   "ok": true,
+   "detail": "172-250 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #answer visible",
+   "ok": true,
+   "detail": "264-320 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "330-392 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #leaveBtn visible",
+   "ok": true,
+   "detail": "402-431 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 5 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 question shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #question visible",
+   "ok": true,
+   "detail": "172-224 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #answer visible",
+   "ok": true,
+   "detail": "238-294 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #answerForm button[type=submit] visible",
+   "ok": true,
+   "detail": "304-366 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #leaveBtn visible",
+   "ok": true,
+   "detail": "376-405 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 #timer visible",
+   "ok": true,
+   "detail": "125-151 of 844"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 feedback shows no answer details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "ball 6 feedback button in view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "daily score accepted by the local server",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "scorecard lists all six balls",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "two misses are dots",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "review explains the misses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "view all lists every valid answer",
+   "ok": true,
+   "detail": "82/82"
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "refresh after ball 6 restores the scorecard",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "share text has no answers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no console errors or failed requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "browser": "webkit",
+   "vp": "390x844",
+   "name": "no horizontal overflow",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "traces": {
+  "chromium": [
+   {
+    "ball": 1,
+    "typed": "Harbhajan Singh",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"}]",
+    "slip": "TWO RUNS+2 RUNS",
+    "runs": 2,
+    "kind": "hit",
+    "total": 2,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 2,
+    "typed": "Virat Kohli",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"}]",
+    "slip": "DOT BALL0 RUNS",
+    "runs": 0,
+    "kind": "wrong",
+    "total": 2,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 3,
+    "typed": "Mark Wood",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"}]",
+    "slip": "THREE RUNS+3 RUNS",
+    "runs": 3,
+    "kind": "hit",
+    "total": 5,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 4,
+    "typed": "Rohit Sharma",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"}]",
+    "slip": "TWO RUNS+2 RUNS",
+    "runs": 2,
+    "kind": "hit",
+    "total": 7,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 5,
+    "typed": null,
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"},{\"p\":null,\"runs\":0,\"m\":null,\"typed\":\"\",\"kind\":\"leave\"}]",
+    "slip": "SHOULDER ARMS0 RUNS",
+    "runs": 0,
+    "kind": "leave",
+    "total": 7,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 6,
+    "typed": "Jean-Paul Duminy",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"},{\"p\":null,\"runs\":0,\"m\":null,\"typed\":\"\",\"kind\":\"leave\"},{\"p\":226,\"runs\":3,\"m\":19,\"typed\":\"Jean-Paul Duminy\",\"kind\":\"hit\"}]",
+    "slip": "THREE RUNS+3 RUNS",
+    "runs": 3,
+    "kind": "hit",
+    "total": 10,
+    "button": "VIEW SCORECARD"
+   }
+  ],
+  "firefox": [
+   {
+    "ball": 1,
+    "typed": "Harbhajan Singh",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"}]",
+    "slip": "TWO RUNS+2 RUNS",
+    "runs": 2,
+    "kind": "hit",
+    "total": 2,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 2,
+    "typed": "Virat Kohli",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"}]",
+    "slip": "DOT BALL0 RUNS",
+    "runs": 0,
+    "kind": "wrong",
+    "total": 2,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 3,
+    "typed": "Mark Wood",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"}]",
+    "slip": "THREE RUNS+3 RUNS",
+    "runs": 3,
+    "kind": "hit",
+    "total": 5,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 4,
+    "typed": "Rohit Sharma",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"}]",
+    "slip": "TWO RUNS+2 RUNS",
+    "runs": 2,
+    "kind": "hit",
+    "total": 7,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 5,
+    "typed": null,
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"},{\"p\":null,\"runs\":0,\"m\":null,\"typed\":\"\",\"kind\":\"leave\"}]",
+    "slip": "SHOULDER ARMS0 RUNS",
+    "runs": 0,
+    "kind": "leave",
+    "total": 7,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 6,
+    "typed": "Jean-Paul Duminy",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"},{\"p\":null,\"runs\":0,\"m\":null,\"typed\":\"\",\"kind\":\"leave\"},{\"p\":226,\"runs\":3,\"m\":19,\"typed\":\"Jean-Paul Duminy\",\"kind\":\"hit\"}]",
+    "slip": "THREE RUNS+3 RUNS",
+    "runs": 3,
+    "kind": "hit",
+    "total": 10,
+    "button": "VIEW SCORECARD"
+   }
+  ],
+  "webkit": [
+   {
+    "ball": 1,
+    "typed": "Harbhajan Singh",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"}]",
+    "slip": "TWO RUNS+2 RUNS",
+    "runs": 2,
+    "kind": "hit",
+    "total": 2,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 2,
+    "typed": "Virat Kohli",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"}]",
+    "slip": "DOT BALL0 RUNS",
+    "runs": 0,
+    "kind": "wrong",
+    "total": 2,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 3,
+    "typed": "Mark Wood",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"}]",
+    "slip": "THREE RUNS+3 RUNS",
+    "runs": 3,
+    "kind": "hit",
+    "total": 5,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 4,
+    "typed": "Rohit Sharma",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"}]",
+    "slip": "TWO RUNS+2 RUNS",
+    "runs": 2,
+    "kind": "hit",
+    "total": 7,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 5,
+    "typed": null,
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"},{\"p\":null,\"runs\":0,\"m\":null,\"typed\":\"\",\"kind\":\"leave\"}]",
+    "slip": "SHOULDER ARMS0 RUNS",
+    "runs": 0,
+    "kind": "leave",
+    "total": 7,
+    "button": "NEXT BALL"
+   },
+   {
+    "ball": 6,
+    "typed": "Jean-Paul Duminy",
+    "stored": "[{\"p\":126,\"runs\":2,\"m\":191,\"typed\":\"Harbhajan Singh\",\"kind\":\"hit\"},{\"p\":280,\"runs\":0,\"m\":null,\"typed\":\"Virat Kohli\",\"kind\":\"wrong\"},{\"p\":895,\"runs\":3,\"m\":150,\"typed\":\"Mark Wood\",\"kind\":\"hit\"},{\"p\":86,\"runs\":2,\"m\":29,\"typed\":\"Rohit Sharma\",\"kind\":\"hit\"},{\"p\":null,\"runs\":0,\"m\":null,\"typed\":\"\",\"kind\":\"leave\"},{\"p\":226,\"runs\":3,\"m\":19,\"typed\":\"Jean-Paul Duminy\",\"kind\":\"hit\"}]",
+    "slip": "THREE RUNS+3 RUNS",
+    "runs": 3,
+    "kind": "hit",
+    "total": 10,
+    "button": "VIEW SCORECARD"
+   }
+  ]
+ }
+}

@@ -4,21 +4,15 @@ A daily cricket trivia grid. Each cell joins two categories (for example "India 
 Every correct player is accepted. The runs a player earns depend on **how few matches they played**
 within that cell's context, not on what other users picked.
 
-## Scoring (match rarity)
-The valid answers for a cell are sorted by the number of matches the player played inside both
-categories (for example IPL matches for India × IPL hundred). The percentile of a player's rank gives the runs:
+## Scoring (rules v2, from the 2026-12-26 Daily Over)
+Any correct answer scores at least 2 runs (very easy and easy balls) or 3 runs (medium and hard balls). Rarer
+correct answers score more, up to a six, by a composite of match rarity, fame and career length. A wrong name, an
+unknown name, *Leave it* or a timeout is a dot (0). The over always runs very easy, easy, medium, easy, medium, hard
+(25, 25, 30, 25, 30 and 40 seconds). You see only your runs after each ball; every answer and the reasons come in
+the scorecard after ball 6.
 
-| Rank (fewest matches first) | Runs |
-|---|---|
-| bottom 8% | 6 |
-| 8–18% | 5 |
-| 18–32% | 4 |
-| 32–50% | 3 |
-| 50–75% | 2 |
-| top 25% | 1 |
-| wrong answer or left alone | 0 (no wickets) |
-
-Ties share the same rank. When two players have the same match count, the one with fewer career matches ranks rarer.
+Full rules, numbers and commands: [docs/RULES_V2.md](docs/RULES_V2.md). Balance simulation: `npm run balance` writes docs/BALANCE.md locally (not in Git: it quotes future overs).
+Daily Overs up to 2026-12-25 keep the v1 rules (rank by matches in the cell; obscure players always 6).
 
 ## Data sources (`data/raw/`)
 | Source | Coverage | Used for |
@@ -61,7 +55,7 @@ The player pool is everyone who played for a full-member team (the 12 Test natio
 
 ## Known gaps (requested from Gemini in `data/requests/GEMINI_PROMPT_2.md`)
 - **Afghanistan has no matches from 2024 onward** in any format, because Cricsheet does not include them.
-- Captaincy covers only Tests, ODIs and T20Is up to 2023. IPL captains are not used: Gemini's list has only 37 captains and is missing some (e.g. Kevin Pietersen), so it would mark correct answers wrong.
+- International captaincy covers only Tests, ODIs and T20Is up to 2023, so those questions are kept out of v2 standard overs. IPL captains come from task L.
 - Afghanistan 2024+: Gemini's scorecards cover only ~9 of ~60 matches, often with incomplete XIs, so they are not merged yet (`data/requested/task_A_*`).
 - Hat-tricks are available only from 2002 onward.
 - There is no wicketkeeper flag, so "Made a stumping" is used instead.
@@ -70,10 +64,33 @@ The player pool is everyone who played for a full-member team (the 12 Test natio
 
 ## Sound
 
-All sound is synthesised in the browser with Web Audio: bat crack, run-up whoosh,
-crowd murmur, cheers that grow with the runs, whistles on 5s and 6s, and an "ooh" on a dot.
-To use recordings instead, put CC0 files at `web/sfx/bat.mp3`, `web/sfx/cheer.mp3` and
-`web/sfx/crowd.mp3` (loop). Each one present replaces its synth sound.
+Sound is **off on every load**, even if an older version saved it as on. Only a tap on the speaker button turns it on,
+for that page only. There is no background loop and no synthesised sound: each newly scored ball plays one short
+recording timed to bat contact (1–3 runs a dry tap under 0.4 s, a four bat plus a soft cheer under 1.2 s, 5–6 a crack
+plus a short cheer under 2 s). Dots, leaves, timeouts and wrong answers are silent. Mute, skip, next ball, going home,
+leaving the page or switching tabs stops everything at once.
+
+**No recordings ship yet, so the game is silent.** To add them, put licensed files (CC0 or bought with a licence that
+allows bundling) at `web/sfx/tap.mp3`, `bat.mp3`, `cheer-soft.mp3`, `crack.mp3` and `cheer.mp3`, and list the ones
+present in `web/data/meta.json` as `"sfx": ["tap", "bat", "cheer-soft", "crack", "cheer"]`. A missing or broken file
+is skipped silently. Tests: `node tests/e2e/sound.mjs <label>` (they measure the real audio output with test tones).
+
+## Look and feel
+
+A vintage Indian night-match poster with a printed scorecard. All colours are tokens at the top of `web/style.css`,
+and the canvas renderer reads the same tokens. Fonts are bundled in `web/fonts/` (Barlow Condensed, Inter,
+JetBrains Mono, all under the SIL Open Font License; the licence files sit next to them). The stadium is drawn,
+not photographed: static scenery on one canvas, a stepped 11 fps crowd on another, the field and figures as SVG, and
+shot paths that depend on the runs already scored. With `prefers-reduced-motion` the poses are static and there is no
+flight. Browser checks (emulated devices, not real phones) run with `node tests/e2e/run.mjs <label>` and
+`node tests/e2e/robust.mjs <label>`; see [docs/DEVICES.md](docs/DEVICES.md).
+
+## Candidate question selector (not live)
+
+`node scripts/build-candidate.js --from <date>` builds a separate schedule for dates no one has played yet, plus fresh
+practice packs, into `candidate/` (gitignored: it holds future answers), and writes the spoiler-free
+[docs/CANDIDATE.md](docs/CANDIDATE.md). `node scripts/promote-candidate.js` shows what a release would copy; only
+`--write` changes `web/data`, and that needs release approval.
 
 ## Multiplayer (Cloudflare Worker + Durable Objects, free plan)
 
@@ -89,5 +106,5 @@ Names only, no sign-up. A random id kept in the browser identifies a player.
 ```
 npm run dev       # game + API at http://127.0.0.1:8787 (local Durable Objects)
 npx wrangler login   # once, if the token expired
-npm run deploy    # → https://silly-point.<account>.workers.dev
+npm run deploy    # → https://silly-point.nocosal.workers.dev (Worker "silly-point")
 ```

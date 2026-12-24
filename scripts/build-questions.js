@@ -237,6 +237,19 @@ function relation(A, B) {
 }
 const ctxDims = (C) => (CTX_KINDS.has(C.kind) ? C.dims : {});
 
+// the matches that make one clue true for one player inside a question (null = the clue does not hold)
+function clueApps(C, O, rel, p, as) {
+  const dims = C.scope === 'career' || rel === 'indep' ? C.dims : { ...ctxDims(O), ...C.dims };
+  const own = as.filter((a) => appOk(a, p, dims));
+  if (!own.length) return null;
+  if (C.scope === 'career' && rel === 'joint' && !as.some((a) => appOk(a, p, { ...C.dims, ...ctxDims(O) }))) return null;
+  if (C.cond && !C.cond(own, p)) return null;
+  return own;
+}
+// the candidate selector (scripts/build-candidate.js) reuses the appearances and clue logic and writes nothing here
+module.exports = { P, apps, cats, eligible, appOk, relation, ctxDims, clueApps };
+if (require.main !== module) return;
+
 // ---------- generate cells ----------
 function runsFor(rank, n) {
   const q = rank / n;
@@ -265,25 +278,23 @@ for (let x = 0; x < cats.length; x++) for (let y = x + 1; y < cats.length; y++) 
   for (const i of cand[x]) {
     if (!bSet.has(i)) continue;
     const p = P[i]; const as = apps[i];
-    const evalCat = (C, O) => {
-      const dims = C.scope === 'career' || rel === 'indep' ? C.dims : { ...ctxDims(O), ...C.dims };
-      const own = as.filter((a) => appOk(a, p, dims));
-      if (!own.length) return null;
-      if (C.scope === 'career' && rel === 'joint' && !as.some((a) => appOk(a, p, { ...C.dims, ...ctxDims(O) }))) return null;
-      if (C.cond && !C.cond(own, p)) return null;
-      return own;
-    };
+    const evalCat = (C, O) => clueApps(C, O, rel, p, as);
     const ra = evalCat(A, B); if (!ra) continue;
     const rb = evalCat(B, A); if (!rb) continue;
     // rarity metric: matches satisfying both categories' constraints (or both sets if independent)
-    const both = rel === 'joint' ? as.filter((a) => appOk(a, p, { ...A.dims, ...B.dims })).length : 0;
+    const jointApps = rel === 'joint' ? as.filter((a) => appOk(a, p, { ...A.dims, ...B.dims })) : [];
+    const both = jointApps.length;
     const metric = both || (ra.length + rb.length);
-    ans.push([i, metric, as.length]);
+    // v2 extras: each clue's own count, career matches, mean year of the qualifying matches
+    const ev = both ? jointApps : ra.concat(rb);
+    const year = Math.round(ev.reduce((s, a) => s + a.year, 0) / ev.length);
+    ans.push([i, metric, as.length, both ? 1 : 0, ra.length, rb.length, year]);
   }
   if (ans.length < MIN_ANSWERS) { stats.tooFew++; continue; }
   ans.sort((a, b) => a[1] - b[1] || a[2] - b[2]);
   let rank = 0;
-  const out = ans.map((a, k) => { if (k > 0 && a[1] !== ans[k - 1][1]) rank = k; return [a[0], runsFor(rank, ans.length), a[1]]; });
+  // [player, v1 runs, matches (joint count, or the sum of both clues), career matches, joint?, clue A count, clue B count, mean year]
+  const out = ans.map((a, k) => { if (k > 0 && a[1] !== ans[k - 1][1]) rank = k; return [a[0], runsFor(rank, ans.length), a[1], a[2], a[3], a[4], a[5], a[6]]; });
   const n = out.length;
   cells.push({ id: A.id + '|' + B.id, a: A.id, b: B.id, rel, n, level: n >= 40 ? 'easy' : n >= 12 ? 'medium' : 'hard', answers: out });
 }

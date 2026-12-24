@@ -1,0 +1,172 @@
+{
+  "notes": "Candidate daily selector (not live). Scoring, floors, payouts and the over shape come from balance.config.json and are not changed here. See docs/CANDIDATE.md.",
+  "seed": 20261228,
+  "defaultFrom": "2026-12-28",
+  "practicePacks": 25,
+  "oversPerPack": 20,
+  "practiceVersion": 3,
+  "practiceDir": "practice3",
+  "era": {
+    "modern": 2015,
+    "y2007": 2007,
+    "minModernPerOver": 4,
+    "modernSlots": [
+      0,
+      1
+    ],
+    "min2007PerOver": 5,
+    "maxPre2007InWindow": 2,
+    "windowDays": 7,
+    "note": "A ball is modern when an audience-familiar answer has every dated clue in the IPL or in 2015+; 2007 is the same test from 2007. Traits (batting hand, bowling style) need no date. Undated awards never count as modern."
+  },
+  "familiarMinPerSlot": [
+    4,
+    3,
+    2,
+    3,
+    2,
+    1
+  ],
+  "familiarMinNote": "audience-familiar (2015-16 fan) answers that pass the 2007 test, per ball 1-6",
+  "iconic": {
+    "minTier3": 3,
+    "allowedKinds": [
+      "country",
+      "format",
+      "tour",
+      "style",
+      "ach"
+    ],
+    "note": "a pre-2007 ball must use well-known associations: only these clue kinds and at least 3 star names"
+  },
+  "types": {
+    "favoured": [
+      "country",
+      "franchise",
+      "style",
+      "award",
+      "tour",
+      "format"
+    ],
+    "favouredAch": [
+      "^ach:100:",
+      "^ach:5w:",
+      "^ach:capt",
+      "^ach:mom:",
+      "^ach:hat",
+      "^ach:200:"
+    ],
+    "specialist": [
+      "venue",
+      "host",
+      "region",
+      "opponent",
+      "decade"
+    ],
+    "specialistAch": [
+      "^ach:duck:",
+      "^ach:debut",
+      "^ach:st$",
+      "^ach:10w",
+      "^ach:6s:",
+      "^ach:4w:",
+      "^ach:50:"
+    ],
+    "specialistCareer": [
+      "^car:(one|u10):",
+      "^car:2countries$",
+      "^car:allfmt$"
+    ],
+    "maxSpecialistPerOver": 1,
+    "note": "a question is specialist when either clue is in the specialist lists; at most one per over on the first pass"
+  },
+  "repeats": {
+    "topN": 3,
+    "maxBalls": 2,
+    "note": "flag (and avoid on the first pass) a name that is among the 3 most obvious picks on 3+ balls of one over"
+  },
+  "ipl": {
+    "rotate": [
+      "early",
+      "middle",
+      "recent"
+    ],
+    "neutralEra": 2020,
+    "note": "IPL questions get the era cost of the 2020s in the difficulty band: no age penalty in selection"
+  },
+  "cohorts": {
+    "fan2007": {
+      "label": "fan since 2007",
+      "tierAtLeast": 1,
+      "ipl": 25,
+      "intl": 75,
+      "lastIntlFrom": 2007,
+      "recall": 0.22,
+      "alpha": 1,
+      "eventFrom": 2007
+    },
+    "fan2015": {
+      "label": "fan since 2015-16 (regular fan)",
+      "tierAtLeast": 1,
+      "ipl": 25,
+      "intl": 75,
+      "lastIntlFrom": 2015,
+      "recall": 0.22,
+      "alpha": 1,
+      "eventFrom": 2015
+    },
+    "celebrity": {
+      "label": "celebrity-only picker",
+      "tierAtLeast": 3,
+      "recall": 0.35,
+      "alpha": null,
+      "eventFrom": 0
+    },
+    "knowledgeable": {
+      "label": "knowledgeable fan",
+      "tierAtLeast": 1,
+      "ipl": 10,
+      "intl": 30,
+      "lastIntlFrom": 1995,
+      "recall": 0.3,
+      "alpha": 0.6,
+      "eventFrom": 1990
+    }
+  },
+  "cohortNote": "A fan knows a name on the Gen Z list (tier), with enough IPL games, or with enough internationals recently enough. On a ball, each known valid name comes to mind with probability recall x (1 - complexity/100), capped by the band ceiling; the fan is right if any does, and then types a known valid name weighted by fame^alpha (alpha null = the most famous). The cohort rules were set before the first run; the recall model was revised once (see recallModel.note). eventFrom: the fan recalls a known name for a clue when the answer evidence reaches that year (stars on Gen Z tier 3 always).",
+  "baseline": {
+    "label": "old fixed-probability fan (v2 balance report 'regular fan')",
+    "p": [
+      0.95,
+      0.85,
+      0.7,
+      0.5
+    ],
+    "alpha": 1
+  },
+  "simulation": {
+    "oversPerDate": 30,
+    "seed": 424242,
+    "target": {
+      "inRange": 0.6,
+      "datesWithMedianInRange": 0.8,
+      "lo": 12,
+      "hi": 20
+    }
+  },
+  "altWeights": {
+    "unfamiliarity": 0.35,
+    "contextual": 0.55,
+    "career": 0.1
+  },
+  "recallModel": {
+    "ceiling": [
+      0.97,
+      0.93,
+      0.86,
+      0.75
+    ],
+    "complexityScale": 100,
+    "note": "Revision 2. Run 1 used no ceiling and recall x (1 - complexity/200): the regular fan got 5+ correct in 97% of overs on both schedules, which is not believable with a clock, and a median of 18. Revision 2 caps each ball by its band (time pressure, typos, second-guessing; same order as the old fixed fan) and lets complex clues cut recall twice as hard. It was made because of the 5+ correct rate, but it also moved the median from 18 to 16, towards the target, so read the cohort totals as model-dependent: the playtest is the real check."
+  }
+}

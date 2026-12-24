@@ -1,0 +1,428 @@
+{
+ "when": "2026-12-24T21:17:51.787Z",
+ "total": 70,
+ "failed": 0,
+ "results": [
+  {
+   "engine": "chromium",
+   "name": "no recordings configured: speaker button hidden everywhere",
+   "ok": true,
+   "detail": "[true,true]"
+  },
+  {
+   "engine": "chromium",
+   "name": "no recordings configured: speaker hidden in play too",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "no recordings configured: no audio context",
+   "ok": true,
+   "detail": "{\"contexts\":0,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"none\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "chromium",
+   "name": "no console errors (no recordings)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "legacy flag ignored: both buttons show sound off",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "chromium",
+   "name": "no audio context after taps, typing, PLAY, a shot and NEXT BALL",
+   "ok": true,
+   "detail": "{\"contexts\":0,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"none\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "chromium",
+   "name": "reload starts muted",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "chromium",
+   "name": "old flag removed from storage",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "no console errors (legacy run)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "Sound on: both buttons pressed",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "engine": "chromium",
+   "name": "Sound on is itself silent",
+   "ok": true,
+   "detail": "{\"contexts\":1,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"running\",\"pressed\":[\"true\",\"true\"]}"
+  },
+  {
+   "engine": "chromium",
+   "name": "six toggles end muted, in sync",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "chromium",
+   "name": "toggles start nothing",
+   "ok": true,
+   "detail": "{\"contexts\":1,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"suspended\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "chromium",
+   "name": "six: one crack, no crowd, even after a double submit",
+   "ok": true,
+   "detail": "1 sources"
+  },
+  {
+   "engine": "chromium",
+   "name": "six: something reached the output",
+   "ok": true,
+   "detail": "peak 0.375, state running"
+  },
+  {
+   "engine": "chromium",
+   "name": "six: no source alive and no output 2 s after the score",
+   "ok": true,
+   "detail": "live 0, level 0"
+  },
+  {
+   "engine": "chromium",
+   "name": "no loops, no synth oscillators",
+   "ok": true,
+   "detail": "{\"contexts\":1,\"started\":1,\"ended\":1,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"running\",\"pressed\":[\"true\",\"true\"]}"
+  },
+  {
+   "engine": "chromium",
+   "name": "leave and wrong name are silent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "no console errors (cue run)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "mute: no source left playing",
+   "ok": true,
+   "detail": "alive 0"
+  },
+  {
+   "engine": "chromium",
+   "name": "mute: output silent within 150 ms",
+   "ok": true,
+   "detail": "state suspended, level 0.37500402331352234"
+  },
+  {
+   "engine": "chromium",
+   "name": "background: no source left playing",
+   "ok": true,
+   "detail": "alive 0"
+  },
+  {
+   "engine": "chromium",
+   "name": "background: output silent within 150 ms",
+   "ok": true,
+   "detail": "state suspended, level 0.37499791383743286"
+  },
+  {
+   "engine": "chromium",
+   "name": "back from background: nothing replays",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "restored score screen: muted, no replay",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "chromium",
+   "name": "skip: no source left playing",
+   "ok": true,
+   "detail": "alive 0"
+  },
+  {
+   "engine": "chromium",
+   "name": "skip: output silent within 150 ms",
+   "ok": true,
+   "detail": "state running, level 0"
+  },
+  {
+   "engine": "chromium",
+   "name": "failed decode: silent, the score still shows, no errors",
+   "ok": true,
+   "detail": "0 "
+  },
+  {
+   "engine": "chromium",
+   "name": "60 s idle before a shot: nothing started, silent",
+   "ok": true,
+   "detail": "live 0, level 0"
+  },
+  {
+   "engine": "chromium",
+   "name": "60 s idle after a six: no new source, nothing alive, silent",
+   "ok": true,
+   "detail": "live 0, level 0"
+  },
+  {
+   "engine": "firefox",
+   "name": "no recordings configured: speaker button hidden everywhere",
+   "ok": true,
+   "detail": "[true,true]"
+  },
+  {
+   "engine": "firefox",
+   "name": "no recordings configured: speaker hidden in play too",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "no recordings configured: no audio context",
+   "ok": true,
+   "detail": "{\"contexts\":0,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"none\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "firefox",
+   "name": "no console errors (no recordings)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "legacy flag ignored: both buttons show sound off",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "firefox",
+   "name": "no audio context after taps, typing, PLAY, a shot and NEXT BALL",
+   "ok": true,
+   "detail": "{\"contexts\":0,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"none\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "firefox",
+   "name": "reload starts muted",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "firefox",
+   "name": "old flag removed from storage",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "no console errors (legacy run)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "Sound on: both buttons pressed",
+   "ok": true,
+   "detail": "true,true"
+  },
+  {
+   "engine": "firefox",
+   "name": "Sound on is itself silent",
+   "ok": true,
+   "detail": "{\"contexts\":1,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"running\",\"pressed\":[\"true\",\"true\"]}"
+  },
+  {
+   "engine": "firefox",
+   "name": "six toggles end muted, in sync",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "firefox",
+   "name": "toggles start nothing",
+   "ok": true,
+   "detail": "{\"contexts\":1,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"running\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "firefox",
+   "name": "six: one crack, no crowd, even after a double submit",
+   "ok": true,
+   "detail": "1 sources"
+  },
+  {
+   "engine": "firefox",
+   "name": "six: something reached the output",
+   "ok": true,
+   "detail": "peak 0.375, state running"
+  },
+  {
+   "engine": "firefox",
+   "name": "six: no source alive and no output 2 s after the score",
+   "ok": true,
+   "detail": "live 0, level 0"
+  },
+  {
+   "engine": "firefox",
+   "name": "no loops, no synth oscillators",
+   "ok": true,
+   "detail": "{\"contexts\":1,\"started\":1,\"ended\":1,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"running\",\"pressed\":[\"true\",\"true\"]}"
+  },
+  {
+   "engine": "firefox",
+   "name": "leave and wrong name are silent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "no console errors (cue run)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "mute: no source left playing",
+   "ok": true,
+   "detail": "alive 0"
+  },
+  {
+   "engine": "firefox",
+   "name": "mute: output silent within 150 ms",
+   "ok": true,
+   "detail": "state suspended, level 0.375112920999527"
+  },
+  {
+   "engine": "firefox",
+   "name": "background: no source left playing",
+   "ok": true,
+   "detail": "alive 0"
+  },
+  {
+   "engine": "firefox",
+   "name": "background: output silent within 150 ms",
+   "ok": true,
+   "detail": "state suspended, level 0"
+  },
+  {
+   "engine": "firefox",
+   "name": "back from background: nothing replays",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "restored score screen: muted, no replay",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "firefox",
+   "name": "skip: no source left playing",
+   "ok": true,
+   "detail": "alive 0"
+  },
+  {
+   "engine": "firefox",
+   "name": "skip: output silent within 150 ms",
+   "ok": true,
+   "detail": "state running, level 0"
+  },
+  {
+   "engine": "firefox",
+   "name": "failed decode: silent, the score still shows, no errors",
+   "ok": true,
+   "detail": "0 "
+  },
+  {
+   "engine": "webkit",
+   "name": "no recordings configured: speaker button hidden everywhere",
+   "ok": true,
+   "detail": "[true,true]"
+  },
+  {
+   "engine": "webkit",
+   "name": "no recordings configured: speaker hidden in play too",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "webkit",
+   "name": "no recordings configured: no audio context",
+   "ok": true,
+   "detail": "{\"contexts\":0,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"none\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "webkit",
+   "name": "no console errors (no recordings)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "webkit",
+   "name": "legacy flag ignored: both buttons show sound off",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "webkit",
+   "name": "no audio context after taps, typing, PLAY, a shot and NEXT BALL",
+   "ok": true,
+   "detail": "{\"contexts\":0,\"started\":0,\"ended\":0,\"live\":0,\"loops\":0,\"oscillators\":0,\"alive\":0,\"level\":0,\"state\":\"none\",\"pressed\":[\"false\",\"false\"]}"
+  },
+  {
+   "engine": "webkit",
+   "name": "reload starts muted",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "webkit",
+   "name": "old flag removed from storage",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "webkit",
+   "name": "no console errors (legacy run)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "webkit",
+   "name": "no Web Audio in this engine: Sound on falls back to muted, silently",
+   "ok": true,
+   "detail": "false,false"
+  },
+  {
+   "engine": "webkit",
+   "name": "no Web Audio: play goes on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "engine": "webkit",
+   "name": "output, cue, mute, background and decode checks",
+   "ok": true,
+   "skipped": true,
+   "detail": "SKIPPED: this engine build has no Web Audio (Playwright WebKit on Windows); real Safari does"
+  }
+ ]
+}

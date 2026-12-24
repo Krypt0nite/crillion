@@ -1,0 +1,25 @@
+{
+ "when": "2026-12-24T18:43:33.043Z",
+ "label": "Chromium, CPU throttled 4x, 393x851 @ DPR 2.75 (emulation, not a real device)",
+ "loadMs": 501,
+ "frames": 1332,
+ "frameMsP50": 16.7,
+ "frameMsP95": 16.7,
+ "frameMsP99": 16.8,
+ "framesOver50ms": 2,
+ "longTasks": 3,
+ "longTaskMsTotal": 205,
+ "longTaskMsMax": 76,
+ "heapMB": 9.5,
+ "canvasPx": {
+  "crowd": [
+   590,
+   288
+  ],
+  "scene": [
+   786,
+   1702
+  ],
+  "dpr": 2.75
+ }
+}
