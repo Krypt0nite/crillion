@@ -163,7 +163,7 @@ async function edges(name, type) {
     await page.screenshot({ path: path.join(SHOTS, `${name}-390x400-keyboard.png`) });
     await page.setViewportSize(vp); await page.waitForTimeout(300);
     // the longest question in the v2 data still fits with the keyboard open
-    const longest = await page.evaluate(async () => { let L = ''; for (let n = 0; n < META.v2.practicePacks; n++) { const p = await (await fetch(`data/practice2/${n}.json`)).json(); p.flat().forEach((b) => { if (b.q.length > L.length) L = b.q; }); } return L; });
+    const longest = await page.evaluate(async () => { let L = ''; const pv = PV(); for (let n = 0; n < practicePacks(pv); n++) { const p = await (await fetch(`data/${practiceDir(pv)}/${n}.json`)).json(); p.flat().forEach((b) => { if (b.q.length > L.length) L = b.q; }); } return L; });
     await page.evaluate((q) => { document.getElementById('question').textContent = q; }, longest);
     await page.setViewportSize({ width: 360, height: 800 }); await page.waitForTimeout(300); await page.focus('#answer');
     await page.setViewportSize({ width: 360, height: 400 }); await page.waitForTimeout(600);
@@ -217,6 +217,8 @@ try {
 } finally { stop(); }
 const fail = results.filter((r) => !r.ok);
 fs.mkdirSync(path.join(ROOT, 'docs', 'data'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'docs', 'data', `e2e-${LABEL}.json`), JSON.stringify({ when: new Date().toISOString(), total: results.length, failed: fail.length, results, traces }, null, 1));
+// Daily traces quote daily questions and answers (maybe not yet started): keep them out of the committed report
+const publicTraces = Object.fromEntries(Object.entries(traces).filter(([k]) => !/daily/.test(k)));
+fs.writeFileSync(path.join(ROOT, 'docs', 'data', `e2e-${LABEL}.json`), JSON.stringify({ when: new Date().toISOString(), total: results.length, failed: fail.length, results, traces: publicTraces }, null, 1));
 console.log(`\n${results.length - fail.length}/${results.length} checks passed, ${fail.length} failed. Screenshots: docs/screenshots/local/${LABEL}`);
 process.exit(fail.length ? 1 : 0);

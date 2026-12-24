@@ -1,19 +1,17 @@
-# Silly Point: 5-minute iPhone test (please send back the answers)
+# Silly Point: 5-minute phone test (iPhone or Android)
 
 Link: https://silly-point.nocosal.workers.dev
 
-Use Safari. If you have opened the game before, use a **private tab** for steps 1–8. Write "yes" or "no" for each line, and
-send a screenshot of anything that looks wrong. Note your iPhone model and iOS version.
+iPhone: use Safari. Android: use Chrome. Send back your phone model, then "yes" or "no" for each step, plus a screenshot
+of anything that looks wrong.
 
-1. Open the link. Does the home screen appear within a few seconds?
-2. Is the game silent? (There is no sound button yet. That is expected.)
-3. Tap **?** (How to play). Can you read it all and close it with **LET'S BAT**?
-4. Tap **PRACTICE NETS**. When the keyboard opens, can you still see the question, the clock, **PLAY SHOT** and **Leave it**?
-5. Type **SKY** and press the keyboard's **Go** button once. Do you get exactly one result screen?
-6. Tap **NEXT BALL**, then **Leave it**. Next ball: wait until the clock runs out. Are both shown as 0 runs?
-7. On the next ball, turn the phone sideways and back. Is anything cut off?
-8. Switch to another app for 10 seconds, then come back. Is the same ball still on screen?
-9. Finish the over. Can you scroll the scorecard and open **View all answers**?
-10. Close the tab, open the link again and play **PLAY TODAY'S OVER** to the end. Does the name box and then the board appear?
+1. Open the link. Does the home screen appear within a few seconds, with no sound?
+2. Tap **PRACTICE NETS**. With the keyboard open, can you see the question, the clock, **PLAY SHOT** and **Leave it**?
+3. Type **SKY** and press the keyboard's Go/Enter button once. Do you get exactly one result?
+4. Next ball: tap **Leave it**. On the ball after that, let the clock run out. Are both 0 runs?
+5. Turn the phone sideways and back. Is anything cut off?
+6. Switch to another app for 10 seconds and come back. Is the same ball still there?
+7. Finish the over. Can you scroll the scorecard and open **View all answers**?
+8. Play **PLAY TODAY'S OVER** to the end. Do the name box and then the leaderboard appear?
 
 Thank you!

@@ -15,12 +15,17 @@ const WEB = path.join(ROOT, 'web', 'data');
 const patch = JSON.parse(fs.readFileSync(path.join(DIR, 'meta.patch.json')));
 const FROM = arg('from', patch.v3.from);
 // the client's day key is the device's local date: at UTC+14 tomorrow (UTC) is already in play
-const tomorrow = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
+const now = process.env.SP_TODAY ? new Date(process.env.SP_TODAY + 'T00:00:00Z').getTime() : Date.now(); // SP_TODAY: tests only
+const tomorrow = new Date(now + 864e5).toISOString().slice(0, 10);
 if (FROM <= tomorrow) throw new Error(`--from ${FROM} may already be in play somewhere (today or tomorrow UTC). Rebuild the candidate with a later --from.`);
 if (FROM < patch.v3.from) throw new Error(`the candidate starts at ${patch.v3.from}; rebuild it with --from ${FROM}`);
 const audit = JSON.parse(fs.readFileSync(path.join(DIR, 'audit.json')));
-const broken = Object.entries({ ...audit.daily, ...audit.practice }).filter(([, v]) => v);
+// daily and practice separately: merging them would let a clean practice value hide a daily break
+const broken = [...Object.entries(audit.daily).map(([k, v]) => ['daily.' + k, v]), ...Object.entries(audit.practice).map(([k, v]) => ['practice.' + k, v])].filter(([, v]) => v);
 if (broken.length || audit.sixes.sixOutsideTop15 || audit.sixes.runsDifferFromScorer) throw new Error('candidate audit is not clean: ' + JSON.stringify(broken));
+const sep = audit.separation || {};
+if (sep.practiceInDaily !== 0) throw new Error('practice packs hold ' + sep.practiceInDaily + ' questions from the daily year (they are public): rebuild');
+if (sep.minGapDays != null && sep.minGapDays < 75) throw new Error('a daily question repeats after ' + sep.minGapDays + ' days (minimum 75): rebuild');
 
 const dailies = fs.readdirSync(path.join(DIR, 'daily')).filter((f) => f.slice(0, 10) >= FROM).sort();
 const packs = fs.readdirSync(path.join(DIR, patch.v3.practiceDir));

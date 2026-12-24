@@ -141,6 +141,21 @@ function annotate(id) {
   ANN.set(id, r); return r;
 }
 
+// ---------- wording: the v1/v2 template, with fixes for joint clues that read badly (published overs keep their text) ----------
+const wording = (c) => V1.question(c)
+  .replace(' (any format) in ', ' in ')
+  .replace('has played in a World Cup final (ODI or T20) in a T20I', 'has played in a T20 World Cup final')
+  .replace('has played in a World Cup final (ODI or T20) in an ODI', 'has played in an ODI World Cup final')
+  .replace(/ in (UAE|West Indies)\b/g, ' in the $1')
+  .replace(/has played in (the )?([A-Z][\w ]*?) against \2\b/, 'has played against $2 in $1$2');
+// Test/ODI hat-tricks 2002-2006 are incomplete (Cricsheet has only part of those years; the supplied list stops at 2001):
+// a hat-trick clue is used only where it cannot be met by one of them (T20I, IPL, a franchise, the 2010s or 2020s)
+const HAT = new Set(['ach:hat', 'ach:hat:Test', 'ach:hat:ODI']);
+const SAFE_CTX = new Set(['fmt:T20I', 'fmt:IPL', 'dec:2010', 'dec:2020']);
+const hatGap = (q) => { const h = [q.A, q.B].find((c) => HAT.has(c.id)); if (!h) return false; const o = h === q.A ? q.B : q.A; return !(q.c.rel === 'joint' && (SAFE_CTX.has(o.id) || o.kind === 'franchise')); };
+// "away in Asia / SENA" only reads naturally with a country, style, format, feat or career clue, and never with the IPL
+const awkward = (q) => q.c.rel === 'joint' && [q.A, q.B].some((c) => c.kind === 'region') && [q.A, q.B].some((c) => ['franchise', 'host', 'opponent'].includes(c.kind) || /ipl/i.test(c.id));
+
 // ---------- seeded generator ----------
 // SP_SEED: a private seed for the real Step B build, so the public code alone cannot regenerate the schedule
 let seed = process.env.SP_SEED ? Number(process.env.SP_SEED) >>> 0 : CC.seed;
@@ -149,7 +164,7 @@ const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math
 
 const BANDS = ['very easy', 'easy', 'medium', 'hard'];
 const pools = Object.fromEntries(BANDS.map((b) => [b, []]));
-for (const q0 of V2.Q) { const k = quick(q0); if (k.standard && pools[k.diff.band]) pools[k.diff.band].push(annotate(q0.c.id)); }
+for (const q0 of V2.Q) { const k = quick(q0); if (k.standard && pools[k.diff.band]) { const q = annotate(q0.c.id); if (!awkward(q) && !hatGap(q)) pools[k.diff.band].push(q); } }
 for (const b of BANDS) shuffle(pools[b]);
 const ptr = Object.fromEntries(BANDS.map((b) => [b, 0]));
 
@@ -162,9 +177,24 @@ for (let k = 0; k < meta.days; k++) {
   if (k < K0) { o.balls.forEach((b) => lastUsed.set(b.id, k)); eraByDay.set(k, o.balls.map((b) => (annotate(b.id) || {}).era || 'unknown')); }
 }
 
+// published practice packs (v1, v2) are public with their answers: the daily prefers questions not in them (a preference
+// dropped before any other), and never takes one until 75 days after today
+const seenPractice = new Set();
+for (const dir of ['practice', 'practice2']) { const d = path.join(WEB, dir); if (fs.existsSync(d)) for (const f of fs.readdirSync(d)) JSON.parse(fs.readFileSync(path.join(d, f))).flat().forEach((b) => seenPractice.add(b.id)); }
+const TODAY_K = dayIndex(TODAY);
+// which daily overs (day numbers) used a question: a reused question should not come back beside one from the same over
+const usedOn = new Map();
+for (const [d, o] of liveFiles) if (d < FROM) o.balls.forEach((b) => usedOn.set(b.id, (usedOn.get(b.id) || []).concat(dayIndex(d))));
+const sameOverAgain = (q, over) => { const a = usedOn.get(q.id); if (!a) return false; return over.some((o) => (usedOn.get(o.id) || []).some((k) => a.includes(k))); };
+const seenSince = (q, day, min) => !seenPractice.has(q.id) || day - TODAY_K >= min;
+// practice3 is public too: once the daily year is built, none of its questions may go into a practice pack
+const dailyOnly = new Set();
+const COOL = CC.cooldown;
+
 // ---------- selector ----------
 const MIN = CC.familiarMinPerSlot; const ERA = CC.era;
-const fallbackLog = []; const shortages = []; const repeatFlags = [];
+const shortGap = []; let seenUsed = 0; let shortCool = false; // shortCool: every preference kept, the 75-day minimum gap instead of 120
+ const fallbackLog = []; const shortages = []; const repeatFlags = [];
 const easier = { hard: 'medium', medium: 'easy', easy: 'very easy' };
 const isVenue = (q) => q.A.kind === 'venue' || q.B.kind === 'venue';
 const pre2000 = (q) => q.diff.parts.decade != null && q.diff.parts.decade < 2000;
@@ -185,20 +215,24 @@ function repeatOver(over, q) {
   const c = new Map(); for (const o of over.concat(q)) for (const i of o.top) c.set(i, (c.get(i) || 0) + 1);
   return [...c.values()].some((n) => n > CC.repeats.maxBalls);
 }
-// level 0: every preference; 1: cooldown 60, no type/repeat/rotation preference; 2: the old soft preferences relaxed too;
+// level 0: every preference; 1: minimum cooldown (75), no type/rotation preference; 2: the old soft preferences relaxed too;
 // 3: same as 2 one band easier; 4: era and audience minimums relaxed (a shortage, reported). Never a harder band.
-function fits(q, over, s, day, slot, level, daily) {
-  const cool = level >= 1 ? cfg.over.fallbackCooldownDays : cfg.over.cooldownDays;
+function fits(q, over, s, day, slot, level, daily, seen) {
+  const cool = level >= 1 || shortCool ? COOL.minimumDays : COOL.preferredDays;
+  if (!daily && dailyOnly.has(q.id)) return false; // every level: practice never spoils a future daily
+  if (daily && !seen && seenPractice.has(q.id)) return false;
+  if (daily && !seenSince(q, day, COOL.minimumDays) && level < 4) return false;
   if (lastUsed.has(q.id) && day - lastUsed.get(q.id) < cool) return false;
   if (over.some((o) => o.id === q.id)) return false;
   if (level < 4) {
     if (q.plausible < MIN[s]) return false;
     if (!eraOk(q, over, s, day, daily)) return false;
+    if (repeatOver(over, q)) return false; // audited as a rule: kept until the last-resort level
   }
   if (level === 0) {
+    if (daily && sameOverAgain(q, over)) return false;
     if (q.specialist && over.filter((o) => o.specialist).length >= T.maxSpecialistPerOver) return false;
     if (q.specialist && q.plausible < 2 * MIN[s]) return false;
-    if (repeatOver(over, q)) return false;
   }
   if (level >= 2) return true;
   if (q.t3 < slot.minTier3) return false;
@@ -210,17 +244,19 @@ function fits(q, over, s, day, slot, level, daily) {
   return true;
 }
 // IPL rotation keeps the IPL share the pool gives, and swaps an IPL question for one from the season bucket whose turn it is
-function take(band, over, s, day, slot, level, daily, rot) {
+function take(band, over, s, day, slot, level, daily, rot, seen) {
   const pool = pools[band]; if (!pool.length) return null;
   for (let tries = 0; tries < pool.length; tries++) {
-    const q = pool[ptr[band]++ % pool.length];
-    if (!fits(q, over, s, day, slot, level, daily)) continue;
+    // a fresh order each time the scan wraps, so questions freed by the cooldown on the same day do not come back together
+    if (ptr[band] >= pool.length) { ptr[band] = 0; shuffle(pool); }
+    const q = pool[ptr[band]++];
+    if (!fits(q, over, s, day, slot, level, daily, seen)) continue;
     const want = CC.ipl.rotate[rotation % CC.ipl.rotate.length];
     if (rot && q.ipl && q.bucket && q.bucket !== want) {
       const k0 = iptr[band] || 0;
       for (let j = 0; j < pool.length; j++) {
         const k = (k0 + j) % pool.length; const q2 = pool[k];
-        if (q2.ipl && q2.bucket === want && fits(q2, over, s, day, slot, level, daily)) { iptr[band] = k + 1; return q2; }
+        if (q2.ipl && q2.bucket === want && fits(q2, over, s, day, slot, level, daily, seen)) { iptr[band] = k + 1; return q2; }
       }
     }
     return q;
@@ -232,18 +268,25 @@ function makeOver(day, label, daily, dry) {
   const over = [];
   cfg.over.slots.forEach((slot, s) => {
     let q = null, used = null;
-    const steps = [[0, slot.band, true], [0, slot.band, false], [1, slot.band], [2, slot.band], [3, easier[slot.band]], [4, slot.band], [4, easier[slot.band]]];
-    for (const [level, band, rot] of steps) {
+    // seen: may use a question from a published practice pack; short: every preference kept, the minimum gap instead of
+    // the preferred one. Both are tried before any other preference is relaxed.
+    const steps = [[0, slot.band, true, false], [0, slot.band, false, false], [0, slot.band, true, true], [0, slot.band, false, true], [0, slot.band, false, true, true], [1, slot.band, false, true], [2, slot.band, false, true], [3, easier[slot.band], false, true], [4, slot.band, false, true], [4, easier[slot.band], false, true]];
+    for (const [level, band, rot, seen, short] of steps) {
       if (!band) continue;
-      q = take(band, over, s, day, slot, level, daily, rot);
-      if (q) { used = { level, band, rot }; break; }
+      shortCool = !!short;
+      q = take(band, over, s, day, slot, level, daily, rot, seen);
+      if (q) { used = { level, band, rot, seen, short: !!short }; break; }
     }
+    shortCool = false;
+    if (q && used.short && !dry) shortGap.push(label);
     if (!q) throw new Error(`no question for ${label} ball ${s + 1} (${slot.band})`);
     if (!dry) {
       if (used.level > 0 || used.band !== slot.band) fallbackLog.push({ over: label, ball: s + 1, wanted: slot.band, got: used.band, step: used.level });
       if (used.level === 4) shortages.push({ over: label, ball: s + 1, band: used.band });
       if (q.ipl && q.bucket) rotation++;
+      if (daily && seenPractice.has(q.id)) seenUsed++;
       lastUsed.set(q.id, day);
+      if (daily) usedOn.set(q.id, (usedOn.get(q.id) || []).concat(day));
     }
     over.push(q);
   });
@@ -271,7 +314,7 @@ function ballJson(q, s) {
   const slot = cfg.over.slots[s]; const joint = q.c.rel === 'joint';
   const a0 = qById.get(q.id).ans;
   return {
-    id: q.id, q: V1.question(q.c), n: q.ans.length, known: q.famCount, level: q.band, d: q.diff.D, t: slot.seconds, rel: joint ? 'joint' : 'indep',
+    id: q.id, q: wording(q.c), n: q.ans.length, known: q.famCount, level: q.band, d: q.diff.D, t: slot.seconds, rel: joint ? 'joint' : 'indep',
     answers: a0.map((a, k) => (joint ? [idx(a.i), q.runs[k], a.m] : [idx(a.i), q.runs[k], a.m, a.mA, a.mB])),
   };
 }
@@ -279,6 +322,7 @@ function ballJson(q, s) {
 // ---------- build ----------
 const daily = [];
 for (let k = K0; k < KEND; k++) { const date = dateOf(k); daily.push({ v: 2, no: k + 1, date, balls: makeOver(k, date, true).map(ballJson) }); }
+daily.forEach((d) => d.balls.forEach((b) => dailyOnly.add(b.id)));
 const PER = CC.oversPerPack; const practice = [];
 for (let p = 0; p < PACKS; p++) { const overs = []; for (let o = 0; o < PER; o++) overs.push(makeOver(meta.days + p * PER + o, `practice ${p}/${o}`, false).map(ballJson)); practice.push(overs); }
 
@@ -294,7 +338,7 @@ const audit = {
   from: FROM, to: dateOf(KEND - 1), dailyOvers: daily.length, practiceOvers: PACKS * PER,
   daily: ruleAudit(asSched(daily.map((d) => d.balls), (o, k) => daily[k].date), true),
   practice: ruleAudit(asSched(practice.flat(), (o, k) => 'p' + k), false),
-  sixes: sixAudit(), fallbacks: fallbackLog.length, shortages: shortages.length, repeatFlags: repeatFlags.length,
+  sixes: sixAudit(), separation: separationAudit(), fallbacks: fallbackLog.length, shortages: shortages.length, repeatFlags: repeatFlags.length,
 };
 fs.writeFileSync(path.join(OUT, 'audit.json'), JSON.stringify(audit, null, 1));
 
@@ -318,7 +362,7 @@ if (PREVIEW) {
     ['Mixed', () => false], ['Mixed', () => false], ['Mixed', () => false],
   ];
   const blocked = new Set([...liveFiles.values()].flatMap((o) => o.balls.map((b) => b.id)).concat(daily.flatMap((d) => d.balls.map((b) => b.id))).concat(practice.flat(2).map((b) => b.id)));
-  for (const n of fs.readdirSync(path.join(WEB, 'practice2'))) JSON.parse(fs.readFileSync(path.join(WEB, 'practice2', n))).flat().forEach((b) => blocked.add(b.id));
+  for (const id of seenPractice) blocked.add(id); // published v1 and v2 practice packs
   const saved = new Map(lastUsed); const savedP = { ...ptr };
   for (const id of blocked) lastUsed.set(id, 4e9); // "used in the future": day - 4e9 < cooldown always blocks it
   const overs = []; const key = [];
@@ -337,7 +381,7 @@ if (PREVIEW) {
       lastUsed.set(q.id, 4e9); over.push(q);
     });
     overs.push(over.map(ballJson));
-    key.push({ over: t + 1, theme, balls: over.map((q, s) => ({ ball: s + 1, band: q.band, era: q.era, themed: pred(q), question: V1.question(q.c), validAnswers: q.ans.length, familiarToFan2015: q.plausible })) });
+    key.push({ over: t + 1, theme, balls: over.map((q, s) => ({ ball: s + 1, band: q.band, era: q.era, themed: pred(q), question: wording(q.c), validAnswers: q.ans.length, familiarToFan2015: q.plausible })) });
   });
   lastUsed.clear(); for (const [k, v] of saved) lastUsed.set(k, v); Object.assign(ptr, savedP);
   fs.rmSync(dir, { recursive: true, force: true });
@@ -467,6 +511,27 @@ function sixAudit() {
   }
   return { ballsChecked, ballsWithSix, sixes, sixOutsideTop15: bad, runsDifferFromScorer: mismatch };
 }
+// repeat gaps (days) between uses of one daily question, from the live overs before --from through the candidate year;
+// practice/daily overlap must be 0 (practice packs are public)
+function clumping() {
+  const byQ = new Map(); daily.forEach((d, k) => d.balls.forEach((b) => byQ.set(b.id, (byQ.get(b.id) || []).concat(k))));
+  const pair = new Map(); for (const ks of byQ.values()) for (let i = 0; i < ks.length; i++) for (let j = i + 1; j < ks.length; j++) { const key = ks[i] + ',' + ks[j]; pair.set(key, (pair.get(key) || 0) + 1); }
+  const v = [...pair.values()];
+  return { maxSharedBetweenTwoOvers: v.length ? Math.max(...v) : 0, overPairsSharing2Plus: v.filter((n) => n >= 2).length, overPairsSharing3Plus: v.filter((n) => n >= 3).length };
+}
+function separationAudit() {
+  const uses = new Map();
+  for (const [d, o] of liveFiles) if (d < FROM) o.balls.forEach((b) => uses.set(b.id, (uses.get(b.id) || []).concat(dayIndex(d))));
+  for (const d of daily) d.balls.forEach((b) => uses.set(b.id, (uses.get(b.id) || []).concat(dayIndex(d.date))));
+  const gaps = []; for (const ks of uses.values()) { ks.sort((a, b) => a - b); for (let j = 1; j < ks.length; j++) gaps.push(ks[j] - ks[j - 1]); }
+  gaps.sort((a, b) => a - b);
+  const pIds = new Set(practice.flat(2).map((b) => b.id));
+  const dIds = new Set(daily.flatMap((d) => d.balls.map((b) => b.id)));
+  return { dailyBalls: daily.length * 6, dailyUnique: dIds.size, repeatedQuestions: [...uses.values()].filter((k) => k.length > 1).length, repeats: gaps.length,
+    minGapDays: gaps[0] ?? null, gapsUnder75: gaps.filter((g) => g < 75).length, gapsUnder120: gaps.filter((g) => g < 120).length,
+    practiceBalls: practice.flat(2).length, practiceUnique: pIds.size, practiceInDaily: [...pIds].filter((i) => dIds.has(i)).length,
+    dailyFromPublishedPractice: seenUsed, ...clumping(), picksAtMinimumGap: { daily: shortGap.filter((l) => !/^practice/.test(l)).length, practice: shortGap.filter((l) => /^practice/.test(l)).length } };
+}
 // a sanity check that "played for" means an appearance, and defunct franchises stay separate
 function franchiseAudit() {
   const out = {};
@@ -484,7 +549,7 @@ const fanDates = simCand.fan2015.perDate.map((p, k) => ({ date: p.date, median: 
 const weakest = fanDates.slice(0, 20).map(({ date, median, k }) => {
   const d = candSched[k];
   return { date, fan2015Median: median, baselineMedian: simCand.baseline.perDate[k].median,
-    balls: d.balls.map((b, s) => ({ ball: s + 1, band: b.q.band, era: b.q.era, plausible: b.q.plausible, recallFan2015: b.recallSet.fan2015.length, complexity: b.q.cx, q: V1.question(b.q.c) })) };
+    balls: d.balls.map((b, s) => ({ ball: s + 1, band: b.q.band, era: b.q.era, plausible: b.q.plausible, recallFan2015: b.recallSet.fan2015.length, complexity: b.q.cx, q: wording(b.q.c) })) };
 });
 const weakReasons = weakest.map((w) => ({ date: w.date, fan2015Median: w.fan2015Median, thinBalls: w.balls.filter((b) => b.recallFan2015 < 4).map((b) => b.ball), hardBalls: w.balls.filter((b) => b.complexity >= 40).map((b) => b.ball) }));
 
@@ -497,7 +562,7 @@ seed = saveSeed; Object.assign(ptr, savedPtr); lastUsed.clear(); for (const [k, 
 const sample = sampleOver.map((q, s) => {
   const obvious = q.ans.filter((a) => known.fan2015[a.i]).sort((x, y) => y.fame - x.fame);
   const rare = q.ans.filter((a) => known.fan2015[a.i]).sort((x, y) => x.fame - y.fame)[0];
-  return { ball: s + 1, slot: cfg.over.slots[s].band, band: q.band, era: q.era, seconds: cfg.over.slots[s].seconds, question: V1.question(q.c), answers: q.ans.length, familiarToFan2015: q.plausible,
+  return { ball: s + 1, slot: cfg.over.slots[s].band, band: q.band, era: q.era, seconds: cfg.over.slots[s].seconds, question: wording(q.c), answers: q.ans.length, familiarToFan2015: q.plausible,
     obviousPick: { player: players[obvious[0].i].name, runs: obvious[0].runs }, rarerFamiliarPick: { player: players[rare.i].name, runs: rare.runs } };
 });
 const trace = (missed) => { const balls = sample.map((b) => (missed.includes(b.ball) ? { ball: b.ball, pick: 'missed (wrong, leave or timeout)', runs: 0 } : { ball: b.ball, pick: b.obviousPick.player, runs: b.obviousPick.runs })); return { balls, total: balls.reduce((s, b) => s + b.runs, 0) }; };
@@ -519,7 +584,7 @@ const summary = {
   live: { sim: pick(simLive), eras: eraCount(liveSched), rules: ruleAudit(liveSched, true), ipl: iplAudit(liveSched), types: typeMix(liveSched) },
   fallbacks: { total: fallbackLog.length, byStep: fallbackLog.reduce((o, f) => ((o[f.step] = (o[f.step] || 0) + 1), o), {}), easierBand: fallbackLog.filter((f) => f.wanted !== f.got).length, dailyFallbacks: fallbackLog.filter((f) => !/^practice/.test(f.over)).length },
   shortages: shortages.length, repeatFlags: repeatFlags.length,
-  sixes: audit.sixes, franchises: franchiseAudit(),
+  sixes: audit.sixes, separation: audit.separation, cooldown: CC.cooldown, franchises: franchiseAudit(),
   scheduleDiff: diffSummary, weakest20: weakReasons,
   sample: { prompts: sample, traces },
 };

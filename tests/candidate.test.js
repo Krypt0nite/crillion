@@ -121,11 +121,34 @@ test('the candidate respects the cooldown of the live overs before it', async ()
   await built;
   const k0 = Math.round((new Date(FROM + 'T00:00:00Z') - new Date(meta.start + 'T00:00:00Z')) / 864e5);
   const recent = new Set();
-  for (let k = Math.max(0, k0 - cfg.over.fallbackCooldownDays); k < k0; k++) {
+  for (let k = Math.max(0, k0 - CC.cooldown.minimumDays); k < k0; k++) {
     const d = new Date(new Date(meta.start + 'T00:00:00Z').getTime() + k * 864e5).toISOString().slice(0, 10);
     J(path.join(ROOT, 'web/data/daily', d + '.json')).balls.forEach((b) => recent.add(b.id));
   }
   for (const f of fs.readdirSync(path.join(outA, 'daily'))) for (const b of J(path.join(outA, 'daily', f)).balls) assert.ok(!recent.has(b.id), b.id);
+});
+test('practice packs never hold a daily question; repeat gaps keep the minimum; no hat-trick gap or awkward wording', async () => {
+  await built;
+  const sep = J(path.join(outA, 'audit.json')).separation;
+  assert.equal(sep.practiceInDaily, 0);
+  assert.ok(sep.minGapDays == null || sep.minGapDays >= CC.cooldown.minimumDays, String(sep.minGapDays));
+  const daily = new Set(); const balls = [];
+  for (const f of fs.readdirSync(path.join(outA, 'daily'))) J(path.join(outA, 'daily', f)).balls.forEach((b) => { daily.add(b.id); balls.push(b); });
+  for (const f of fs.readdirSync(path.join(outA, CC.practiceDir))) J(path.join(outA, CC.practiceDir, f)).flat().forEach((b) => { assert.ok(!daily.has(b.id), b.id); balls.push(b); });
+  for (const b of balls) {
+    // Test/ODI hat-tricks 2002-2006 are incomplete: such a clue only with T20I, IPL, a franchise or the 2010s/2020s
+    const [x, y] = b.id.split('|');
+    for (const [h, o] of [[x, y], [y, x]]) if (/^ach:hat(:Test|:ODI)?$/.test(h)) assert.ok(b.rel === 'joint' && /^(fmt:(T20I|IPL)|dec:20[12]0|ipl:)/.test(o), b.id);
+    assert.ok(!/\(any format\) in |\(ODI or T20\) in a|away in .*IPL|IPL.* away in /.test(b.q), b.q);
+  }
+});
+test('promotion refuses a candidate whose practice packs hold daily questions', async () => {
+  await built;
+  const bad = path.join(tmp, 'bad'); fs.cpSync(outA, bad, { recursive: true });
+  const au = J(path.join(bad, 'audit.json')); au.separation.practiceInDaily = 1; fs.writeFileSync(path.join(bad, 'audit.json'), JSON.stringify(au));
+  const promote = (dir) => new Promise((res, rej) => execFile(process.execPath, [path.join(ROOT, 'scripts/promote-candidate.js'), '--dir', dir], { cwd: ROOT, env: { ...process.env, SP_TODAY: '2026-12-20' } }, (e, out, err) => (e ? rej(new Error(err || e.message)) : res(out))));
+  await assert.rejects(promote(bad), /practice packs hold 1/);
+  assert.match(await promote(outA), /dry run/); // the clean build passes the checks (dry run writes nothing)
 });
 test('live files are untouched, and the builder refuses to write into web/ or over published dates', async () => {
   await built;

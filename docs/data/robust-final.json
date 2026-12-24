@@ -1,5 +1,5 @@
 {
- "when": "2026-12-24T21:21:43.514Z",
+ "when": "2026-12-24T23:53:32.031Z",
  "note": "Playwright emulation on Windows. Not real iPhone/Android hardware.",
  "total": 521,
  "failed": 0,
@@ -149,7 +149,7 @@
    "vp": "390x844",
    "name": "cold load and cached reload both reach the home screen",
    "ok": true,
-   "detail": "cold 234 ms, reload 117 ms (local server)"
+   "detail": "cold 237 ms, reload 123 ms (local server)"
   },
   {
    "browser": "chromium",
@@ -163,14 +163,14 @@
    "vp": "320x300 kb",
    "name": "keyboard open at 320px: #answer reachable",
    "ok": true,
-   "detail": "28,154 148x48 in 320x300"
+   "detail": "28,174 148x48 in 320x300"
   },
   {
    "browser": "chromium",
    "vp": "320x300 kb",
    "name": "keyboard open at 320px: #answerForm button[type=submit] reachable",
    "ok": true,
-   "detail": "184,154 108x48 in 320x300"
+   "detail": "184,174 108x48 in 320x300"
   },
   {
    "browser": "chromium",
@@ -198,28 +198,28 @@
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #question in view",
    "ok": true,
-   "detail": "42,126 760x49 in 844x390"
+   "detail": "42,126 760x25 in 844x390"
   },
   {
    "browser": "chromium",
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #answer in view",
    "ok": true,
-   "detail": "42,183 607x54 in 844x390"
+   "detail": "42,159 607x54 in 844x390"
   },
   {
    "browser": "chromium",
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "659,183 143x54 in 844x390"
+   "detail": "659,159 143x54 in 844x390"
   },
   {
    "browser": "chromium",
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #leaveBtn in view",
    "ok": true,
-   "detail": "344,249 157x44 in 844x390"
+   "detail": "344,225 157x44 in 844x390"
   },
   {
    "browser": "chromium",
@@ -233,7 +233,7 @@
    "vp": "390x844",
    "name": "search in all answers finds the player",
    "ok": true,
-   "detail": "1 rows"
+   "detail": "2 rows"
   },
   {
    "browser": "chromium",
@@ -436,28 +436,28 @@
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "30,126 623x25 in 683x384"
+   "detail": "30,126 623x49 in 683x384"
   },
   {
    "browser": "chromium",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "30,159 470x54 in 683x384"
+   "detail": "30,183 470x54 in 683x384"
   },
   {
    "browser": "chromium",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "510,159 143x54 in 683x384"
+   "detail": "510,183 143x54 in 683x384"
   },
   {
    "browser": "chromium",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "263,225 157x44 in 683x384"
+   "detail": "263,249 157x44 in 683x384"
   },
   {
    "browser": "chromium",
@@ -506,28 +506,28 @@
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "30,126 580x25 in 640x360"
+   "detail": "30,126 580x49 in 640x360"
   },
   {
    "browser": "chromium",
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "30,159 427x54 in 640x360"
+   "detail": "30,183 427x54 in 640x360"
   },
   {
    "browser": "chromium",
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "467,159 143x54 in 640x360"
+   "detail": "467,183 143x54 in 640x360"
   },
   {
    "browser": "chromium",
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "242,225 157x44 in 640x360"
+   "detail": "242,249 157x44 in 640x360"
   },
   {
    "browser": "chromium",
@@ -576,28 +576,28 @@
    "vp": "320x568",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "28,148 264x49 in 320x568"
+   "detail": "28,148 264x74 in 320x568"
   },
   {
    "browser": "chromium",
    "vp": "320x568",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "28,211 264x54 in 320x568"
+   "detail": "28,236 264x54 in 320x568"
   },
   {
    "browser": "chromium",
    "vp": "320x568",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "28,298 264x54 in 320x568"
+   "detail": "28,323 264x54 in 320x568"
   },
   {
    "browser": "chromium",
    "vp": "320x568",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "82,364 157x44 in 320x568"
+   "detail": "82,389 157x44 in 320x568"
   },
   {
    "browser": "chromium",
@@ -807,28 +807,28 @@
    "vp": "390x844",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "32,150 326x51 in 390x844"
+   "detail": "32,150 326x101 in 390x844"
   },
   {
    "browser": "chromium",
    "vp": "390x844",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "32,215 326x54 in 390x844"
+   "detail": "32,265 326x54 in 390x844"
   },
   {
    "browser": "chromium",
    "vp": "390x844",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "32,302 326x54 in 390x844"
+   "detail": "32,352 326x54 in 390x844"
   },
   {
    "browser": "chromium",
    "vp": "390x844",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "117,368 157x44 in 390x844"
+   "detail": "117,418 157x44 in 390x844"
   },
   {
    "browser": "chromium",
@@ -884,28 +884,28 @@
    "vp": "430x932",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "32,150 366x84 in 430x932"
+   "detail": "32,150 366x112 in 430x932"
   },
   {
    "browser": "chromium",
    "vp": "430x932",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "32,248 366x54 in 430x932"
+   "detail": "32,276 366x54 in 430x932"
   },
   {
    "browser": "chromium",
    "vp": "430x932",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "32,335 366x54 in 430x932"
+   "detail": "32,363 366x54 in 430x932"
   },
   {
    "browser": "chromium",
    "vp": "430x932",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "137,401 157x44 in 430x932"
+   "detail": "137,429 157x44 in 430x932"
   },
   {
    "browser": "chromium",
@@ -961,28 +961,28 @@
    "vp": "844x390",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "42,126 760x25 in 844x390"
+   "detail": "42,126 760x49 in 844x390"
   },
   {
    "browser": "chromium",
    "vp": "844x390",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "42,159 607x54 in 844x390"
+   "detail": "42,183 607x54 in 844x390"
   },
   {
    "browser": "chromium",
    "vp": "844x390",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "659,159 143x54 in 844x390"
+   "detail": "659,183 143x54 in 844x390"
   },
   {
    "browser": "chromium",
    "vp": "844x390",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "344,225 157x44 in 844x390"
+   "detail": "344,249 157x44 in 844x390"
   },
   {
    "browser": "chromium",
@@ -1038,28 +1038,28 @@
    "vp": "740x360",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "30,126 680x49 in 740x360"
+   "detail": "30,126 680x25 in 740x360"
   },
   {
    "browser": "chromium",
    "vp": "740x360",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "30,183 527x54 in 740x360"
+   "detail": "30,159 527x54 in 740x360"
   },
   {
    "browser": "chromium",
    "vp": "740x360",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "567,183 143x54 in 740x360"
+   "detail": "567,159 143x54 in 740x360"
   },
   {
    "browser": "chromium",
    "vp": "740x360",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "292,249 157x44 in 740x360"
+   "detail": "292,225 157x44 in 740x360"
   },
   {
    "browser": "chromium",
@@ -1388,7 +1388,7 @@
    "vp": "390x844",
    "name": "cold load and cached reload both reach the home screen",
    "ok": true,
-   "detail": "cold 248 ms, reload 139 ms (local server)"
+   "detail": "cold 225 ms, reload 152 ms (local server)"
   },
   {
    "browser": "webkit",
@@ -1437,28 +1437,28 @@
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #question in view",
    "ok": true,
-   "detail": "42,126 760x24 in 844x390"
+   "detail": "42,126 760x48 in 844x390"
   },
   {
    "browser": "webkit",
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #answer in view",
    "ok": true,
-   "detail": "42,158 607x54 in 844x390"
+   "detail": "42,182 607x54 in 844x390"
   },
   {
    "browser": "webkit",
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "659,158 143x54 in 844x390"
+   "detail": "659,182 143x54 in 844x390"
   },
   {
    "browser": "webkit",
    "vp": "844x390 rotated",
    "name": "rotate to landscape: #leaveBtn in view",
    "ok": true,
-   "detail": "344,224 157x44 in 844x390"
+   "detail": "344,248 157x44 in 844x390"
   },
   {
    "browser": "webkit",
@@ -1472,7 +1472,7 @@
    "vp": "390x844",
    "name": "search in all answers finds the player",
    "ok": true,
-   "detail": "5 rows"
+   "detail": "1 rows"
   },
   {
    "browser": "webkit",
@@ -1675,28 +1675,28 @@
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "31,127 622x48 in 683x384"
+   "detail": "31,127 622x24 in 683x384"
   },
   {
    "browser": "webkit",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "31,183 468x54 in 683x384"
+   "detail": "31,159 468x54 in 683x384"
   },
   {
    "browser": "webkit",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "509,183 144x54 in 683x384"
+   "detail": "509,159 144x54 in 683x384"
   },
   {
    "browser": "webkit",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "263,249 157x44 in 683x384"
+   "detail": "263,225 157x44 in 683x384"
   },
   {
    "browser": "webkit",
@@ -1745,28 +1745,28 @@
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "31,127 579x48 in 640x360"
+   "detail": "31,127 579x24 in 640x360"
   },
   {
    "browser": "webkit",
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "31,183 425x54 in 640x360"
+   "detail": "31,159 425x54 in 640x360"
   },
   {
    "browser": "webkit",
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "466,183 144x54 in 640x360"
+   "detail": "466,159 144x54 in 640x360"
   },
   {
    "browser": "webkit",
    "vp": "640x360@2x (1280x720 at 200%)",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "242,249 157x44 in 640x360"
+   "detail": "242,225 157x44 in 640x360"
   },
   {
    "browser": "webkit",
@@ -1892,28 +1892,28 @@
    "vp": "360x640",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "28,148 304x72 in 360x640"
+   "detail": "28,148 304x48 in 360x640"
   },
   {
    "browser": "webkit",
    "vp": "360x640",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "28,234 304x54 in 360x640"
+   "detail": "28,210 304x54 in 360x640"
   },
   {
    "browser": "webkit",
    "vp": "360x640",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "28,320 304x54 in 360x640"
+   "detail": "28,296 304x54 in 360x640"
   },
   {
    "browser": "webkit",
    "vp": "360x640",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "102,386 157x44 in 360x640"
+   "detail": "102,362 157x44 in 360x640"
   },
   {
    "browser": "webkit",
@@ -2277,28 +2277,28 @@
    "vp": "740x360",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "30,126 680x48 in 740x360"
+   "detail": "30,126 680x24 in 740x360"
   },
   {
    "browser": "webkit",
    "vp": "740x360",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "30,182 527x54 in 740x360"
+   "detail": "30,158 527x54 in 740x360"
   },
   {
    "browser": "webkit",
    "vp": "740x360",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "567,182 143x54 in 740x360"
+   "detail": "567,158 143x54 in 740x360"
   },
   {
    "browser": "webkit",
    "vp": "740x360",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "292,248 157x44 in 740x360"
+   "detail": "292,224 157x44 in 740x360"
   },
   {
    "browser": "webkit",
@@ -2431,28 +2431,28 @@
    "vp": "1024x768",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "224,150 576x64 in 1024x768"
+   "detail": "224,150 576x96 in 1024x768"
   },
   {
    "browser": "webkit",
    "vp": "1024x768",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "224,228 423x54 in 1024x768"
+   "detail": "224,260 423x54 in 1024x768"
   },
   {
    "browser": "webkit",
    "vp": "1024x768",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "657,228 143x54 in 1024x768"
+   "detail": "657,260 143x54 in 1024x768"
   },
   {
    "browser": "webkit",
    "vp": "1024x768",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "434,294 157x44 in 1024x768"
+   "detail": "434,326 157x44 in 1024x768"
   },
   {
    "browser": "webkit",
@@ -2627,7 +2627,7 @@
    "vp": "390x844",
    "name": "cold load and cached reload both reach the home screen",
    "ok": true,
-   "detail": "cold 403 ms, reload 391 ms (local server)"
+   "detail": "cold 406 ms, reload 425 ms (local server)"
   },
   {
    "browser": "firefox",
@@ -2655,7 +2655,7 @@
    "vp": "390x844",
    "name": "nickname ABD resolves to a player",
    "ok": true,
-   "detail": "{\"p\":293,\"runs\":2,\"m\":168,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
+   "detail": "{\"p\":293,\"runs\":0,\"m\":null,\"typed\":\"ABD\",\"kind\":\"wrong\",\"fuzzy\":true}"
   },
   {
    "browser": "firefox",
@@ -2914,28 +2914,28 @@
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "30,126 623x49 in 683x384"
+   "detail": "30,126 623x25 in 683x384"
   },
   {
    "browser": "firefox",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "30,183 470x54 in 683x384"
+   "detail": "30,159 470x54 in 683x384"
   },
   {
    "browser": "firefox",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "510,183 143x54 in 683x384"
+   "detail": "510,159 143x54 in 683x384"
   },
   {
    "browser": "firefox",
    "vp": "683x384@2x (1366x768 at 200%)",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "263,249 157x44 in 683x384"
+   "detail": "263,225 157x44 in 683x384"
   },
   {
    "browser": "firefox",
@@ -3292,28 +3292,28 @@
    "vp": "430x932",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "32,150 366x56 in 430x932"
+   "detail": "32,150 366x84 in 430x932"
   },
   {
    "browser": "firefox",
    "vp": "430x932",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "32,220 366x54 in 430x932"
+   "detail": "32,248 366x54 in 430x932"
   },
   {
    "browser": "firefox",
    "vp": "430x932",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "32,307 366x54 in 430x932"
+   "detail": "32,335 366x54 in 430x932"
   },
   {
    "browser": "firefox",
    "vp": "430x932",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "137,373 157x44 in 430x932"
+   "detail": "137,401 157x44 in 430x932"
   },
   {
    "browser": "firefox",
@@ -3446,28 +3446,28 @@
    "vp": "740x360",
    "name": "question: #question in view",
    "ok": true,
-   "detail": "30,126 680x25 in 740x360"
+   "detail": "30,126 680x49 in 740x360"
   },
   {
    "browser": "firefox",
    "vp": "740x360",
    "name": "question: #answer in view",
    "ok": true,
-   "detail": "30,159 527x54 in 740x360"
+   "detail": "30,183 527x54 in 740x360"
   },
   {
    "browser": "firefox",
    "vp": "740x360",
    "name": "question: #answerForm button[type=submit] in view",
    "ok": true,
-   "detail": "567,159 143x54 in 740x360"
+   "detail": "567,183 143x54 in 740x360"
   },
   {
    "browser": "firefox",
    "vp": "740x360",
    "name": "question: #leaveBtn in view",
    "ok": true,
-   "detail": "292,225 157x44 in 740x360"
+   "detail": "292,249 157x44 in 740x360"
   },
   {
    "browser": "firefox",

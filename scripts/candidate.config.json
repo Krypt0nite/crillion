@@ -6,6 +6,14 @@
   "oversPerPack": 20,
   "practiceVersion": 3,
   "practiceDir": "practice3",
+  "cooldown": {
+    "preferredDays": 120,
+    "minimumDays": 75,
+    "note": "A daily question comes back after 120 days when the pool allows, never under 75 (owner: 60-75 days minimum, longer preferred). Practice overs use the same gaps among themselves."
+  },
+  "separation": {
+    "note": "Practice packs are public downloads: a practice pack never holds a question from the candidate daily year (hard rule, every fallback level). The daily prefers questions not in the published practice / practice2 packs; that preference is the first one dropped."
+  },
   "era": {
     "modern": 2015,
     "y2007": 2007,

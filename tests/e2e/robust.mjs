@@ -222,7 +222,7 @@ async function failures(eng, type) {
     await close();
     // the practice pack fails once: a toast says to tap again; the second tap plays
     fail = true;
-    ({ page, close } = await open(type, { width: 390, height: 844 }, { route: (p) => p.route(/data\/practice2?\/\d+\.json/, (r) => (fail ? r.abort() : r.continue())) }));
+    ({ page, close } = await open(type, { width: 390, height: 844 }, { route: (p) => p.route(/data\/practice[23]?\/\d+\.json/, (r) => (fail ? r.abort() : r.continue())) }));
     await page.goto(BASE + '/'); await ready(page);
     await page.click('#playPractice'); await page.waitForSelector('#toast:not([hidden])');
     check(eng, vp, 'practice pack fails: toast tells the player to tap again', /tap again/i.test(await page.textContent('#toast')));

@@ -65,15 +65,15 @@ The player pool is everyone who played for a full-member team (the 12 Test natio
 ## Sound
 
 Sound is **off on every load**, even if an older version saved it as on. Only a tap on the speaker button turns it on,
-for that page only. There is no background loop and no synthesised sound: each newly scored ball plays one short
-recording timed to bat contact (1–3 runs a dry tap under 0.4 s, a four bat plus a soft cheer under 1.2 s, 5–6 a crack
-plus a short cheer under 2 s). Dots, leaves, timeouts and wrong answers are silent. Mute, skip, next ball, going home,
+for that page only. There is no crowd, no background loop and no synthesised sound: each newly scored ball plays one
+short, quiet bat recording (1–3 runs a dry tap under 0.4 s, a four a bat hit under 0.6 s, 5–6 a crack under 0.75 s).
+Dots, leaves, timeouts and wrong answers are silent. Mute, skip, next ball, going home,
 leaving the page or switching tabs stops everything at once.
 
-**No recordings ship yet, so the game is silent.** To add them, put licensed files (CC0 or bought with a licence that
-allows bundling) at `web/sfx/tap.mp3`, `bat.mp3`, `cheer-soft.mp3`, `crack.mp3` and `cheer.mp3`, and list the ones
-present in `web/data/meta.json` as `"sfx": ["tap", "bat", "cheer-soft", "crack", "cheer"]`. A missing or broken file
-is skipped silently. Tests: `node tests/e2e/sound.mjs <label>` (they measure the real audio output with test tones).
+**No recordings ship yet, so the game is silent and the speaker button is hidden.** To add them, put real, licensed
+recordings (CC0 or bought with a licence that allows bundling) at `web/sfx/tap.mp3`, `bat.mp3` and `crack.mp3`, and
+list the ones present in `web/data/meta.json` as `"sfx": ["tap", "bat", "crack"]`; the button appears then. A missing
+or broken file is skipped silently. Tests: `node tests/e2e/sound.mjs <label>` (they measure the real audio output with test tones).
 
 ## Look and feel
 
@@ -85,12 +85,13 @@ shot paths that depend on the runs already scored. With `prefers-reduced-motion`
 flight. Browser checks (emulated devices, not real phones) run with `node tests/e2e/run.mjs <label>` and
 `node tests/e2e/robust.mjs <label>`; see [docs/DEVICES.md](docs/DEVICES.md).
 
-## Candidate question selector (not live)
+## Question selector (Daily Overs from 2026-12-28, practice packs v3)
 
-`node scripts/build-candidate.js --from <date>` builds a separate schedule for dates no one has played yet, plus fresh
-practice packs, into `candidate/` (gitignored: it holds future answers), and writes the spoiler-free
-[docs/CANDIDATE.md](docs/CANDIDATE.md). `node scripts/promote-candidate.js` shows what a release would copy; only
-`--write` changes `web/data`, and that needs release approval.
+`SP_SEED=<private seed> node scripts/build-candidate.js --from <date>` builds the schedule for dates no one has played
+yet, plus practice packs, into `candidate/` (gitignored: it holds future answers), and writes the spoiler-free
+[docs/CANDIDATE.md](docs/CANDIDATE.md). `node scripts/promote-candidate.js` shows what a release would copy; `--write`
+copies it into `web/data` (it refuses dates already in play somewhere, a practice pack holding a daily question, or a
+repeat under 75 days). The seed and the built schedule live only in the private backup.
 
 ## Multiplayer (Cloudflare Worker + Durable Objects, free plan)
 
@@ -108,3 +109,16 @@ npm run dev       # game + API at http://127.0.0.1:8787 (local Durable Objects)
 npx wrangler login   # once, if the token expired
 npm run deploy    # → https://silly-point.nocosal.workers.dev (Worker "silly-point")
 ```
+
+### Private data (not in Git) and a fresh clone
+
+`web/data/daily/` (every Daily Over, past and future) is gitignored, so a fresh clone cannot deploy the game as is.
+`wrangler deploy` uploads `web/` from disk, so restore the folder first:
+
+1. Copy `web-data/daily/` from the newest folder of the private backup into `web/data/daily/` (365 files).
+2. Check it: `npm test` (the data tests read every daily file) and `npx wrangler deploy --dry-run` (about 470 assets).
+3. Deploy with `npm run deploy`.
+
+The backup folder also holds `candidate/`, the selector seed and a `MANIFEST.sha256` (`sha256sum -c MANIFEST.sha256`).
+The Worker refuses `/data/daily/<date>.json` until that date has started somewhere (UTC+14), so future overs are not
+served even though they are uploaded.

@@ -1,5 +1,5 @@
 {
- "when": "2026-12-24T21:17:51.787Z",
+ "when": "2026-12-24T23:49:13.841Z",
  "total": 70,
  "failed": 0,
  "results": [
@@ -139,7 +139,7 @@
    "engine": "chromium",
    "name": "background: output silent within 150 ms",
    "ok": true,
-   "detail": "state suspended, level 0.37499791383743286"
+   "detail": "state suspended, level 0.3750033974647522"
   },
   {
    "engine": "chromium",

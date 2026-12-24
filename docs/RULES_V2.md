@@ -150,11 +150,11 @@ TRACES_ONLY=1 node tests/e2e/run.mjs <label>   # only the fixed-input over trace
   for those dates, so their posted picks would score against different questions. Fix forward instead: deploy a build
   that keeps the candidate files for every date already played and changes only the dates still to come.
 
-## 8. Step A release and Step B
+## 8. Step A and Step B releases
 
 Production URL from 25 Dec 2026: **https://silly-point.nocosal.workers.dev** (same Worker "silly-point", same account,
 Durable Objects and data; only the workers.dev account subdomain changed). The old kaushlendra8191 URL no longer answers.
-Step A was deployed on 2026-12-24 21:25 UTC as Worker version `8d8d9541-f35a-4473-b052-c677d858da10` (commit 2d00697); Step B waits for approval. The changes, in two independent steps:
+Step A was deployed on 2026-12-24 21:25 UTC as Worker version `8d8d9541-f35a-4473-b052-c677d858da10` (commit 2d00697). Step B was deployed on STEPB_WHEN as Worker version `STEPB_VERSION` (commit STEPB_COMMIT).
 
 **Step A: post-release fixes** (code only; no data file changes, scoring unchanged)
 - Sound: off on every load, no crowd, no loops, no synth. Bat sounds only (tap for 1–3, bat for 4, crack for 5–6),
@@ -165,15 +165,23 @@ Step A was deployed on 2026-12-24 21:25 UTC as Worker version `8d8d9541-f35a-447
   umpire not clipped on short desktops.
 - Visible retry when game data fails; storage, canvas, fonts, nicknames or `<dialog>` failures never block play.
 - **Future daily files are private**: the Worker now answers `/data/daily/<date>.json` only once that date has started
-  in UTC+14 (`worker/dates.js`, `run_worker_first` in `wrangler.jsonc`). Today live serves every future over to anyone.
+  in UTC+14 (`worker/dates.js`, `run_worker_first` in `wrangler.jsonc`). Before Step A every future over was served to anyone.
 - Dormant support for practice packs version 3 (client and Worker); inert until `meta.json` has `v3`.
 - Checks: see `docs/DEVICES.md` and `docs/data/prod-check.json`.
 - Future daily files, the candidate schedule and spoiler reports are no longer in Git (`docs/ANSWER_PRIVACY.md`).
 - Rollback target: `fcb7014d` (same data files).
 
-**Step B: candidate question selector** (data; optional, after a blind playtest)
-- `node scripts/build-candidate.js --from <date at least 2 days ahead>` then `node scripts/promote-candidate.js --from <same date> --write`.
-- Replaces Daily Overs from that date and adds `practice3` packs; earlier dates and v1/v2 practice packs stay. Report:
-  `docs/CANDIDATE.md`. After candidate dates have been played, fix forward instead of rolling back.
-- The public GitHub repo holds `web/data/daily/` (future answers). Promoting into `web/data` and pushing would publish
-  the new schedule there too; decide before Step B whether future daily files should leave the public repo.
+**Step B: new question selector** (data; scoring code unchanged)
+- Daily Overs from **2026-12-28** (#11) to 2027-12-17 come from the new selector; 2026-12-18 to 2026-12-27 (#1–#10)
+  are byte-identical to before. Practice uses the new `practice3` packs (`meta.json` `v3`); the v1 and v2 practice
+  packs stay on the server so old challenge links still load their pack.
+- Same scoring: 55/35/10 weights, 2/3 floors, top-15% six, six balls, 36 maximum, same over shape and clocks.
+- Built with a private seed and promoted with `node scripts/promote-candidate.js --from 2026-12-28 --write`. Numbers,
+  cooldown and separation: `docs/CANDIDATE.md`. A private backup was taken before promotion
+  (`silly-point-private-backup/2026-12-25-pre-stepB`) and after it (`2026-12-25-post-stepB`).
+- **Rollback.** Before 2026-12-28 has started anywhere (10:00 UTC on 27 Dec): `npx wrangler rollback 8d8d9541-f35a-4473-b052-c677d858da10`
+  (Step A, the old v2 files for those dates; nobody has played them). After that moment, do **not** roll back the
+  data: overs already played on the new schedule would be rescored against different questions. Fix forward instead:
+  change code or future dates only, keep `web/data/daily` for every date already started (restore it from the
+  post-Step-B backup if needed) and deploy. A code-only problem can still be rolled back to `8d8d9541` with
+  `web/data` kept: redeploy the Step A commit's code with today's `web/data` folder.
