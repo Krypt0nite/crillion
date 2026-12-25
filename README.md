@@ -116,7 +116,7 @@ npm run deploy    # → https://silly-point.nocosal.workers.dev (Worker "silly-p
 `wrangler deploy` uploads `web/` from disk, so restore the folder first:
 
 1. Copy `web-data/daily/` from the newest folder of the private backup into `web/data/daily/` (365 files).
-2. Check it: `npm test` (the data tests read every daily file) and `npx wrangler deploy --dry-run` (about 470 assets).
+2. Check it: `npm test` (the data tests read every daily file) and `npx wrangler deploy --dry-run` (460 asset files).
 3. Deploy with `npm run deploy`.
 
 The backup folder also holds `candidate/`, the selector seed and a `MANIFEST.sha256` (`sha256sum -c MANIFEST.sha256`).

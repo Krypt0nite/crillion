@@ -1,8 +1,8 @@
 {
- "when": "2026-12-24T21:28:36.769Z",
+ "when": "2026-12-25T00:20:37.913Z",
  "base": "https://silly-point.nocosal.workers.dev",
  "note": "Read-only. Playwright emulation, not real devices.",
- "total": 65,
+ "total": 66,
  "failed": 0,
  "results": [
   {
@@ -55,9 +55,15 @@
   },
   {
    "where": "http",
+   "name": "practice3 pack served (new selector)",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "where": "http",
    "name": "leaderboard API answers (read)",
    "ok": true,
-   "detail": "200 {\"day\":\"2026-12-24\",\"played\":0,\"avg\":null,\"top\":[],\"hist\":[0,0,0,0,0,0,0,0,0,0,0"
+   "detail": "200 {\"day\":\"2026-12-25\",\"played\":1,\"avg\":2,\"top\":[{\"name\":\"nocosal\",\"total\":2,\"runs\""
   },
   {
    "where": "http",
@@ -93,7 +99,7 @@
    "where": "chromium 390x844",
    "name": "nickname ABD is matched to a player",
    "ok": true,
-   "detail": "{\"p\":293,\"runs\":2,\"m\":256,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
+   "detail": "{\"p\":293,\"runs\":2,\"m\":47,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
   },
   {
    "where": "chromium 390x844",
@@ -177,7 +183,7 @@
    "where": "webkit 390x844",
    "name": "nickname ABD is matched to a player",
    "ok": true,
-   "detail": "{\"p\":293,\"runs\":2,\"m\":7,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
+   "detail": "{\"p\":293,\"runs\":0,\"m\":null,\"typed\":\"ABD\",\"kind\":\"wrong\",\"fuzzy\":true}"
   },
   {
    "where": "webkit 390x844",
@@ -225,7 +231,7 @@
    "where": "webkit 390x844",
    "name": "no broken asset references (failed or 4xx requests)",
    "ok": true,
-   "detail": "note: 1 aborted by navigation: Load request cancelled https://silly-point.nocosal.workers.dev/fonts/jetbrains-mono-latin-var.woff2"
+   "detail": "note: 2 aborted by navigation: Load request cancelled https://silly-point.nocosal.workers.dev/data/why.json | Load request cancelled https://silly-point.nocosal.workers.dev/fonts/jetbrains-mono-latin-var.woff2"
   },
   {
    "where": "webkit 390x844",
@@ -333,7 +339,7 @@
    "where": "chromium 1366x768",
    "name": "nickname ABD is matched to a player",
    "ok": true,
-   "detail": "{\"p\":293,\"runs\":0,\"m\":null,\"typed\":\"ABD\",\"kind\":\"wrong\",\"fuzzy\":true}"
+   "detail": "{\"p\":293,\"runs\":2,\"m\":228,\"typed\":\"ABD\",\"kind\":\"hit\",\"fuzzy\":true}"
   },
   {
    "where": "chromium 1366x768",

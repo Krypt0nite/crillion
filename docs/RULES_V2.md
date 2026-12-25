@@ -154,7 +154,7 @@ TRACES_ONLY=1 node tests/e2e/run.mjs <label>   # only the fixed-input over trace
 
 Production URL from 25 Dec 2026: **https://silly-point.nocosal.workers.dev** (same Worker "silly-point", same account,
 Durable Objects and data; only the workers.dev account subdomain changed). The old kaushlendra8191 URL no longer answers.
-Step A was deployed on 2026-12-24 21:25 UTC as Worker version `8d8d9541-f35a-4473-b052-c677d858da10` (commit 2d00697). Step B was deployed on STEPB_WHEN as Worker version `STEPB_VERSION` (commit STEPB_COMMIT).
+Step A was deployed on 2026-12-24 21:25 UTC as Worker version `8d8d9541-f35a-4473-b052-c677d858da10` (commit 2d00697). Step B was deployed on 2026-12-25 00:19 UTC as Worker version `cc70ca15-28d8-43bb-93ee-d4a8a0da374e` (commit 4b2e6a4).
 
 **Step A: post-release fixes** (code only; no data file changes, scoring unchanged)
 - Sound: off on every load, no crowd, no loops, no synth. Bat sounds only (tap for 1–3, bat for 4, crack for 5–6),

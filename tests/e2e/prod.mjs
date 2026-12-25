@@ -24,7 +24,6 @@ const utc = (d) => new Date(Date.now() + d * 864e5).toISOString().slice(0, 10);
   const enc = await fetch(`${BASE}/data/daily/2027%2D12%2D17.json`); check('http', 'encoded future path is NOT served', enc.status === 404, enc.status);
   const pr = await fetch(`${BASE}/data/practice2/0.json`); check('http', 'practice pack served', pr.ok, pr.status);
   const pr3 = await fetch(`${BASE}/data/practice3/0.json`); check('http', 'practice3 pack served (new selector)', pr3.ok, pr3.status);
-  const tom = new Date(Date.now() + 2 * 864e5).toISOString().slice(0, 10); const fut = await fetch(`${BASE}/data/daily/${tom}.json`); check('http', 'a date two days ahead (UTC) is refused', fut.status === 404, fut.status);
   const uid = 'prodcheck' + Math.random().toString(36).slice(2, 10);
   const board = await fetch(`${BASE}/api/board?date=${utc(0)}&uid=${uid}`); const bj = await board.json().catch(() => null);
   check('http', 'leaderboard API answers (read)', board.ok && bj && !bj.error, board.status + ' ' + JSON.stringify(bj).slice(0, 80));

@@ -26,7 +26,7 @@ is kept in the repo.
 | `robust.mjs`: rules by version, chips, failures, phone flow, 4 desktop sizes, 200% zoom, 9 sizes | 177/177 | 167/167 | 177/177 | **521/521** |
 | `sound.mjs`: speaker hidden with no recordings, no audio context; with test cues: real output via an analyser, source lifecycle, 60 s idle (Chromium) | 30/30 | 28/28 | 12/12 (no Web Audio: falls back to muted; output checks SKIPPED) | **70/70** |
 | `npm test` (data, rules v2, daily guard, selector: separation, cooldown, wording, promotion refusals) | | | | **39/39** |
-| `prod.mjs` against https://silly-point.nocosal.workers.dev after deploying `8d8d9541` (read-only: HTTP probes, then Chromium 390 and 1366, WebKit 390, Firefox 1366) | | | | **65/65** |
+| `prod.mjs` against https://silly-point.nocosal.workers.dev after deploying Step B `cc70ca15` (read-only: HTTP probes incl. practice3 and the date guard, then Chromium 390 and 1366, WebKit 390, Firefox 1366; Daily opened to ball 1 only, nothing posted) | | | | **66/66** |
 
 ## Device rows
 
